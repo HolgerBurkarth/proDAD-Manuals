@@ -1,0 +1,376 @@
+{
+  "_comment": "Texte für die synthetischen Host-Bilder (Deutsch). Für eine Übersetzung diese Datei kopieren und nur die Werte ändern. Menünamen so, wie das Schnittprogramm sie in der Sprache zeigt.",
+  "common": {
+    "clipA": "Clip A.mp4",
+    "clipB": "Clip B.mp4",
+    "clip": "Clip.mp4",
+    "track": "V1",
+    "drag": "ziehen",
+    "doubleclick": "Doppelklick",
+    "rightclick": "Rechtsklick"
+  },
+  "hosts": {
+    "premiere": {
+      "title": "Adobe Premiere Pro",
+      "filter": {
+        "browser": "Effekte",
+        "tree": [
+          "Videoeffekte",
+          "proDAD",
+          "Vitascene"
+        ],
+        "panel": "Effekteinstellungen",
+        "rows": [
+          "fx  Vitascene"
+        ],
+        "buttons": [
+          "Setup ..."
+        ]
+      },
+      "transition": {
+        "browser": "Effekte",
+        "tree": [
+          "Videoüberblendungen",
+          "proDAD",
+          "Vitascene"
+        ],
+        "panel": "Effekteinstellungen",
+        "rows": [
+          "Vitascene"
+        ],
+        "buttons": [
+          "Benutzerdefiniert ..."
+        ]
+      }
+    },
+    "edius": {
+      "title": "Grass Valley EDIUS",
+      "filter": {
+        "browser": "Effekt",
+        "tree": [
+          "Videofilter",
+          "proDAD",
+          "Vitascene"
+        ],
+        "panel": "Informationspalette",
+        "rows": [],
+        "open_row": "Vitascene"
+      },
+      "transition": {
+        "browser": "Effekt",
+        "tree": [
+          "Übergänge",
+          "proDAD",
+          "Vitascene"
+        ],
+        "panel": "Informationspalette",
+        "rows": [],
+        "open_row": "Vitascene"
+      }
+    },
+    "magix": {
+      "title": "MAGIX Video Pro X / Video deluxe",
+      "filter": {
+        "browser": "Effekte",
+        "tree": [
+          "proDAD",
+          "Vitascene"
+        ],
+        "click_only": true
+      },
+      "transition": {
+        "browser": "Blenden",
+        "tree": [
+          "Zusatz-Blenden",
+          "Vitascene"
+        ],
+        "panel": "Kontextmenü der Blende",
+        "rows": [
+          "Ausschneiden",
+          "Kopieren"
+        ],
+        "buttons": [
+          "Einstellungen ..."
+        ],
+        "menu": true
+      }
+    },
+    "resolve": {
+      "title": "DaVinci Resolve",
+      "filter": {
+        "browser": "Effects",
+        "tree": [
+          "Open FX",
+          "Filters",
+          "Vitascene View FX / Tilt Shift",
+          "Commercial Look #631  -- Vitascene"
+        ],
+        "panel": "Inspector › Effects › Open FX",
+        "rows": [
+          "Commercial Look #631  -- Vitascene"
+        ],
+        "buttons": [
+          "Information / Vitascene ...",
+          "Activate Effect Package #7"
+        ],
+        "check": "Use Alpha",
+        "no_open": true
+      },
+      "transition": {
+        "browser": "Effects",
+        "tree": [
+          "Open FX",
+          "Transitions",
+          "Vitascene Stripe / Trail",
+          "#664  -- Vitascene"
+        ],
+        "panel": "Inspector › Transition",
+        "rows": [
+          "#664  -- Vitascene"
+        ],
+        "buttons": [
+          "Information / Vitascene ..."
+        ],
+        "check": "Use Alpha",
+        "no_open": true
+      }
+    },
+    "vegas": {
+      "title": "VEGAS Pro",
+      "filter": {
+        "browser": "Video-FX",
+        "tree": [
+          "Vitascene FX",
+          "Vitascene Film Look"
+        ],
+        "panel": "Video-Event-FX",
+        "rows": [
+          "Vitascene Film Look"
+        ],
+        "combo": "Voreinstellung:  Film Look #105"
+      },
+      "transition": {
+        "browser": "Übergänge",
+        "tree": [
+          "Vitascene FX",
+          "Vitascene Glow"
+        ],
+        "panel": "Video-Event-FX",
+        "rows": [
+          "Vitascene Glow"
+        ],
+        "combo": "Voreinstellung:  Glow Wipe #1"
+      }
+    },
+    "filmora": {
+      "title": "Wondershare Filmora",
+      "filter": {
+        "browser": "Effekte",
+        "tree": [
+          "Vitascene Film Look FX / Film Look",
+          "Basic #324  -- Vitascene"
+        ],
+        "no_open": true
+      },
+      "transition": {
+        "browser": "Übergänge",
+        "tree": [
+          "Vitascene Glow",
+          "Glow Wipe #1  -- Vitascene"
+        ],
+        "no_open": true
+      }
+    },
+    "pinnacle": {
+      "title": "Pinnacle Studio",
+      "filter": {
+        "browser": "Effekte",
+        "tree": [
+          "proDAD",
+          "Vitascene"
+        ],
+        "panel": "Effekte",
+        "rows": [
+          "Vitascene"
+        ],
+        "buttons": [
+          "Bearbeiten"
+        ],
+        "open_hint": "doubleclick"
+      },
+      "transition": {
+        "browser": "Überblendungen",
+        "tree": [
+          "proDAD",
+          "Vitascene"
+        ],
+        "panel": "Überblendeffekte",
+        "rows": [
+          "Vitascene"
+        ],
+        "buttons": [
+          "Bearbeiten"
+        ]
+      }
+    }
+  },
+  "ui": {
+    "title": "Vitascene",
+    "menu": [
+      "Datei",
+      "Bearbeiten",
+      "Effekte",
+      "Anzeige",
+      "Extras",
+      "Hilfe"
+    ],
+    "suspend": "Effekt aussetzen",
+    "back": "zurück zum Schnittprogramm",
+    "zoom": "50%",
+    "nav": [
+      "Vitascene",
+      "Filter-Vorlagen",
+      "Video A",
+      "Filter",
+      "Farbkorrektur",
+      "Vorschau",
+      "Exportieren",
+      "Einstellungen",
+      "Zuletzt geöffnete Projekte"
+    ],
+    "nav_tabs": [
+      "Struktur",
+      "Gliederung"
+    ],
+    "presets": "Vorlagen",
+    "search": "Suchen",
+    "filter_group": "Film Look",
+    "filter_presets": [
+      "Ingrid #379",
+      "Basic #324",
+      "Visage #171",
+      "Cool #170",
+      "Warm #232",
+      "Floor #120"
+    ],
+    "transition_group": "Shape Wipes",
+    "transition_presets": [
+      "Circle Wipe #12",
+      "Star Wipe #45",
+      "Heart Wipe #218",
+      "Diamond #61",
+      "Clock #77",
+      "Blinds #90"
+    ],
+    "rays_group": "Text/Logo + Rays",
+    "rays_presets": [
+      "Rays #461",
+      "Rays #462",
+      "Rays #463",
+      "Rays #470",
+      "Rays #471",
+      "Rays #475"
+    ],
+    "specialisation": "Spezialisierung",
+    "sliders": [
+      [
+        "Gamma",
+        "-100%",
+        "0%",
+        "100%",
+        "-11 %"
+      ],
+      [
+        "Kontrast",
+        "-100%",
+        "0%",
+        "100%",
+        "10 %"
+      ],
+      [
+        "Warm/Kühl",
+        "-100%",
+        "0%",
+        "100%",
+        "-14 %"
+      ]
+    ],
+    "rays_sliders": [
+      [
+        "Intensität",
+        "0%",
+        "50%",
+        "100%",
+        "20 %"
+      ],
+      [
+        "Länge",
+        "0%",
+        "50%",
+        "100%",
+        "35 %"
+      ],
+      [
+        "Gamma",
+        "-100%",
+        "0%",
+        "100%",
+        "0 %"
+      ]
+    ],
+    "slider_parts": [
+      "Schieber",
+      "kleinster Wert",
+      "Ausgangswert",
+      "größter Wert",
+      "Zahlenfeld"
+    ],
+    "status": "PLAY   1,46 s",
+    "preset_label": "Vorlage: „{}“",
+    "playline": "Play: 1,43 (46 fps) von 0,0 bis 2,0",
+    "keyframes": "Keyframes",
+    "splash_sub": "Licht- und Bildeffekte für Ihr Schnittprogramm",
+    "letters": {
+      "A": "Navigation",
+      "B": "Effekt anpassen",
+      "C": "Vorschau",
+      "D": "Zeitleiste",
+      "E": "Projekt",
+      "F": "Schnittprogramm",
+      "G": "Hilfe"
+    }
+  },
+  "generic": {
+    "title": "Schnittprogramm",
+    "filter": {
+      "browser": "Effekte",
+      "tree": [
+        "Videoeffekte",
+        "proDAD",
+        "Vitascene"
+      ],
+      "panel": "Effekteinstellungen",
+      "rows": [
+        "Vitascene"
+      ],
+      "buttons": [
+        "Bearbeiten ..."
+      ]
+    },
+    "transition": {
+      "browser": "Effekte",
+      "tree": [
+        "Übergänge",
+        "proDAD",
+        "Vitascene"
+      ],
+      "panel": "Effekteinstellungen",
+      "rows": [
+        "Vitascene"
+      ],
+      "buttons": [
+        "Bearbeiten ..."
+      ]
+    }
+  }
+}
