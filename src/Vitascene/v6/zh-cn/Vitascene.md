@@ -108,7 +108,7 @@ Vitascene 是一套用于视频编辑软件的光效与画面特效。Vitascene 
 - 试用版：[https://www.prodad.com/Demoversion-29812.html](https://www.prodad.com/Demoversion-29812.html)
 - 从旧版本升级：[https://www.prodad.com/Upgrade-30688.html](https://www.prodad.com/Upgrade-30688.html)
 
-没有许可证时，Vitascene 以试用模式运行：可以试用所有特效，但结果带有水印。要解锁，请在 **说明** 菜单中选择 **激活...** 或 **汇入授权档 ...**（参见 [*G*](#G)）。
+没有许可证时，Vitascene 以试用模式运行：可以试用所有特效，但结果带有水印。要解锁，请在 **说明** 菜单中选择 **启用...** 或 **汇入授权档 ...**（参见 [*G*](#G)）。
 
 
 <div style="page-break-after: always;"></div>
@@ -584,9 +584,9 @@ Vitascene 始终在显卡上计算。画面是否还直接在显卡上与软件�
 
 | 命令 | 作用 |
 |---|---|
-| **手动 ...** | 打开本手册（<kbd>F1</kbd>） |
+| **使用手册 ...** | 打开本手册（<kbd>F1</kbd>） |
 | **关于 Vitascene...** | 显示版本和许可证 |
-| **激活...** / **汇入授权档 ...** | 解锁 Vitascene |
+| **启用...** / **汇入授权档 ...** | 解锁 Vitascene |
 | **服务更新 ...** | 检查新版本 |
 | **如有问题，请传送电子邮件给我们 ...** | 准备技术支持请求 |
 | **开启 Vitascene 首页 ...** | 技巧、常见问题和新闻 |

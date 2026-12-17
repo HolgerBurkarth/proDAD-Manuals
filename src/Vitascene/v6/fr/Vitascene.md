@@ -171,7 +171,7 @@ Un effet ne doit pas forcément rester identique sur toute sa durée. Avec les i
 
 > 1. Appliquez Vitascene au clip et choisissez un preset du groupe **Text/Logo + Rays** (voir [*W.1*](#workshop-quick-start)).
 
-> 2. Activez **Keyframes/Images de référence** sous la timeline.
+> 2. Activez **Images clés** sous la timeline.
 
 ![](./m/workshop-keyframes-1.png "Activer les images clés")
 
@@ -296,7 +296,7 @@ En haut se trouvent les presets, en dessous les curseurs de l'effet choisi. Chaq
 - **Bouton du milieu (par ex. « 0 % » ou « neutre ») :** remet le curseur à sa valeur par défaut.
 - **Champ numérique :** saisir la valeur exacte ; les petites flèches à côté la modifient pas à pas.
 
-Si **Keyframes/Images de référence** est activé, chaque modification crée une image clé à l'instant actuel (voir [*D.3*](#D.3)).
+Si **Images clés** est activé, chaque modification crée une image clé à l'instant actuel (voir [*D.3*](#D.3)).
 
 
 ## <a name="B.3"></a> *B.3* Source : Vidéo A et Vidéo B
@@ -308,7 +308,7 @@ Sous **Type de remplissage**, vous pouvez utiliser une couleur unie (**Unicolore
 
 ## <a name="B.4"></a> *B.4* Correction des couleurs
 
-Avec **Luminosité**, **Contraste**, **Couleur**, **Ton** et **Gamma**, vous adaptez le résultat à votre vidéo. Le bouton du milieu **neutre** réinitialise chaque valeur.
+Avec **Luminosité**, **Contraste**, **Saturation**, **Teinte** et **Gamma**, vous adaptez le résultat à votre vidéo. Le bouton du milieu **neutre** réinitialise chaque valeur.
 
 
 ## <a name="B.5"></a> *B.5* Suspendre l'effet
@@ -336,7 +336,7 @@ Le champ de pourcentage dans la barre d'outils (par ex. **50%**) détermine la t
 
 ## <a name="C.2"></a> *C.2* Qualité d'affichage
 
-Dans le menu **Prévisualisation**, choisissez entre **faible - rapide**, **Moyen**, **Bon** et **haute qualité - résultat final**. Une qualité plus faible rend l'aperçu plus fluide ; elle n'a aucune influence sur le résultat dans le logiciel de montage.
+Dans le menu **Affichage**, choisissez entre **basse - rapide**, **Moyen**, **Bon** et **haute qualité - résultat final**. Une qualité plus faible rend l'aperçu plus fluide ; elle n'a aucune influence sur le résultat dans le logiciel de montage.
 
 
 ## <a name="C.3"></a> *C.3* Aperçu calculé
@@ -371,12 +371,12 @@ La timeline représente la durée de l'effet. Le trait vertical rouge est le cur
 
 Les images clés modifient un effet dans le temps.
 
-- **Activer :** cochez **Keyframes/Images de référence** sous la timeline.
+- **Activer :** cochez **Images clés** sous la timeline.
 - **Créer :** placez le curseur temporel à l'instant voulu, puis modifiez un curseur. L'image clé apparaît sous forme de losange dans la timeline.
 - **Modifier :** placez le curseur temporel sur l'image clé et déplacez le curseur.
 - **Supprimer :** placez le curseur temporel sur l'image clé et appuyez sur <kbd>Suppr</kbd>.
 
-Entre deux images clés, Vitascene calcule lui-même les valeurs ; l'effet change donc de façon régulière. Si **Keyframes/Images de référence** est désactivé, chaque modification s'applique à toute la durée.
+Entre deux images clés, Vitascene calcule lui-même les valeurs ; l'effet change donc de façon régulière. Si **Images clés** est désactivé, chaque modification s'applique à toute la durée.
 
 L'atelier [*W.2*](#workshop-keyframes) montre un exemple pas à pas.
 
@@ -408,7 +408,7 @@ Dans le logiciel de montage, Vitascene enregistre ses réglages dans le clip. Un
 
 ## <a name="E.2"></a> *E.2* Exporter
 
-Sous **Export**, vous sortez l'effet sous forme d'**Animation** (fichier vidéo) ou de **Image par image** (séquence d'images). C'est utile pour utiliser un effet en dehors du logiciel de montage, par ex. comme arrière-plan. En utilisation normale comme plugin, c'est le logiciel de montage qui calcule ; aucun export n'est alors nécessaire.
+Sous **Export**, vous sortez l'effet sous forme d'**Animation** (fichier vidéo) ou de **Images individuelles** (séquence d'images). C'est utile pour utiliser un effet en dehors du logiciel de montage, par ex. comme arrière-plan. En utilisation normale comme plugin, c'est le logiciel de montage qui calcule ; aucun export n'est alors nécessaire.
 
 
 ## <a name="E.3"></a> *E.3* Réglages
@@ -422,7 +422,7 @@ Les projets ne contiennent pas les images et animations utilisées, seulement le
 
 ## <a name="E.4"></a> *E.4* Annuler et rétablir
 
-<kbd>Ctrl</kbd>+<kbd>Z</kbd> annule la dernière étape ; **Rétablir** dans le menu **Editer** la rétablit.
+<kbd>Ctrl</kbd>+<kbd>Z</kbd> annule la dernière étape ; **Rétablir** dans le menu **Édition** la rétablit.
 
 
 <div style="page-break-after: always;"></div>
@@ -588,10 +588,10 @@ Le menu **Aide** contient :
 
 | Commande | Action |
 |---|---|
-| **Aide ...** | Ouvrir ce manuel (<kbd>F1</kbd>) |
-| **A propos d'Vitascene ...** | Afficher la version et la licence |
+| **Manuel ...** | Ouvrir ce manuel (<kbd>F1</kbd>) |
+| **À propos de Vitascene ...** | Afficher la version et la licence |
 | **Activer...** / **Chargement du fichier de licence ...** | Débloquer Vitascene |
-| **Service de mise à jour ...** | Rechercher une version plus récente |
+| **Mise à jour ...** | Rechercher une version plus récente |
 | **Si un problème survient, envoyez-nous un E-mail...** | Préparer une demande d'assistance |
 | **Ouvrir la page d'accueil Vitascene ...** | Conseils, FAQ et nouveautés |
 

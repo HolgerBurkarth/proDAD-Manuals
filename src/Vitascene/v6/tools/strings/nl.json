@@ -13,9 +13,9 @@
   "ui": {
     "title": "Vitascene",
     "menu": [
-      "File",
+      "Bestand",
       "Bewerken",
-      "Effect",
+      "Effecten",
       "Weergave",
       "Extra's",
       "Help"
@@ -29,7 +29,7 @@
       "Video A",
       "Filter",
       "Kleurcorrectie",
-      "Trailer",
+      "Voorbeeld",
       "Exporteren",
       "Instellingen",
       "Recent geopende projecten"
@@ -84,7 +84,7 @@
         "10 %"
       ],
       [
-        "Warm/Cold",
+        "Warm/Koud",
         "-100%",
         "0%",
         "100%",

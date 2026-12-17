@@ -14,9 +14,9 @@
     "title": "Vitascene",
     "menu": [
       "Fichier",
-      "Editer",
+      "Édition",
       "Effets",
-      "Prévisualisation",
+      "Affichage",
       "Extras",
       "Aide"
     ],
@@ -84,7 +84,7 @@
         "10 %"
       ],
       [
-        "Chaudes/Froides",
+        "Chaud/Froid",
         "-100%",
         "0%",
         "100%",
@@ -124,7 +124,7 @@
     "status": "PLAY   1,46 s",
     "preset_label": "Preset : « {} »",
     "playline": "Play: 1,43 (46 fps) de 0,0 à 2,0",
-    "keyframes": "Keyframes/Images de référence",
+    "keyframes": "Images clés",
     "splash_sub": "Effets de lumière et d'image pour votre logiciel de montage",
     "letters": {
       "A": "Navigation",
