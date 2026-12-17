@@ -1,5 +1,5 @@
 {
-  "_comment": "Texte für die synthetischen Bilder (ja). Vitascene-Oberfläche: Englisch (lokalisierte UI-Texte noch nicht vorhanden).",
+  "_comment": "Texte für die synthetischen Bilder (ja). Vitascene-Oberfläche: Texte aus dem Setup 6.0.609.2 (al/*/main.genlag, epmain-resource.dat).",
   "common": {
     "clipA": "Clip A.mp4",
     "clipB": "Clip B.mp4",
@@ -13,33 +13,33 @@
   "ui": {
     "title": "Vitascene",
     "menu": [
-      "File",
-      "Edit",
-      "Effects",
-      "Display",
-      "Extras",
-      "Help"
+      "ファイル",
+      "編集",
+      "効果",
+      "表示",
+      "追加",
+      "ヘルプ"
     ],
-    "suspend": "Suspend Effect",
-    "back": "back to the editing program",
+    "suspend": "効果を一時停止",
+    "back": "編集プログラムへ戻る",
     "zoom": "50%",
     "nav": [
       "Vitascene",
-      "Filter Presets",
-      "Video A",
-      "Filter",
-      "Color Adjustment",
-      "Preview",
-      "Export",
-      "Settings",
-      "Recently opened projects"
+      "フィルター-プリセット",
+      "ビデオ A",
+      "フィルター",
+      "色調整",
+      "プレビュー",
+      "出力",
+      "設定",
+      "最後に開いたプロジェクト"
     ],
     "nav_tabs": [
-      "Navigation bar",
-      "Tree view"
+      "ナビゲーション バー",
+      "ツリー表示"
     ],
-    "presets": "Presets",
-    "search": "Search",
+    "presets": "プリセット",
+    "search": "検索",
     "filter_group": "Film Look",
     "filter_presets": [
       "Ingrid #379",
@@ -67,24 +67,24 @@
       "Rays #471",
       "Rays #475"
     ],
-    "specialisation": "Specialisation",
+    "specialisation": "特殊化",
     "sliders": [
       [
-        "Gamma",
+        "ガンマ",
         "-100%",
         "0%",
         "100%",
         "-11 %"
       ],
       [
-        "Contrast",
+        "コントラスト",
         "-100%",
         "0%",
         "100%",
         "10 %"
       ],
       [
-        "Warm/Cool",
+        "暖色 / 寒色",
         "-100%",
         "0%",
         "100%",
@@ -93,21 +93,21 @@
     ],
     "rays_sliders": [
       [
-        "Intensity",
+        "強度",
         "0%",
         "50%",
         "100%",
         "20 %"
       ],
       [
-        "Length",
+        "長さ",
         "0%",
         "50%",
         "100%",
         "35 %"
       ],
       [
-        "Gamma",
+        "ガンマ",
         "-100%",
         "0%",
         "100%",
@@ -124,7 +124,7 @@
     "status": "PLAY   1.46 s",
     "preset_label": "プリセット：「{}」",
     "playline": "Play: 1.43 (46 fps) 0.0 ～ 2.0",
-    "keyframes": "Keyframes",
+    "keyframes": "キーフレーム",
     "splash_sub": "編集ソフト用のライト＆イメージエフェクト",
     "letters": {
       "A": "ナビゲーション",

@@ -52,7 +52,7 @@ De werkwijze is eenvoudig: preset kiezen, zo nodig aanpassen, klaar. Wie verder 
 
 > Deze documentatie is geschreven door Holger Burkarth met behulp van AI.
 
-> :bulb: In deze versie staan de namen in de interface van Vitascene en van de videobewerkingsprogramma's in het Engels.
+> :bulb: In deze versie staan de namen in de interface van de videobewerkingsprogramma's in het Engels.
 
 
 <div style="page-break-after: always;"></div>
@@ -108,7 +108,7 @@ De setup installeert Vitascene en richt de plug-ins in voor alle gevonden videob
 - Proefversie: [https://www.prodad.com/Demoversion-29812.html](https://www.prodad.com/Demoversion-29812.html)
 - Upgrade van een oudere versie: [https://www.prodad.com/Upgrade-30688.html](https://www.prodad.com/Upgrade-30688.html)
 
-Zonder licentie draait Vitascene in proefmodus: u kunt alle effecten uitproberen, maar het resultaat krijgt een watermerk. Om te ontgrendelen kiest u in het menu **Help** de optie **Activate...** of **Import licence file ...** (zie [*G*](#G)).
+Zonder licentie draait Vitascene in proefmodus: u kunt alle effecten uitproberen, maar het resultaat krijgt een watermerk. Om te ontgrendelen kiest u in het menu **Help** de optie **Activeer...** of **Licentiefile laden ...** (zie [*G*](#G)).
 
 
 <div style="page-break-after: always;"></div>
@@ -156,7 +156,7 @@ Zo plaatst u een Vitascene-filter op een clip. Adobe Premiere Pro dient als voor
 
 > 4. Pas het effect zo nodig aan, bijv. helderheid of sterkte (zie [*B* Effect aanpassen](#B)).
 
-> 5. Keer terug met <kbd>F12</kbd> of met de knop **back to the editing program**. Vitascene slaat de instellingen daarbij automatisch op in de clip.
+> 5. Keer terug met <kbd>F12</kbd> of met de knop **terug naar videobewerkingsprogramma**. Vitascene slaat de instellingen daarbij automatisch op in de clip.
 
 ![](./m/workshop-quickstart-3.png "Terug naar het videobewerkingsprogramma")
 
@@ -228,8 +228,8 @@ Hebt u een effect naar wens ingesteld, sla het dan op als eigen preset en gebrui
 
 Links in het venster kiest u waaraan u werkt. De navigatie toont Vitascene naar keuze als:
 
-- **Navigation bar:** de pagina's in de volgorde waarin u meestal werkt.
-- **Tree view:** alle onderdelen van het huidige effect als boom.
+- **Structuur:** de pagina's in de volgorde waarin u meestal werkt.
+- **Indeling:** alle onderdelen van het huidige effect als boom.
 
 U schakelt onderaan de navigatie om.
 
@@ -241,19 +241,19 @@ U schakelt onderaan de navigatie om.
 
 | Gebied | Waarvoor |
 |---|---|
-| **Filter Presets** | Presets kiezen (bij een overgang de overgangspresets) |
+| **Filter-modellen** | Presets kiezen (bij een overgang de overgangspresets) |
 | **Video A** / **Video B** | Bron van het effect; in het programma de video van de clip |
 | **Filter** | De schuifregelaars van het eigenlijke effect, zie [*B*](#B) |
-| **Color Adjustment** | Helderheid, contrast, verzadiging, tint, gamma |
-| **Preview** | Een berekend voorbeeld maken, zie [*C.3*](#C.3) |
-| **Export** | Animatie of losse beelden uitvoeren, zie [*E.2*](#E.2) |
-| **Settings** | Zie [*E.3*](#E.3) |
-| **Recently opened projects** | Een eerder project openen |
+| **Kleurcorrectie** | Helderheid, contrast, verzadiging, tint, gamma |
+| **Trailer** | Een berekend voorbeeld maken, zie [*C.3*](#C.3) |
+| **Exporteren** | Animatie of losse beelden uitvoeren, zie [*E.2*](#E.2) |
+| **Instellingen** | Zie [*E.3*](#E.3) |
+| **Recent geopende projecten** | Een eerder project openen |
 
 
 ## <a name="A.2"></a> *A.2* Terug en vooruit
 
-Net als in een webbrowser springt u met **Back** en **Next** tussen de laatst bezochte pagina's. Beide opdrachten staan in het menu **Extras**.
+Net als in een webbrowser springt u met **Terug** en **Voorwaarts** tussen de laatst bezochte pagina's. Beide opdrachten staan in het menu **Extra's**.
 
 
 <div style="page-break-after: always;"></div>
@@ -278,7 +278,7 @@ Bovenaan ziet u de presets, daaronder de schuifregelaars van het gekozen effect.
 - Het zoekveld vindt presets op naam.
 - Met de knop rechtsboven kiest u de weergave van de lijst (grote of kleine pictogrammen, lijst).
 
-> :bulb: Onder de presets staat een schuifregelaar **Specialisation**. Die bundelt de belangrijkste regelaars van de gekozen preset, zonder dat u van pagina hoeft te wisselen.
+> :bulb: Onder de presets staat een schuifregelaar **Specialisatie**. Die bundelt de belangrijkste regelaars van de gekozen preset, zonder dat u van pagina hoeft te wisselen.
 
 
 ## <a name="B.2"></a> *B.2* Schuifregelaars bedienen
@@ -289,7 +289,7 @@ Naast de schuif heeft elke regelaar drie knoppen en een getalveld:
 
 - **Schuif slepen:** waarde grof wijzigen.
 - **Linker en rechter knop:** springt naar de kleinste of grootste gebruikelijke waarde.
-- **Middelste knop (bijv. "0 %" of "neutral"):** zet de regelaar terug op de beginwaarde.
+- **Middelste knop (bijv. "0 %" of "neutraal"):** zet de regelaar terug op de beginwaarde.
 - **Getalveld:** waarde exact invoeren; de kleine pijltjes ernaast wijzigen haar stapsgewijs.
 
 Als **Keyframes** is ingeschakeld, maakt elke wijziging een keyframe op het huidige tijdstip (zie [*D.3*](#D.3)).
@@ -299,17 +299,17 @@ Als **Keyframes** is ingeschakeld, maakt elke wijziging een keyframe op het huid
 
 In het videobewerkingsprogramma is **Video A** de clip waarop het filter staat. Bij een overgang is **Video A** de eerste en **Video B** de tweede clip. Normaal hoeft u hier niets in te stellen.
 
-Onder **Type of fill** kunt u in plaats van de video ook een effen kleur (**single-colour**) of een **Image / animation** gebruiken, bijv. om een logo van een effect te voorzien.
+Onder **Vultype** kunt u in plaats van de video ook een effen kleur (**Effen kleur**) of een **Grafiek / Animatie** gebruiken, bijv. om een logo van een effect te voorzien.
 
 
 ## <a name="B.4"></a> *B.4* Kleurcorrectie
 
-Met **Brightness**, **Contrast**, **Saturation**, **Hue** en **Gamma** stemt u het resultaat af op uw video. De middelste knop **neutral** zet elke waarde terug.
+Met **Helderheid**, **Contrast**, **Kleur**, **Kleurnuance** en **Gamma** stemt u het resultaat af op uw video. De middelste knop **neutraal** zet elke waarde terug.
 
 
 ## <a name="B.5"></a> *B.5* Effect onderbreken
 
-Houd de knop **Suspend Effect** boven het voorbeeld ingedrukt om de video zonder effect te zien. Zo vergelijkt u snel voor en na.
+Houd de knop **Effect onderbreken** boven het voorbeeld ingedrukt om de video zonder effect te zien. Zo vergelijkt u snel voor en na.
 
 
 <div style="page-break-after: always;"></div>
@@ -332,12 +332,12 @@ Het veld met het percentage in de werkbalk (bijv. **50%**) bepaalt hoe groot het
 
 ## <a name="C.2"></a> *C.2* Weergavekwaliteit
 
-In het menu **Display** kiest u tussen **slow - fast**, **Medium**, **Good** en **high quality - final result**. Een lagere kwaliteit maakt het voorbeeld vloeiender; op het resultaat in het videobewerkingsprogramma heeft dat geen invloed.
+In het menu **Weergave** kiest u tussen **gering - snel**, **midden**, **goed** en **hoogwaardig - eindresultaat**. Een lagere kwaliteit maakt het voorbeeld vloeiender; op het resultaat in het videobewerkingsprogramma heeft dat geen invloed.
 
 
 ## <a name="C.3"></a> *C.3* Berekend voorbeeld
 
-Is een effect te zwaar om vloeiend af te spelen, bereken dan via **Preview** in de navigatie een voorbeeldanimatie. Die speelt daarna op volle snelheid af.
+Is een effect te zwaar om vloeiend af te spelen, bereken dan via **Trailer** in de navigatie een voorbeeldanimatie. Die speelt daarna op volle snelheid af.
 
 
 <div style="page-break-after: always;"></div>
@@ -395,30 +395,30 @@ In het videobewerkingsprogramma slaat Vitascene zijn instellingen op in de clip.
 
 | Opdracht | Werking |
 |---|---|
-| **New project** | Beginnen met een leeg effect |
-| **Open ...** | Een opgeslagen Vitascene-project laden |
-| **Save** / **Save as ...** | Het project opslaan |
-| **Append project ...** | Een ander project achteraan toevoegen |
-| **back to the editing program** | Opslaan en terugkeren naar het programma (<kbd>F12</kbd>) |
+| **Nieuw project** | Beginnen met een leeg effect |
+| **Openen ...** | Een opgeslagen Vitascene-project laden |
+| **Opslaan** / **Opslaan als ...** | Het project opslaan |
+| **Projekt anhängen ...** | Een ander project achteraan toevoegen |
+| **terug naar videobewerkingsprogramma** | Opslaan en terugkeren naar het programma (<kbd>F12</kbd>) |
 
 
 ## <a name="E.2"></a> *E.2* Exporteren
 
-Onder **Export** voert u het effect uit als **Animation** (videobestand) of als **Single frames** (beeldreeks). Dat is handig om een effect buiten het videobewerkingsprogramma te gebruiken, bijv. als achtergrond. Bij normaal gebruik als plug-in rendert het videobewerkingsprogramma; exporteren is dan niet nodig.
+Onder **Exporteren** voert u het effect uit als **Animatie** (videobestand) of als **Afzonderlijke beelden** (beeldreeks). Dat is handig om een effect buiten het videobewerkingsprogramma te gebruiken, bijv. als achtergrond. Bij normaal gebruik als plug-in rendert het videobewerkingsprogramma; exporteren is dan niet nodig.
 
 
 ## <a name="E.3"></a> *E.3* Instellingen
 
 ### <a name="E.3.1"></a> *E.3.1* Zoekpaden voor afbeeldingen en animaties
 
-Projecten bevatten de gebruikte afbeeldingen en animaties niet zelf, alleen hun pad. Opent u een project op een andere computer, dan zoekt Vitascene ontbrekende bestanden in de mappen die hier staan. Met **New** voegt u een map toe, met **Remove** verwijdert u die.
+Projecten bevatten de gebruikte afbeeldingen en animaties niet zelf, alleen hun pad. Opent u een project op een andere computer, dan zoekt Vitascene ontbrekende bestanden in de mappen die hier staan. Met **Nieuw** voegt u een map toe, met **Verwijderen** verwijdert u die.
 
 > :exclamation: Submappen worden niet doorzocht.
 
 
 ## <a name="E.4"></a> *E.4* Ongedaan maken en opnieuw
 
-<kbd>Ctrl</kbd>+<kbd>Z</kbd> maakt de laatste stap ongedaan; **Redo** in het menu **Edit** haalt hem terug.
+<kbd>Ctrl</kbd>+<kbd>Z</kbd> maakt de laatste stap ongedaan; **Herstellen** in het menu **Bewerken** haalt hem terug.
 
 
 <div style="page-break-after: always;"></div>
@@ -584,12 +584,12 @@ In het menu **Help** vindt u:
 
 | Opdracht | Werking |
 |---|---|
-| **Manual ...** | Deze handleiding openen (<kbd>F1</kbd>) |
-| **About Vitascene ...** | Versie en licentie tonen |
-| **Activate...** / **Import licence file ...** | Vitascene ontgrendelen |
+| **Gebruiksaanwijzing ...** | Deze handleiding openen (<kbd>F1</kbd>) |
+| **Over Vitascene ...** | Versie en licentie tonen |
+| **Activeer...** / **Licentiefile laden ...** | Vitascene ontgrendelen |
 | **Service update ...** | Naar een nieuwere versie zoeken |
-| **In case of problems, please send us an E-mail...** | Een supportaanvraag voorbereiden |
-| **Open Vitascene homepage...** | Tips, FAQ en nieuws |
+| **Bij probleem email schrijven ...** | Een supportaanvraag voorbereiden |
+| **Vitascene homepage openen ...** | Tips, FAQ en nieuws |
 
 Op internet:
 

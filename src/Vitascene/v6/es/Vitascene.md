@@ -52,7 +52,7 @@ El manejo es sencillo: elegir un preset, ajustarlo si hace falta y listo. Si qui
 
 > Esta documentación ha sido escrita por Holger Burkarth con ayuda de IA.
 
-> :bulb: En esta versión, los nombres de la interfaz de Vitascene y de los programas de edición aparecen en inglés.
+> :bulb: En esta versión, los nombres de la interfaz de los programas de edición aparecen en inglés.
 
 
 <div style="page-break-after: always;"></div>
@@ -108,7 +108,7 @@ El instalador instala Vitascene y configura los plugins para todos los programas
 - Versión de prueba: [https://www.prodad.com/Demoversion-29812.html](https://www.prodad.com/Demoversion-29812.html)
 - Actualización desde una versión anterior: [https://www.prodad.com/Upgrade-30688.html](https://www.prodad.com/Upgrade-30688.html)
 
-Sin licencia, Vitascene funciona en modo de prueba: puede probar todos los efectos, pero el resultado lleva una marca de agua. Para desbloquearlo, elija **Activate...** o **Import licence file ...** en el menú **Help** (vea [*G*](#G)).
+Sin licencia, Vitascene funciona en modo de prueba: puede probar todos los efectos, pero el resultado lleva una marca de agua. Para desbloquearlo, elija **Activar...** o **Cargar fichero de licencia ...** en el menú **Ayuda** (vea [*G*](#G)).
 
 
 <div style="page-break-after: always;"></div>
@@ -156,7 +156,7 @@ Así se aplica un filtro de Vitascene a un clip. El ejemplo es Adobe Premiere Pr
 
 > 4. Ajuste el efecto si hace falta, p. ej. el brillo o la intensidad (vea [*B* Ajustar el efecto](#B)).
 
-> 5. Vuelva con <kbd>F12</kbd> o con el botón **back to the editing program**. Vitascene guarda los ajustes automáticamente en el clip.
+> 5. Vuelva con <kbd>F12</kbd> o con el botón **Volver al programa de edición**. Vitascene guarda los ajustes automáticamente en el clip.
 
 ![](./m/workshop-quickstart-3.png "Volver al programa de edición")
 
@@ -171,7 +171,7 @@ Un efecto no tiene que ser igual durante toda su duración. Con fotogramas clave
 
 > 1. Aplique Vitascene al clip y elija un preset del grupo **Text/Logo + Rays** (vea [*W.1*](#workshop-quick-start)).
 
-> 2. Active **Keyframes** debajo de la línea de tiempo.
+> 2. Active **Fotogramas clave** debajo de la línea de tiempo.
 
 ![](./m/workshop-keyframes-1.png "Activar fotogramas clave")
 
@@ -228,8 +228,8 @@ Cuando haya ajustado un efecto a su gusto, guárdelo como preset propio y reutil
 
 A la izquierda de la ventana elige en qué está trabajando. La navegación muestra Vitascene, a elegir, como:
 
-- **Navigation bar:** las páginas en el orden habitual de trabajo.
-- **Tree view:** todos los elementos del efecto actual en forma de árbol.
+- **Menú:** las páginas en el orden habitual de trabajo.
+- **Vista de árbol:** todos los elementos del efecto actual en forma de árbol.
 
 El cambio se hace en la parte inferior de la navegación.
 
@@ -241,19 +241,19 @@ El cambio se hace en la parte inferior de la navegación.
 
 | Área | Para qué |
 |---|---|
-| **Filter Presets** | Elegir presets (en una transición, los presets de transición) |
-| **Video A** / **Video B** | Origen del efecto; en el programa de edición, el vídeo del clip |
-| **Filter** | Los controles del efecto propiamente dicho, vea [*B*](#B) |
-| **Color Adjustment** | Brillo, contraste, saturación, tono, gamma |
-| **Preview** | Crear una vista previa calculada, vea [*C.3*](#C.3) |
-| **Export** | Exportar una animación o imágenes sueltas, vea [*E.2*](#E.2) |
-| **Settings** | Vea [*E.3*](#E.3) |
-| **Recently opened projects** | Abrir un proyecto anterior |
+| **Plantillas de filtro** | Elegir presets (en una transición, los presets de transición) |
+| **Vídeo A** / **Vídeo B** | Origen del efecto; en el programa de edición, el vídeo del clip |
+| **Filtro** | Los controles del efecto propiamente dicho, vea [*B*](#B) |
+| **Corrección del color** | Brillo, contraste, saturación, tono, gamma |
+| **Vista previa** | Crear una vista previa calculada, vea [*C.3*](#C.3) |
+| **Exportar** | Exportar una animación o imágenes sueltas, vea [*E.2*](#E.2) |
+| **Ajustes** | Vea [*E.3*](#E.3) |
+| **Últimos proyectos** | Abrir un proyecto anterior |
 
 
 ## <a name="A.2"></a> *A.2* Atrás y adelante
 
-Como en un navegador web, con **Back** y **Next** salta entre las últimas páginas visitadas. Ambos comandos están en el menú **Extras**.
+Como en un navegador web, con **Anterior** y **Siguiente** salta entre las últimas páginas visitadas. Ambos comandos están en el menú **Herramientas**.
 
 
 <div style="page-break-after: always;"></div>
@@ -266,7 +266,7 @@ Arriba ve los presets y debajo los controles del efecto elegido. Cada preset es 
 
 + [*B.1* Elegir un preset](#B.1)
 + [*B.2* Usar los controles](#B.2)
-+ [*B.3* Origen: Video A y Video B](#B.3)
++ [*B.3* Origen: Vídeo A y Vídeo B](#B.3)
 + [*B.4* Corrección de color](#B.4)
 + [*B.5* Suspender el efecto](#B.5)
 
@@ -278,7 +278,7 @@ Arriba ve los presets y debajo los controles del efecto elegido. Cada preset es 
 - El campo de búsqueda encuentra presets por su nombre.
 - Con el botón de arriba a la derecha elige la vista de la lista (iconos grandes o pequeños, lista).
 
-> :bulb: Debajo de los presets hay un control **Specialisation**. Reúne los controles más importantes del preset elegido, sin tener que cambiar de página.
+> :bulb: Debajo de los presets hay un control **Especialización**. Reúne los controles más importantes del preset elegido, sin tener que cambiar de página.
 
 
 ## <a name="B.2"></a> *B.2* Usar los controles
@@ -289,27 +289,27 @@ Junto al control deslizante, cada ajuste tiene tres botones y un campo numérico
 
 - **Arrastrar el control:** cambiar el valor de forma aproximada.
 - **Botón izquierdo y derecho:** salta al valor habitual más pequeño o más grande.
-- **Botón central (p. ej. «0 %» o «neutral»):** devuelve el control a su valor inicial.
+- **Botón central (p. ej. «0 %» o «Neutral»):** devuelve el control a su valor inicial.
 - **Campo numérico:** escribir el valor exacto; las flechitas de al lado lo cambian paso a paso.
 
-Si **Keyframes** está activado, cada cambio crea un fotograma clave en el instante actual (vea [*D.3*](#D.3)).
+Si **Fotogramas clave** está activado, cada cambio crea un fotograma clave en el instante actual (vea [*D.3*](#D.3)).
 
 
-## <a name="B.3"></a> *B.3* Origen: Video A y Video B
+## <a name="B.3"></a> *B.3* Origen: Vídeo A y Vídeo B
 
-En el programa de edición, **Video A** es el clip sobre el que está el filtro. En una transición, **Video A** es el primer clip y **Video B** el segundo. Normalmente no tiene que ajustar nada aquí.
+En el programa de edición, **Vídeo A** es el clip sobre el que está el filtro. En una transición, **Vídeo A** es el primer clip y **Vídeo B** el segundo. Normalmente no tiene que ajustar nada aquí.
 
-En **Type of fill** puede usar, en lugar del vídeo, un color único (**single-colour**) o una **Image / animation**, p. ej. para aplicar un efecto a un logotipo.
+En **Tipo de relleno** puede usar, en lugar del vídeo, un color único (**Unicolor**) o una **Imagen / Animación**, p. ej. para aplicar un efecto a un logotipo.
 
 
 ## <a name="B.4"></a> *B.4* Corrección de color
 
-Con **Brightness**, **Contrast**, **Saturation**, **Hue** y **Gamma** adapta el resultado a su vídeo. El botón central **neutral** restablece cada valor.
+Con **Brillo**, **Contraste**, **Color**, **Tonalidad** y **Gamma** adapta el resultado a su vídeo. El botón central **Neutral** restablece cada valor.
 
 
 ## <a name="B.5"></a> *B.5* Suspender el efecto
 
-Mantenga pulsado el botón **Suspend Effect** sobre la vista previa para ver el vídeo sin el efecto. Así compara rápidamente el antes y el después.
+Mantenga pulsado el botón **Anular efecto** sobre la vista previa para ver el vídeo sin el efecto. Así compara rápidamente el antes y el después.
 
 
 <div style="page-break-after: always;"></div>
@@ -332,12 +332,12 @@ El campo con el porcentaje en la barra de herramientas (p. ej. **50%**) determin
 
 ## <a name="C.2"></a> *C.2* Calidad de visualización
 
-En el menú **Display** elija entre **slow - fast**, **Medium**, **Good** y **high quality - final result**. Una calidad menor hace la vista previa más fluida; no influye en el resultado del programa de edición.
+En el menú **Ver** elija entre **Baja - rápida**, **Media**, **Buena** y **Alta calidad - Resultado final**. Una calidad menor hace la vista previa más fluida; no influye en el resultado del programa de edición.
 
 
 ## <a name="C.3"></a> *C.3* Vista previa calculada
 
-Si un efecto es demasiado complejo para reproducirse con fluidez, calcule una animación de vista previa con **Preview** en la navegación. Después se reproduce a velocidad completa.
+Si un efecto es demasiado complejo para reproducirse con fluidez, calcule una animación de vista previa con **Vista previa** en la navegación. Después se reproduce a velocidad completa.
 
 
 <div style="page-break-after: always;"></div>
@@ -367,12 +367,12 @@ La línea de tiempo representa la duración del efecto. La línea vertical roja 
 
 Con los fotogramas clave cambia un efecto a lo largo del tiempo.
 
-- **Activar:** marque **Keyframes** debajo de la línea de tiempo.
+- **Activar:** marque **Fotogramas clave** debajo de la línea de tiempo.
 - **Crear:** coloque el cursor de tiempo en el instante deseado y cambie un control. El fotograma clave aparece como un rombo en la línea de tiempo.
 - **Cambiar:** coloque el cursor de tiempo sobre el fotograma clave y mueva el control.
 - **Eliminar:** coloque el cursor de tiempo sobre el fotograma clave y pulse <kbd>Supr</kbd>.
 
-Entre dos fotogramas clave, Vitascene calcula los valores por sí mismo, de modo que el efecto cambia de forma uniforme. Si **Keyframes** está desactivado, cada cambio se aplica a toda la duración.
+Entre dos fotogramas clave, Vitascene calcula los valores por sí mismo, de modo que el efecto cambia de forma uniforme. Si **Fotogramas clave** está desactivado, cada cambio se aplica a toda la duración.
 
 El taller [*W.2*](#workshop-keyframes) muestra un ejemplo paso a paso.
 
@@ -391,34 +391,34 @@ El taller [*W.2*](#workshop-keyframes) muestra un ejemplo paso a paso.
 
 ## <a name="E.1"></a> *E.1* Proyecto
 
-En el programa de edición, Vitascene guarda sus ajustes en el clip. Solo necesita un proyecto propio si quiere conservar o compartir un efecto. Los comandos están en el menú **File** y en la barra de herramientas:
+En el programa de edición, Vitascene guarda sus ajustes en el clip. Solo necesita un proyecto propio si quiere conservar o compartir un efecto. Los comandos están en el menú **Fichero** y en la barra de herramientas:
 
 | Comando | Función |
 |---|---|
-| **New project** | Empezar con un efecto vacío |
-| **Open ...** | Cargar un proyecto de Vitascene guardado |
-| **Save** / **Save as ...** | Guardar el proyecto |
-| **Append project ...** | Añadir otro proyecto al final |
-| **back to the editing program** | Guardar y volver al programa de edición (<kbd>F12</kbd>) |
+| **Nuevo proyecto** | Empezar con un efecto vacío |
+| **Abrir ...** | Cargar un proyecto de Vitascene guardado |
+| **Guardar** / **Guardar como ...** | Guardar el proyecto |
+| **Agregar proyecto ...** | Añadir otro proyecto al final |
+| **Volver al programa de edición** | Guardar y volver al programa de edición (<kbd>F12</kbd>) |
 
 
 ## <a name="E.2"></a> *E.2* Exportar
 
-En **Export** saca el efecto como **Animation** (archivo de vídeo) o como **Single frames** (secuencia de imágenes). Es útil para usar un efecto fuera del programa de edición, p. ej. como fondo. En el uso normal como plugin, el programa de edición se encarga del render, así que no hace falta exportar.
+En **Exportar** saca el efecto como **Animación** (archivo de vídeo) o como **Imagen a imagen** (secuencia de imágenes). Es útil para usar un efecto fuera del programa de edición, p. ej. como fondo. En el uso normal como plugin, el programa de edición se encarga del render, así que no hace falta exportar.
 
 
 ## <a name="E.3"></a> *E.3* Ajustes
 
 ### <a name="E.3.1"></a> *E.3.1* Rutas de búsqueda para imágenes y animaciones
 
-Los proyectos no contienen las imágenes y animaciones utilizadas, solo su ruta. Si abre un proyecto en otro ordenador, Vitascene busca los archivos que faltan en las carpetas indicadas aquí. Con **New** añade una carpeta y con **Remove** la elimina.
+Los proyectos no contienen las imágenes y animaciones utilizadas, solo su ruta. Si abre un proyecto en otro ordenador, Vitascene busca los archivos que faltan en las carpetas indicadas aquí. Con **Nuevo** añade una carpeta y con **Eliminar** la elimina.
 
 > :exclamation: No se buscan subcarpetas.
 
 
 ## <a name="E.4"></a> *E.4* Deshacer y rehacer
 
-<kbd>Ctrl</kbd>+<kbd>Z</kbd> deshace el último paso; **Redo** en el menú **Edit** lo recupera.
+<kbd>Ctrl</kbd>+<kbd>Z</kbd> deshace el último paso; **Restablecer** en el menú **Edición** lo recupera.
 
 
 <div style="page-break-after: always;"></div>
@@ -580,16 +580,16 @@ Vitascene calcula siempre en la tarjeta gráfica. Que las imágenes se intercamb
 
 # <a name="G"></a> *G* Ayuda, información, actualizaciones
 
-En el menú **Help** encontrará:
+En el menú **Ayuda** encontrará:
 
 | Comando | Función |
 |---|---|
 | **Manual ...** | Abrir este manual (<kbd>F1</kbd>) |
-| **About Vitascene ...** | Mostrar versión y licencia |
-| **Activate...** / **Import licence file ...** | Desbloquear Vitascene |
-| **Service update ...** | Buscar una versión más reciente |
-| **In case of problems, please send us an E-mail...** | Preparar una solicitud de soporte |
-| **Open Vitascene homepage...** | Consejos, preguntas frecuentes y novedades |
+| **Acerca de Vitascene ...** | Mostrar versión y licencia |
+| **Activar...** / **Cargar fichero de licencia ...** | Desbloquear Vitascene |
+| **Servicio de actualización ...** | Buscar una versión más reciente |
+| **Envíe un e-mail al servicio de asistencia ...** | Preparar una solicitud de soporte |
+| **Abrir el sitio Web de Vitascene ...** | Consejos, preguntas frecuentes y novedades |
 
 En Internet:
 

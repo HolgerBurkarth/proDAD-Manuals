@@ -1,5 +1,5 @@
 {
-  "_comment": "Texte für die synthetischen Bilder (zh-cn). Vitascene-Oberfläche: Englisch (lokalisierte UI-Texte noch nicht vorhanden).",
+  "_comment": "Texte für die synthetischen Bilder (zh-cn). Vitascene-Oberfläche: Texte aus dem Setup 6.0.609.2 (al/*/main.genlag, epmain-resource.dat).",
   "common": {
     "clipA": "Clip A.mp4",
     "clipB": "Clip B.mp4",
@@ -13,33 +13,33 @@
   "ui": {
     "title": "Vitascene",
     "menu": [
-      "File",
-      "Edit",
-      "Effects",
-      "Display",
-      "Extras",
-      "Help"
+      "档案",
+      "编辑",
+      "特效",
+      "检视",
+      "其他功能",
+      "说明"
     ],
-    "suspend": "Suspend Effect",
-    "back": "back to the editing program",
+    "suspend": "暂停特效",
+    "back": "回到编辑程式",
     "zoom": "50%",
     "nav": [
       "Vitascene",
-      "Filter Presets",
-      "Video A",
-      "Filter",
-      "Color Adjustment",
-      "Preview",
-      "Export",
-      "Settings",
-      "Recently opened projects"
+      "滤镜 - 预设项目",
+      "视频 A",
+      "滤镜",
+      "颜色调整",
+      "预览",
+      "汇出",
+      "设定",
+      "最近打开的项目"
     ],
     "nav_tabs": [
-      "Navigation bar",
-      "Tree view"
+      "导览列",
+      "树状检视"
     ],
-    "presets": "Presets",
-    "search": "Search",
+    "presets": "预设项目",
+    "search": "搜索",
     "filter_group": "Film Look",
     "filter_presets": [
       "Ingrid #379",
@@ -67,24 +67,24 @@
       "Rays #471",
       "Rays #475"
     ],
-    "specialisation": "Specialisation",
+    "specialisation": "特殊化",
     "sliders": [
       [
-        "Gamma",
+        "Gamma 值",
         "-100%",
         "0%",
         "100%",
         "-11 %"
       ],
       [
-        "Contrast",
+        "对比度",
         "-100%",
         "0%",
         "100%",
         "10 %"
       ],
       [
-        "Warm/Cool",
+        "暖/冷",
         "-100%",
         "0%",
         "100%",
@@ -93,21 +93,21 @@
     ],
     "rays_sliders": [
       [
-        "Intensity",
+        "密度",
         "0%",
         "50%",
         "100%",
         "20 %"
       ],
       [
-        "Length",
+        "长度",
         "0%",
         "50%",
         "100%",
         "35 %"
       ],
       [
-        "Gamma",
+        "Gamma 值",
         "-100%",
         "0%",
         "100%",
@@ -124,7 +124,7 @@
     "status": "PLAY   1.46 s",
     "preset_label": "预设：“{}”",
     "playline": "Play: 1.43 (46 fps) 0.0 至 2.0",
-    "keyframes": "Keyframes",
+    "keyframes": "主画格",
     "splash_sub": "适用于视频编辑软件的光效与图像特效",
     "letters": {
       "A": "导航",

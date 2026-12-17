@@ -1,5 +1,5 @@
 {
-  "_comment": "Texte für die synthetischen Bilder (nl). Vitascene-Oberfläche: Englisch (lokalisierte UI-Texte noch nicht vorhanden).",
+  "_comment": "Texte für die synthetischen Bilder (nl). Vitascene-Oberfläche: Texte aus dem Setup 6.0.609.2 (al/*/main.genlag, epmain-resource.dat).",
   "common": {
     "clipA": "Clip A.mp4",
     "clipB": "Clip B.mp4",
@@ -14,32 +14,32 @@
     "title": "Vitascene",
     "menu": [
       "File",
-      "Edit",
-      "Effects",
-      "Display",
-      "Extras",
+      "Bewerken",
+      "Effect",
+      "Weergave",
+      "Extra's",
       "Help"
     ],
-    "suspend": "Suspend Effect",
-    "back": "back to the editing program",
+    "suspend": "Effect onderbreken",
+    "back": "terug naar videobewerkingsprogramma",
     "zoom": "50%",
     "nav": [
       "Vitascene",
-      "Filter Presets",
+      "Filter-modellen",
       "Video A",
       "Filter",
-      "Color Adjustment",
-      "Preview",
-      "Export",
-      "Settings",
-      "Recently opened projects"
+      "Kleurcorrectie",
+      "Trailer",
+      "Exporteren",
+      "Instellingen",
+      "Recent geopende projecten"
     ],
     "nav_tabs": [
-      "Navigation bar",
-      "Tree view"
+      "Structuur",
+      "Indeling"
     ],
-    "presets": "Presets",
-    "search": "Search",
+    "presets": "Modellen",
+    "search": "Zoeken",
     "filter_group": "Film Look",
     "filter_presets": [
       "Ingrid #379",
@@ -67,7 +67,7 @@
       "Rays #471",
       "Rays #475"
     ],
-    "specialisation": "Specialisation",
+    "specialisation": "Specialisatie",
     "sliders": [
       [
         "Gamma",
@@ -84,7 +84,7 @@
         "10 %"
       ],
       [
-        "Warm/Cool",
+        "Warm/Cold",
         "-100%",
         "0%",
         "100%",
@@ -93,14 +93,14 @@
     ],
     "rays_sliders": [
       [
-        "Intensity",
+        "Intensiteit",
         "0%",
         "50%",
         "100%",
         "20 %"
       ],
       [
-        "Length",
+        "Uitbreiding",
         "0%",
         "50%",
         "100%",

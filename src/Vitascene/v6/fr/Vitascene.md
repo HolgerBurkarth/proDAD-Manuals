@@ -52,7 +52,7 @@ Le principe est simple : choisir un preset, l'ajuster si nécessaire, c'est fini
 
 > Cette documentation a été rédigée par Holger Burkarth avec l'aide de l'IA.
 
-> :bulb: Les noms de l'interface de Vitascene et des logiciels de montage sont indiqués en anglais dans cette version.
+> :bulb: Les noms de l'interface des logiciels de montage sont indiqués en anglais dans cette version.
 
 
 <div style="page-break-after: always;"></div>
@@ -108,7 +108,7 @@ Le programme d'installation installe Vitascene et configure les plugins pour tou
 - Version d'essai : [https://www.prodad.com/Demoversion-29812.html](https://www.prodad.com/Demoversion-29812.html)
 - Mise à niveau depuis une version antérieure : [https://www.prodad.com/Upgrade-30688.html](https://www.prodad.com/Upgrade-30688.html)
 
-Sans licence, Vitascene fonctionne en mode d'essai : vous pouvez essayer tous les effets, mais le résultat porte un filigrane. Pour le débloquer, choisissez **Activate...** ou **Import licence file ...** dans le menu **Help** (voir [*G*](#G)).
+Sans licence, Vitascene fonctionne en mode d'essai : vous pouvez essayer tous les effets, mais le résultat porte un filigrane. Pour le débloquer, choisissez **Activer...** ou **Chargement du fichier de licence ...** dans le menu **Aide** (voir [*G*](#G)).
 
 
 <div style="page-break-after: always;"></div>
@@ -156,7 +156,7 @@ Voici comment appliquer un filtre Vitascene à un clip. L'exemple est Adobe Prem
 
 > 4. Ajustez l'effet si nécessaire, par ex. la luminosité ou l'intensité (voir [*B* Ajuster l'effet](#B)).
 
-> 5. Revenez avec <kbd>F12</kbd> ou avec le bouton **back to the editing program**. Vitascene enregistre automatiquement les réglages dans le clip.
+> 5. Revenez avec <kbd>F12</kbd> ou avec le bouton **Retour au programme d'édition**. Vitascene enregistre automatiquement les réglages dans le clip.
 
 ![](./m/workshop-quickstart-3.png "Retour au logiciel de montage")
 
@@ -171,7 +171,7 @@ Un effet ne doit pas forcément rester identique sur toute sa durée. Avec les i
 
 > 1. Appliquez Vitascene au clip et choisissez un preset du groupe **Text/Logo + Rays** (voir [*W.1*](#workshop-quick-start)).
 
-> 2. Activez **Keyframes** sous la timeline.
+> 2. Activez **Keyframes/Images de référence** sous la timeline.
 
 ![](./m/workshop-keyframes-1.png "Activer les images clés")
 
@@ -230,8 +230,8 @@ Lorsque vous avez réglé un effet à votre goût, enregistrez-le comme preset p
 
 À gauche de la fenêtre, vous choisissez sur quoi vous travaillez. La navigation affiche Vitascene au choix comme :
 
-- **Navigation bar :** les pages dans l'ordre de travail habituel.
-- **Tree view :** tous les éléments de l'effet actuel sous forme d'arborescence.
+- **Navigation :** les pages dans l'ordre de travail habituel.
+- **Arborescence :** tous les éléments de l'effet actuel sous forme d'arborescence.
 
 Le basculement se fait en bas de la navigation.
 
@@ -243,19 +243,19 @@ Le basculement se fait en bas de la navigation.
 
 | Zone | Rôle |
 |---|---|
-| **Filter Presets** | Choisir les presets (dans une transition, les presets de transition) |
-| **Video A** / **Video B** | Source de l'effet ; dans le logiciel de montage, la vidéo du clip |
-| **Filter** | Les curseurs de l'effet proprement dit, voir [*B*](#B) |
-| **Color Adjustment** | Luminosité, contraste, saturation, teinte, gamma |
-| **Preview** | Créer un aperçu calculé, voir [*C.3*](#C.3) |
+| **Modèles de filtres** | Choisir les presets (dans une transition, les presets de transition) |
+| **Vidéo A** / **Vidéo B** | Source de l'effet ; dans le logiciel de montage, la vidéo du clip |
+| **Filtres** | Les curseurs de l'effet proprement dit, voir [*B*](#B) |
+| **Correction des couleurs** | Luminosité, contraste, saturation, teinte, gamma |
+| **Prévisualisation** | Créer un aperçu calculé, voir [*C.3*](#C.3) |
 | **Export** | Sortir une animation ou des images fixes, voir [*E.2*](#E.2) |
-| **Settings** | Voir [*E.3*](#E.3) |
-| **Recently opened projects** | Ouvrir un projet antérieur |
+| **Paramètres** | Voir [*E.3*](#E.3) |
+| **Projets récents** | Ouvrir un projet antérieur |
 
 
 ## <a name="A.2"></a> *A.2* Précédent et suivant
 
-Comme dans un navigateur web, **Back** et **Next** permettent de passer d'une page récemment visitée à l'autre. Les deux commandes se trouvent dans le menu **Extras**.
+Comme dans un navigateur web, **Précédent** et **Suivant** permettent de passer d'une page récemment visitée à l'autre. Les deux commandes se trouvent dans le menu **Extras**.
 
 
 <div style="page-break-after: always;"></div>
@@ -268,7 +268,7 @@ En haut se trouvent les presets, en dessous les curseurs de l'effet choisi. Chaq
 
 + [*B.1* Choisir un preset](#B.1)
 + [*B.2* Utiliser les curseurs](#B.2)
-+ [*B.3* Source : Video A et Video B](#B.3)
++ [*B.3* Source : Vidéo A et Vidéo B](#B.3)
 + [*B.4* Correction des couleurs](#B.4)
 + [*B.5* Suspendre l'effet](#B.5)
 
@@ -280,7 +280,7 @@ En haut se trouvent les presets, en dessous les curseurs de l'effet choisi. Chaq
 - Le champ de recherche trouve les presets par leur nom.
 - Le bouton en haut à droite permet de choisir l'affichage de la liste (grandes ou petites icônes, liste).
 
-> :bulb: Sous les presets se trouve un curseur **Specialisation**. Il rassemble les curseurs les plus importants du preset choisi, sans changer de page.
+> :bulb: Sous les presets se trouve un curseur **Spécialisation**. Il rassemble les curseurs les plus importants du preset choisi, sans changer de page.
 
 <!-- TODO: Regler "Spezialisierung" in 6.0 prüfen. -->
 
@@ -293,27 +293,27 @@ En haut se trouvent les presets, en dessous les curseurs de l'effet choisi. Chaq
 
 - **Faire glisser le curseur :** modifier la valeur grossièrement.
 - **Bouton gauche et droit :** passe à la plus petite ou à la plus grande valeur usuelle.
-- **Bouton du milieu (par ex. « 0 % » ou « neutral ») :** remet le curseur à sa valeur par défaut.
+- **Bouton du milieu (par ex. « 0 % » ou « neutre ») :** remet le curseur à sa valeur par défaut.
 - **Champ numérique :** saisir la valeur exacte ; les petites flèches à côté la modifient pas à pas.
 
-Si **Keyframes** est activé, chaque modification crée une image clé à l'instant actuel (voir [*D.3*](#D.3)).
+Si **Keyframes/Images de référence** est activé, chaque modification crée une image clé à l'instant actuel (voir [*D.3*](#D.3)).
 
 
-## <a name="B.3"></a> *B.3* Source : Video A et Video B
+## <a name="B.3"></a> *B.3* Source : Vidéo A et Vidéo B
 
-Dans le logiciel de montage, **Video A** est le clip sur lequel se trouve le filtre. Dans une transition, **Video A** est le premier et **Video B** le second clip. En général, rien n'est à régler ici.
+Dans le logiciel de montage, **Vidéo A** est le clip sur lequel se trouve le filtre. Dans une transition, **Vidéo A** est le premier et **Vidéo B** le second clip. En général, rien n'est à régler ici.
 
-Sous **Type of fill**, vous pouvez utiliser une couleur unie (**single-colour**) ou une **Image / animation** à la place de la vidéo, par ex. pour appliquer un effet à un logo.
+Sous **Type de remplissage**, vous pouvez utiliser une couleur unie (**Unicolore**) ou une **Image / Animation** à la place de la vidéo, par ex. pour appliquer un effet à un logo.
 
 
 ## <a name="B.4"></a> *B.4* Correction des couleurs
 
-Avec **Brightness**, **Contrast**, **Saturation**, **Hue** et **Gamma**, vous adaptez le résultat à votre vidéo. Le bouton du milieu **neutral** réinitialise chaque valeur.
+Avec **Luminosité**, **Contraste**, **Couleur**, **Ton** et **Gamma**, vous adaptez le résultat à votre vidéo. Le bouton du milieu **neutre** réinitialise chaque valeur.
 
 
 ## <a name="B.5"></a> *B.5* Suspendre l'effet
 
-Maintenez le bouton **Suspend Effect** au-dessus de l'aperçu enfoncé pour voir la vidéo sans l'effet. Vous comparez ainsi rapidement avant et après.
+Maintenez le bouton **Arrêter l'effet** au-dessus de l'aperçu enfoncé pour voir la vidéo sans l'effet. Vous comparez ainsi rapidement avant et après.
 
 
 <div style="page-break-after: always;"></div>
@@ -336,12 +336,12 @@ Le champ de pourcentage dans la barre d'outils (par ex. **50%**) détermine la t
 
 ## <a name="C.2"></a> *C.2* Qualité d'affichage
 
-Dans le menu **Display**, choisissez entre **slow - fast**, **Medium**, **Good** et **high quality - final result**. Une qualité plus faible rend l'aperçu plus fluide ; elle n'a aucune influence sur le résultat dans le logiciel de montage.
+Dans le menu **Prévisualisation**, choisissez entre **faible - rapide**, **Moyen**, **Bon** et **haute qualité - résultat final**. Une qualité plus faible rend l'aperçu plus fluide ; elle n'a aucune influence sur le résultat dans le logiciel de montage.
 
 
 ## <a name="C.3"></a> *C.3* Aperçu calculé
 
-Si un effet est trop lourd pour être lu de façon fluide, calculez une animation d'aperçu via **Preview** dans la navigation. Elle est ensuite lue à pleine vitesse.
+Si un effet est trop lourd pour être lu de façon fluide, calculez une animation d'aperçu via **Prévisualisation** dans la navigation. Elle est ensuite lue à pleine vitesse.
 
 
 <div style="page-break-after: always;"></div>
@@ -371,12 +371,12 @@ La timeline représente la durée de l'effet. Le trait vertical rouge est le cur
 
 Les images clés modifient un effet dans le temps.
 
-- **Activer :** cochez **Keyframes** sous la timeline.
+- **Activer :** cochez **Keyframes/Images de référence** sous la timeline.
 - **Créer :** placez le curseur temporel à l'instant voulu, puis modifiez un curseur. L'image clé apparaît sous forme de losange dans la timeline.
 - **Modifier :** placez le curseur temporel sur l'image clé et déplacez le curseur.
 - **Supprimer :** placez le curseur temporel sur l'image clé et appuyez sur <kbd>Suppr</kbd>.
 
-Entre deux images clés, Vitascene calcule lui-même les valeurs ; l'effet change donc de façon régulière. Si **Keyframes** est désactivé, chaque modification s'applique à toute la durée.
+Entre deux images clés, Vitascene calcule lui-même les valeurs ; l'effet change donc de façon régulière. Si **Keyframes/Images de référence** est désactivé, chaque modification s'applique à toute la durée.
 
 L'atelier [*W.2*](#workshop-keyframes) montre un exemple pas à pas.
 
@@ -395,34 +395,34 @@ L'atelier [*W.2*](#workshop-keyframes) montre un exemple pas à pas.
 
 ## <a name="E.1"></a> *E.1* Projet
 
-Dans le logiciel de montage, Vitascene enregistre ses réglages dans le clip. Un projet séparé n'est utile que si vous voulez conserver ou transmettre un effet. Les commandes se trouvent dans le menu **File** et dans la barre d'outils :
+Dans le logiciel de montage, Vitascene enregistre ses réglages dans le clip. Un projet séparé n'est utile que si vous voulez conserver ou transmettre un effet. Les commandes se trouvent dans le menu **Fichier** et dans la barre d'outils :
 
 | Commande | Action |
 |---|---|
-| **New project** | Commencer avec un effet vide |
-| **Open ...** | Charger un projet Vitascene enregistré |
-| **Save** / **Save as ...** | Enregistrer le projet |
-| **Append project ...** | Ajouter un autre projet à la fin |
-| **back to the editing program** | Enregistrer et revenir au logiciel de montage (<kbd>F12</kbd>) |
+| **Nouveau projet** | Commencer avec un effet vide |
+| **Ouvrir ...** | Charger un projet Vitascene enregistré |
+| **Enregistrer** / **Enregistrer sous ...** | Enregistrer le projet |
+| **Ajouter projet ...** | Ajouter un autre projet à la fin |
+| **Retour au programme d'édition** | Enregistrer et revenir au logiciel de montage (<kbd>F12</kbd>) |
 
 
 ## <a name="E.2"></a> *E.2* Exporter
 
-Sous **Export**, vous sortez l'effet sous forme d'**Animation** (fichier vidéo) ou de **Single frames** (séquence d'images). C'est utile pour utiliser un effet en dehors du logiciel de montage, par ex. comme arrière-plan. En utilisation normale comme plugin, c'est le logiciel de montage qui calcule ; aucun export n'est alors nécessaire.
+Sous **Export**, vous sortez l'effet sous forme d'**Animation** (fichier vidéo) ou de **Image par image** (séquence d'images). C'est utile pour utiliser un effet en dehors du logiciel de montage, par ex. comme arrière-plan. En utilisation normale comme plugin, c'est le logiciel de montage qui calcule ; aucun export n'est alors nécessaire.
 
 
 ## <a name="E.3"></a> *E.3* Réglages
 
 ### <a name="E.3.1"></a> *E.3.1* Chemins de recherche pour images et animations
 
-Les projets ne contiennent pas les images et animations utilisées, seulement leur chemin. Si vous ouvrez un projet sur un autre ordinateur, Vitascene cherche les fichiers manquants dans les dossiers indiqués ici. **New** ajoute un dossier, **Remove** le supprime.
+Les projets ne contiennent pas les images et animations utilisées, seulement leur chemin. Si vous ouvrez un projet sur un autre ordinateur, Vitascene cherche les fichiers manquants dans les dossiers indiqués ici. **Nouveau** ajoute un dossier, **Supprimer** le supprime.
 
 > :exclamation: Les sous-dossiers ne sont pas parcourus.
 
 
 ## <a name="E.4"></a> *E.4* Annuler et rétablir
 
-<kbd>Ctrl</kbd>+<kbd>Z</kbd> annule la dernière étape ; **Redo** dans le menu **Edit** la rétablit.
+<kbd>Ctrl</kbd>+<kbd>Z</kbd> annule la dernière étape ; **Rétablir** dans le menu **Editer** la rétablit.
 
 
 <div style="page-break-after: always;"></div>
@@ -584,16 +584,16 @@ Vitascene calcule toujours sur la carte graphique. Le fait que les images soient
 
 # <a name="G"></a> *G* Aide, infos, mises à jour
 
-Le menu **Help** contient :
+Le menu **Aide** contient :
 
 | Commande | Action |
 |---|---|
-| **Manual ...** | Ouvrir ce manuel (<kbd>F1</kbd>) |
-| **About Vitascene ...** | Afficher la version et la licence |
-| **Activate...** / **Import licence file ...** | Débloquer Vitascene |
-| **Service update ...** | Rechercher une version plus récente |
-| **In case of problems, please send us an E-mail...** | Préparer une demande d'assistance |
-| **Open Vitascene homepage...** | Conseils, FAQ et nouveautés |
+| **Aide ...** | Ouvrir ce manuel (<kbd>F1</kbd>) |
+| **A propos d'Vitascene ...** | Afficher la version et la licence |
+| **Activer...** / **Chargement du fichier de licence ...** | Débloquer Vitascene |
+| **Service de mise à jour ...** | Rechercher une version plus récente |
+| **Si un problème survient, envoyez-nous un E-mail...** | Préparer une demande d'assistance |
+| **Ouvrir la page d'accueil Vitascene ...** | Conseils, FAQ et nouveautés |
 
 Sur Internet :
 

@@ -1,5 +1,5 @@
 {
-  "_comment": "Texte für die synthetischen Bilder (es). Vitascene-Oberfläche: Englisch (lokalisierte UI-Texte noch nicht vorhanden).",
+  "_comment": "Texte für die synthetischen Bilder (es). Vitascene-Oberfläche: Texte aus dem Setup 6.0.609.2 (al/*/main.genlag, epmain-resource.dat).",
   "common": {
     "clipA": "Clip A.mp4",
     "clipB": "Clip B.mp4",
@@ -13,33 +13,33 @@
   "ui": {
     "title": "Vitascene",
     "menu": [
-      "File",
-      "Edit",
-      "Effects",
-      "Display",
-      "Extras",
-      "Help"
+      "Fichero",
+      "Edición",
+      "Efectos",
+      "Ver",
+      "Herramientas",
+      "Ayuda"
     ],
-    "suspend": "Suspend Effect",
-    "back": "back to the editing program",
+    "suspend": "Anular efecto",
+    "back": "Volver al programa de edición",
     "zoom": "50%",
     "nav": [
       "Vitascene",
-      "Filter Presets",
-      "Video A",
-      "Filter",
-      "Color Adjustment",
-      "Preview",
-      "Export",
-      "Settings",
-      "Recently opened projects"
+      "Plantillas de filtro",
+      "Vídeo A",
+      "Filtro",
+      "Corrección del color",
+      "Vista previa",
+      "Exportar",
+      "Ajustes",
+      "Últimos proyectos"
     ],
     "nav_tabs": [
-      "Navigation bar",
-      "Tree view"
+      "Menú",
+      "Vista de árbol"
     ],
-    "presets": "Presets",
-    "search": "Search",
+    "presets": "Plantillas",
+    "search": "Buscar",
     "filter_group": "Film Look",
     "filter_presets": [
       "Ingrid #379",
@@ -67,7 +67,7 @@
       "Rays #471",
       "Rays #475"
     ],
-    "specialisation": "Specialisation",
+    "specialisation": "Especialización",
     "sliders": [
       [
         "Gamma",
@@ -77,14 +77,14 @@
         "-11 %"
       ],
       [
-        "Contrast",
+        "Contraste",
         "-100%",
         "0%",
         "100%",
         "10 %"
       ],
       [
-        "Warm/Cool",
+        "Cálido/fresco",
         "-100%",
         "0%",
         "100%",
@@ -93,14 +93,14 @@
     ],
     "rays_sliders": [
       [
-        "Intensity",
+        "Intensidad",
         "0%",
         "50%",
         "100%",
         "20 %"
       ],
       [
-        "Length",
+        "Expansión",
         "0%",
         "50%",
         "100%",
@@ -124,7 +124,7 @@
     "status": "PLAY   1,46 s",
     "preset_label": "Preset: «{}»",
     "playline": "Play: 1,43 (46 fps) de 0,0 a 2,0",
-    "keyframes": "Keyframes",
+    "keyframes": "Fotogramas clave",
     "splash_sub": "Efectos de luz e imagen para su programa de edición",
     "letters": {
       "A": "Navegación",

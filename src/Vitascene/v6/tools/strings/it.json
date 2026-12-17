@@ -1,5 +1,5 @@
 {
-  "_comment": "Texte für die synthetischen Bilder (it). Vitascene-Oberfläche: Englisch (lokalisierte UI-Texte noch nicht vorhanden).",
+  "_comment": "Texte für die synthetischen Bilder (it). Vitascene-Oberfläche: Texte aus dem Setup 6.0.609.2 (al/*/main.genlag, epmain-resource.dat).",
   "common": {
     "clipA": "Clip A.mp4",
     "clipB": "Clip B.mp4",
@@ -14,32 +14,32 @@
     "title": "Vitascene",
     "menu": [
       "File",
-      "Edit",
-      "Effects",
-      "Display",
-      "Extras",
-      "Help"
+      "Modifica",
+      "Effetti",
+      "Visualizza",
+      "Strumenti",
+      "Aiuto"
     ],
-    "suspend": "Suspend Effect",
-    "back": "back to the editing program",
+    "suspend": "Rimuovi effetto",
+    "back": "Torna al programma di montaggio video",
     "zoom": "50%",
     "nav": [
       "Vitascene",
-      "Filter Presets",
+      "Modelli - Filtri",
       "Video A",
-      "Filter",
-      "Color Adjustment",
-      "Preview",
-      "Export",
-      "Settings",
-      "Recently opened projects"
+      "Filtro",
+      "Correzione colore",
+      "Anteprima",
+      "Esporta",
+      "Impostazioni",
+      "Progetti recenti"
     ],
     "nav_tabs": [
-      "Navigation bar",
-      "Tree view"
+      "Struttura",
+      "Vista ad albero"
     ],
-    "presets": "Presets",
-    "search": "Search",
+    "presets": "Modelli",
+    "search": "Cerca",
     "filter_group": "Film Look",
     "filter_presets": [
       "Ingrid #379",
@@ -67,7 +67,7 @@
       "Rays #471",
       "Rays #475"
     ],
-    "specialisation": "Specialisation",
+    "specialisation": "Impostazioni",
     "sliders": [
       [
         "Gamma",
@@ -77,14 +77,14 @@
         "-11 %"
       ],
       [
-        "Contrast",
+        "Contrasto",
         "-100%",
         "0%",
         "100%",
         "10 %"
       ],
       [
-        "Warm/Cool",
+        "Calda/Fredda",
         "-100%",
         "0%",
         "100%",
@@ -93,14 +93,14 @@
     ],
     "rays_sliders": [
       [
-        "Intensity",
+        "Intensità",
         "0%",
         "50%",
         "100%",
         "20 %"
       ],
       [
-        "Length",
+        "Espansione",
         "0%",
         "50%",
         "100%",
@@ -124,7 +124,7 @@
     "status": "PLAY   1,46 s",
     "preset_label": "Preset: «{}»",
     "playline": "Play: 1,43 (46 fps) da 0,0 a 2,0",
-    "keyframes": "Keyframes",
+    "keyframes": "Fotogrammi chiave",
     "splash_sub": "Effetti di luce e immagine per il tuo programma di montaggio",
     "letters": {
       "A": "Navigazione",

@@ -17,6 +17,17 @@ BG = "#16181c"
 THUMB = [("#8a5a3c", "#e2b07a"), ("#6b2f3a", "#d98a6a"), ("#3a4a6b", "#c9b48a"),
          ("#2f5f6b", "#9fd3d6"), ("#7a4a2a", "#f2c890"), ("#4a4a4a", "#b0b0b0")]
 
+def tw(s, size):
+    """Geschaetzte Textbreite: CJK/Vollbreite = size, sonst ca. 0.57*size."""
+    return sum(size if ord(c) >= 0x2E80 else size * 0.57 for c in s)
+
+
+def fit(s, size, maxw):
+    """Schriftgroesse so verkleinern, dass der Text in maxw passt."""
+    w = tw(s, size)
+    return size if w <= maxw else max(8, round(size * maxw / w, 1))
+
+
 
 def letter(x, y, ch):
     return (f'<circle cx="{x}" cy="{y}" r="22" fill="{RED}" stroke="#fff" stroke-width="3"/>'
@@ -46,23 +57,23 @@ def window(u, group, presets, sliders, sel=1, preset_name="Basic #324", kf=False
     mx = 14
     for m in u["menu"]:
         o.append(t(mx, 21, m, 14, "#111"))
-        mx += len(m) * 8 + 26
+        mx += tw(m, 14) + 26
     # Symbolleiste
     o.append(f'<rect x="0" y="30" width="{W}" height="40" fill="#0f1013"/>')
     for i in range(5):
         o.append(rect(12 + i * 34, 38, 24, 24, PANEL2, 4))
     o.append(rect(190, 38, 64, 24, PANEL2, 4) + t(222, 55, u["zoom"], 13, INK, 600, "middle"))
-    o.append(rect(700, 37, 170, 26, PANEL2, 4, LINE, 1) + t(785, 55, u["suspend"], 13, INK, 600, "middle"))
-    o.append(rect(1340, 37, 248, 26, ACC, 4) + t(1464, 55, u["back"] + "  (F12)", 13, "#111", 700, "middle"))
+    o.append(rect(700, 37, 170, 26, PANEL2, 4, LINE, 1) + t(785, 55, u["suspend"], fit(u["suspend"], 13, 160), INK, 600, "middle"))
+    o.append(rect(1340, 37, 248, 26, ACC, 4) + t(1464, 55, u["back"] + "  (F12)", fit(u["back"] + "  (F12)", 13, 238), "#111", 700, "middle"))
     # Navigation
     o.append(rect(6, 76, 214, 818, PANEL, 6))
     ny = 104
     for i, n in enumerate(u["nav"]):
         ind = 18 if i == 0 else 34
-        o.append(t(ind, ny, n, 14, INK if i in (0, 1) else MUT, 600 if i == 0 else 400))
+        o.append(t(ind, ny, n, fit(n, 14, 214 - ind), INK if i in (0, 1) else MUT, 600 if i == 0 else 400))
         ny += 30
-    o.append(rect(14, 852, 96, 30, PANEL2, 4, ACC, 1) + t(62, 872, u["nav_tabs"][0], 13, INK, 600, "middle"))
-    o.append(t(160, 872, u["nav_tabs"][1], 13, MUT, 400, "middle"))
+    o.append(rect(14, 852, 96, 30, PANEL2, 4, ACC, 1) + t(62, 872, u["nav_tabs"][0], fit(u["nav_tabs"][0], 13, 88), INK, 600, "middle"))
+    o.append(t(160, 872, u["nav_tabs"][1], fit(u["nav_tabs"][1], 13, 96), MUT, 400, "middle"))
     # Vorlagen
     o.append(rect(226, 76, 534, 478, PANEL, 6))
     o.append(t(240, 102, u["presets"], 14, INK, 700))
@@ -82,11 +93,11 @@ def window(u, group, presets, sliders, sel=1, preset_name="Basic #324", kf=False
             o.append(t(cx + 75, cy + 156, name, 13, INK, 400, "middle"))
     # Regler
     o.append(rect(226, 560, 534, 334, PANEL, 6))
-    o.append(t(240, 590, u["specialisation"], 13, MUT))
+    o.append(t(240, 590, u["specialisation"], fit(u["specialisation"], 13, 132), MUT))
     o.append(f'<line x1="380" y1="586" x2="740" y2="586" stroke="{MUT}" stroke-width="3"/><circle cx="560" cy="586" r="8" fill="{INK}"/>')
     sy = 640
     for name, lo, mid, hi, val in sliders:
-        o.append(t(308, sy + 26, name, 13, INK, 600, "end"))
+        o.append(t(308, sy + 26, name, fit(name, 13, 74), INK, 600, "end"))
         for j, lab in enumerate((lo, mid, hi)):
             o.append(rect(320 + j * 110, sy, 70, 24, PANEL2, 4) + t(355 + j * 110, sy + 17, lab, 12, INK, 400, "middle"))
         o.append(rect(650, sy, 80, 24, "#1b1d22", 4, LINE, 1) + t(690, sy + 17, val, 12, INK, 600, "middle"))
@@ -109,7 +120,7 @@ def window(u, group, presets, sliders, sel=1, preset_name="Basic #324", kf=False
     o.append(f'<line x1="1240" y1="808" x2="1240" y2="852" stroke="{RED}" stroke-width="3"/>')
     for x in kfs:
         o.append(f'<path d="M{x},834 l8,8 l-8,8 l-8,-8 z" fill="{ACC}" stroke="#111"/>')
-    o.append(rect(772, 862, 104, 26, ACC if kf else PANEL2, 4) + t(786, 880, ("☑ " if kf else "☐ ") + u["keyframes"], 13, "#111" if kf else INK, 700))
+    o.append(rect(772, 862, max(104, tw(u["keyframes"], 13) + 40), 26, ACC if kf else PANEL2, 4) + t(786, 880, ("☑ " if kf else "☐ ") + u["keyframes"], 13, "#111" if kf else INK, 700))
     return o
 
 
@@ -132,8 +143,8 @@ def main():
 
     # Hauptfenster mit Kennbuchstaben
     # G: um den letzten Menuepunkt (Hilfe), Position wie in window() berechnet
-    hx = 14 + sum(len(m) * 8 + 26 for m in u["menu"][:-1])
-    hw = len(u["menu"][-1]) * 8 + 14
+    hx = 14 + sum(tw(m, 14) + 26 for m in u["menu"][:-1])
+    hw = tw(u["menu"][-1], 14) + 14
     o = base()
     o += [frame(6, 76, 214, 818), letter(196, 100, "A"),
           frame(226, 76, 534, 818), letter(736, 100, "B"),
@@ -151,10 +162,10 @@ def main():
     nav = [rect(0, 0, 226, tab_y + 50, BG), rect(6, 76, 214, tab_y - 30, PANEL, 6)]
     ny = 104
     for i, name in enumerate(u["nav"]):
-        nav.append(t(18 if i == 0 else 34, ny, name, 14, INK if i in (0, 1) else MUT, 600 if i == 0 else 400))
+        nav.append(t(18 if i == 0 else 34, ny, name, fit(name, 14, 214 - (18 if i == 0 else 34)), INK if i in (0, 1) else MUT, 600 if i == 0 else 400))
         ny += 30
-    nav.append(rect(14, tab_y - 18, 96, 30, PANEL2, 4, ACC, 1) + t(62, tab_y + 2, u["nav_tabs"][0], 13, INK, 600, "middle"))
-    nav.append(t(160, tab_y + 2, u["nav_tabs"][1], 13, MUT, 400, "middle"))
+    nav.append(rect(14, tab_y - 18, 96, 30, PANEL2, 4, ACC, 1) + t(62, tab_y + 2, u["nav_tabs"][0], fit(u["nav_tabs"][0], 13, 88), INK, 600, "middle"))
+    nav.append(t(160, tab_y + 2, u["nav_tabs"][1], fit(u["nav_tabs"][1], 13, 96), MUT, 400, "middle"))
     imgs["ui-a"] = svg(nav, (0, 70, 226, tab_y - 30))
     imgs["ui-b"] = svg(base(), (220, 70, 546, 830))
     imgs["ui-c"] = svg(base(), (760, 70, 840, 650))
@@ -179,7 +190,8 @@ def main():
     imgs["workshop-quickstart-3"] = svg(o, (760, 0, 840, 120))
     # Keyframes einschalten
     o = base(kf=True)
-    o += [frame(770, 860, 108, 30), marker(910, 875, 2)]
+    kw = max(104, tw(u["keyframes"], 13) + 40)
+    o += [frame(770, 860, kw + 4, 30), marker(kw + 806, 875, 2)]
     imgs["workshop-keyframes-1"] = svg(o, (760, 710, 840, 190))
     # Zwei Keyframes und Regler
     o = window(u, u["rays_group"], u["rays_presets"], u["rays_sliders"], sel=0, preset_name=u["rays_presets"][0],
