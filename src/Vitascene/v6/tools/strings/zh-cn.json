@@ -1,0 +1,172 @@
+{
+  "_comment": "Texte für die synthetischen Bilder (zh-cn). Vitascene-Oberfläche: Englisch (lokalisierte UI-Texte noch nicht vorhanden).",
+  "common": {
+    "clipA": "Clip A.mp4",
+    "clipB": "Clip B.mp4",
+    "clip": "Clip.mp4",
+    "track": "V1",
+    "drag": "拖动",
+    "doubleclick": "双击",
+    "rightclick": "右键单击"
+  },
+  "hosts": {},
+  "ui": {
+    "title": "Vitascene",
+    "menu": [
+      "File",
+      "Edit",
+      "Effects",
+      "Display",
+      "Extras",
+      "Help"
+    ],
+    "suspend": "Suspend Effect",
+    "back": "back to the editing program",
+    "zoom": "50%",
+    "nav": [
+      "Vitascene",
+      "Filter Presets",
+      "Video A",
+      "Filter",
+      "Color Adjustment",
+      "Preview",
+      "Export",
+      "Settings",
+      "Recently opened projects"
+    ],
+    "nav_tabs": [
+      "Navigation bar",
+      "Tree view"
+    ],
+    "presets": "Presets",
+    "search": "Search",
+    "filter_group": "Film Look",
+    "filter_presets": [
+      "Ingrid #379",
+      "Basic #324",
+      "Visage #171",
+      "Cool #170",
+      "Warm #232",
+      "Floor #120"
+    ],
+    "transition_group": "Shape Wipes",
+    "transition_presets": [
+      "Circle Wipe #12",
+      "Star Wipe #45",
+      "Heart Wipe #218",
+      "Diamond #61",
+      "Clock #77",
+      "Blinds #90"
+    ],
+    "rays_group": "Text/Logo + Rays",
+    "rays_presets": [
+      "Rays #461",
+      "Rays #462",
+      "Rays #463",
+      "Rays #470",
+      "Rays #471",
+      "Rays #475"
+    ],
+    "specialisation": "Specialisation",
+    "sliders": [
+      [
+        "Gamma",
+        "-100%",
+        "0%",
+        "100%",
+        "-11 %"
+      ],
+      [
+        "Contrast",
+        "-100%",
+        "0%",
+        "100%",
+        "10 %"
+      ],
+      [
+        "Warm/Cool",
+        "-100%",
+        "0%",
+        "100%",
+        "-14 %"
+      ]
+    ],
+    "rays_sliders": [
+      [
+        "Intensity",
+        "0%",
+        "50%",
+        "100%",
+        "20 %"
+      ],
+      [
+        "Length",
+        "0%",
+        "50%",
+        "100%",
+        "35 %"
+      ],
+      [
+        "Gamma",
+        "-100%",
+        "0%",
+        "100%",
+        "0 %"
+      ]
+    ],
+    "slider_parts": [
+      "滑块",
+      "最小值",
+      "初始值",
+      "最大值",
+      "数值框"
+    ],
+    "status": "PLAY   1.46 s",
+    "preset_label": "预设：“{}”",
+    "playline": "Play: 1.43 (46 fps) 0.0 至 2.0",
+    "keyframes": "Keyframes",
+    "splash_sub": "适用于视频编辑软件的光效与图像特效",
+    "letters": {
+      "A": "导航",
+      "B": "调整特效",
+      "C": "预览",
+      "D": "时间线",
+      "E": "项目",
+      "F": "编辑软件",
+      "G": "帮助"
+    }
+  },
+  "generic": {
+    "title": "视频编辑软件",
+    "filter": {
+      "browser": "效果",
+      "tree": [
+        "视频效果",
+        "proDAD",
+        "Vitascene"
+      ],
+      "panel": "效果控件",
+      "rows": [
+        "Vitascene"
+      ],
+      "buttons": [
+        "编辑 ..."
+      ]
+    },
+    "transition": {
+      "browser": "效果",
+      "tree": [
+        "转场",
+        "proDAD",
+        "Vitascene"
+      ],
+      "panel": "效果控件",
+      "rows": [
+        "Vitascene"
+      ],
+      "buttons": [
+        "编辑 ..."
+      ]
+    }
+  }
+}

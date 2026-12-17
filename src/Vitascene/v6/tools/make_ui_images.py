@@ -131,14 +131,17 @@ def main():
     imgs = {}
 
     # Hauptfenster mit Kennbuchstaben
+    # G: um den letzten Menuepunkt (Hilfe), Position wie in window() berechnet
+    hx = 14 + sum(len(m) * 8 + 26 for m in u["menu"][:-1])
+    hw = len(u["menu"][-1]) * 8 + 14
     o = base()
     o += [frame(6, 76, 214, 818), letter(196, 100, "A"),
           frame(226, 76, 534, 818), letter(736, 100, "B"),
           frame(766, 76, 828, 640), letter(1570, 100, "C"),
           frame(766, 716, 828, 178), letter(1570, 740, "D"),
-          frame(2, 2, 400, 66), letter(300, 50, "E"),
+          frame(2, 2, hx - 12, 66), letter(300, 50, "E"),
           frame(1336, 34, 256, 32), letter(1310, 50, "F")]
-    o += [frame(404, 3, 62, 25), letter(494, 16, "G")]
+    o += [frame(hx - 6, 3, hw, 25), letter(hx - 6 + hw + 30, 16, "G")]
     imgs["mainui"] = svg(o)
 
     # Ausschnitte
