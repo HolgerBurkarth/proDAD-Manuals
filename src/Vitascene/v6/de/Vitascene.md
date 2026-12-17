@@ -460,6 +460,11 @@ Wo Sie die Einträge finden, zeigen die folgenden Abschnitte.
 | Einfügen | Auf den Clip ziehen | Zwischen zwei Clips ziehen |
 | Öffnen | **Effekteinstellungen** › Vitascene › **Setup** | Übergang anklicken › **Effekteinstellungen** › **Benutzerdefiniert** |
 
+![](./m/f-premiere-filter.png "Adobe Premiere Pro: Vitascene als Filter")
+
+![](./m/f-premiere-transition.png "Adobe Premiere Pro: Vitascene als Übergang")
+
+
 
 ## <a name="F.2"></a> *F.2* Grass Valley EDIUS
 
@@ -468,6 +473,11 @@ Wo Sie die Einträge finden, zeigen die folgenden Abschnitte.
 | Ort | **Effekt** › **Videofilter** › **proDAD** | **Effekt** › **Übergänge** › **proDAD** |
 | Einfügen | Auf den Clip ziehen | Zwischen zwei Clips ziehen |
 | Öffnen | Doppelklick auf den Eintrag in der **Informationspalette** | Doppelklick auf den Eintrag in der **Informationspalette** |
+
+![](./m/f-edius-filter.png "EDIUS: Vitascene als Filter")
+
+![](./m/f-edius-transition.png "EDIUS: Vitascene als Übergang")
+
 
 Jede Änderung in Vitascene sehen Sie sofort auch in der Vorschau von EDIUS.
 
@@ -480,6 +490,11 @@ Jede Änderung in Vitascene sehen Sie sofort auch in der Vorschau von EDIUS.
 | Einfügen | Clip markieren, dann **Vitascene** anklicken | In den Übergang zweier überlappender Clips ziehen |
 | Öffnen | startet direkt | Rechtsklick auf den Übergang › **Einstellungen** |
 
+![](./m/f-magix-filter.png "MAGIX: Vitascene als Filter")
+
+![](./m/f-magix-transition.png "MAGIX: Vitascene als Übergang")
+
+
 
 ## <a name="F.4"></a> *F.4* DaVinci Resolve
 
@@ -491,6 +506,11 @@ In Resolve erscheint jede Vitascene-Vorlage als eigener Effekt. Die Einträge si
 | Einfügen | Auf den Clip ziehen | Zwischen zwei Clips ziehen (Clips vorher trimmen, damit Material für den Übergang da ist) |
 | Einstellungen | **Inspector** › **Effects** › **Open FX** | **Inspector** › **Transition** |
 
+![](./m/f-resolve-filter.png "DaVinci Resolve: Vitascene als Filter")
+
+![](./m/f-resolve-transition.png "DaVinci Resolve: Vitascene als Übergang")
+
+
 In Resolve wenden Sie die Vorlagen so an, wie sie sind; das Vitascene-Fenster öffnet sich hier nicht. Im Inspector finden Sie nur:
 
 - **Information / Vitascene ...**: Version und Lizenz
@@ -499,7 +519,6 @@ In Resolve wenden Sie die Vorlagen so an, wie sie sind; das Vitascene-Fenster ö
 
 Möchten Sie einen anderen Effekt, ersetzen Sie die Vorlage durch eine andere aus der Liste.
 
-![](./m/f-resolve.png "Vitascene-Vorlage im Inspector von DaVinci Resolve")
 
 
 ## <a name="F.5"></a> *F.5* VEGAS Pro
@@ -509,6 +528,11 @@ Möchten Sie einen anderen Effekt, ersetzen Sie die Vorlage durch eine andere au
 | Ort | **Video-FX** › **Vitascene FX** | **Übergänge** › **Vitascene FX** |
 | Einfügen | Auf den Clip ziehen | Zwischen zwei überlappende Clips ziehen |
 | Vorlage wählen | Im Fenster **Video-Event-FX** aus der Liste der Voreinstellungen | Im Fenster des Übergangs aus der Liste der Voreinstellungen |
+
+![](./m/f-vegas-filter.png "VEGAS Pro: Vitascene als Filter")
+
+![](./m/f-vegas-transition.png "VEGAS Pro: Vitascene als Übergang")
+
 
 Je Gruppe gibt es einen Eintrag, z. B. **Vitascene Film Look**. Die einzelnen Vorlagen der Gruppe wählen Sie in VEGAS als Voreinstellung.
 
@@ -524,6 +548,11 @@ Wie in Resolve erscheint jede Vorlage als eigener Effekt, geordnet nach Effektpa
 | Ort | **Effekte** › **Vitascene …** | **Übergänge** › **Vitascene …** |
 | Einfügen | Auf den Clip ziehen | Zwischen zwei Clips ziehen |
 
+![](./m/f-filmora-filter.png "Wondershare Filmora: Vitascene als Filter")
+
+![](./m/f-filmora-transition.png "Wondershare Filmora: Vitascene als Übergang")
+
+
 > :exclamation: Für die schnelle Berechnung auf der Grafikkarte muss in Filmora **GPU verwenden** eingeschaltet sein.
 
 <!-- TODO: Menüpfade in Filmora prüfen; bisher nur im Testhost geprüft. -->
@@ -536,6 +565,11 @@ Wie in Resolve erscheint jede Vorlage als eigener Effekt, geordnet nach Effektpa
 | Ort | **Effekte** › **proDAD** › **Vitascene** | **Überblendungen** › **proDAD** › **Vitascene** |
 | Einfügen | Auf den Clip ziehen | An das Ende eines Clips ziehen |
 | Öffnen | Doppelklick auf die magentafarbene Linie im Clip › **Bearbeiten** | Rechtsklick auf die Überblendung › **Überblendeffekte** › **Bearbeiten** › **Bearbeiten** |
+
+![](./m/f-pinnacle-filter.png "Pinnacle Studio: Vitascene als Filter")
+
+![](./m/f-pinnacle-transition.png "Pinnacle Studio: Vitascene als Übergang")
+
 
 Bestätigen Sie nach der Rückkehr aus Vitascene den Dialog von Studio mit **OK**.
 

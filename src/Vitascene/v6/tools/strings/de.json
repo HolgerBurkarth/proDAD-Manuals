@@ -1,0 +1,133 @@
+{
+  "_comment": "Texte für die synthetischen Host-Bilder (Deutsch). Für eine Übersetzung diese Datei kopieren und nur die Werte ändern. Menünamen so, wie das Schnittprogramm sie in der Sprache zeigt.",
+  "common": {
+    "clipA": "Clip A.mp4",
+    "clipB": "Clip B.mp4",
+    "clip": "Clip.mp4",
+    "track": "V1",
+    "drag": "ziehen",
+    "doubleclick": "Doppelklick",
+    "rightclick": "Rechtsklick"
+  },
+  "hosts": {
+    "premiere": {
+      "title": "Adobe Premiere Pro",
+      "filter": {
+        "browser": "Effekte",
+        "tree": ["Videoeffekte", "proDAD", "Vitascene"],
+        "panel": "Effekteinstellungen",
+        "rows": ["fx  Vitascene"],
+        "buttons": ["Setup ..."]
+      },
+      "transition": {
+        "browser": "Effekte",
+        "tree": ["Videoüberblendungen", "proDAD", "Vitascene"],
+        "panel": "Effekteinstellungen",
+        "rows": ["Vitascene"],
+        "buttons": ["Benutzerdefiniert ..."]
+      }
+    },
+    "edius": {
+      "title": "Grass Valley EDIUS",
+      "filter": {
+        "browser": "Effekt",
+        "tree": ["Videofilter", "proDAD", "Vitascene"],
+        "panel": "Informationspalette",
+        "rows": [],
+        "open_row": "Vitascene"
+      },
+      "transition": {
+        "browser": "Effekt",
+        "tree": ["Übergänge", "proDAD", "Vitascene"],
+        "panel": "Informationspalette",
+        "rows": [],
+        "open_row": "Vitascene"
+      }
+    },
+    "magix": {
+      "title": "MAGIX Video Pro X / Video deluxe",
+      "filter": {
+        "browser": "Effekte",
+        "tree": ["proDAD", "Vitascene"],
+        "click_only": true
+      },
+      "transition": {
+        "browser": "Blenden",
+        "tree": ["Zusatz-Blenden", "Vitascene"],
+        "panel": "Kontextmenü der Blende",
+        "rows": ["Ausschneiden", "Kopieren"],
+        "buttons": ["Einstellungen ..."],
+        "menu": true
+      }
+    },
+    "resolve": {
+      "title": "DaVinci Resolve",
+      "filter": {
+        "browser": "Effects",
+        "tree": ["Open FX", "Filters", "Vitascene View FX / Tilt Shift", "Commercial Look #631  -- Vitascene"],
+        "panel": "Inspector › Effects › Open FX",
+        "rows": ["Commercial Look #631  -- Vitascene"],
+        "buttons": ["Information / Vitascene ...", "Activate Effect Package #7"],
+        "check": "Use Alpha",
+        "no_open": true
+      },
+      "transition": {
+        "browser": "Effects",
+        "tree": ["Open FX", "Transitions", "Vitascene Stripe / Trail", "#664  -- Vitascene"],
+        "panel": "Inspector › Transition",
+        "rows": ["#664  -- Vitascene"],
+        "buttons": ["Information / Vitascene ..."],
+        "check": "Use Alpha",
+        "no_open": true
+      }
+    },
+    "vegas": {
+      "title": "VEGAS Pro",
+      "filter": {
+        "browser": "Video-FX",
+        "tree": ["Vitascene FX", "Vitascene Film Look"],
+        "panel": "Video-Event-FX",
+        "rows": ["Vitascene Film Look"],
+        "combo": "Voreinstellung:  Film Look #105"
+      },
+      "transition": {
+        "browser": "Übergänge",
+        "tree": ["Vitascene FX", "Vitascene Glow"],
+        "panel": "Video-Event-FX",
+        "rows": ["Vitascene Glow"],
+        "combo": "Voreinstellung:  Glow Wipe #1"
+      }
+    },
+    "filmora": {
+      "title": "Wondershare Filmora",
+      "filter": {
+        "browser": "Effekte",
+        "tree": ["Vitascene Film Look FX / Film Look", "Basic #324  -- Vitascene"],
+        "no_open": true
+      },
+      "transition": {
+        "browser": "Übergänge",
+        "tree": ["Vitascene Glow", "Glow Wipe #1  -- Vitascene"],
+        "no_open": true
+      }
+    },
+    "pinnacle": {
+      "title": "Pinnacle Studio",
+      "filter": {
+        "browser": "Effekte",
+        "tree": ["proDAD", "Vitascene"],
+        "panel": "Effekte",
+        "rows": ["Vitascene"],
+        "buttons": ["Bearbeiten"],
+        "open_hint": "doubleclick"
+      },
+      "transition": {
+        "browser": "Überblendungen",
+        "tree": ["proDAD", "Vitascene"],
+        "panel": "Überblendeffekte",
+        "rows": ["Vitascene"],
+        "buttons": ["Bearbeiten"]
+      }
+    }
+  }
+}
