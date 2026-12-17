@@ -95,12 +95,19 @@ Gegenüber Vitascene 5 hat sich vor allem unter der Haube viel getan:
 - Grafikkarte mit Direct3D 11
 - Eines der unterstützten Schnittprogramme (siehe [*F*](#F))
 
+Aktuelle Angaben finden Sie auf der Produktseite: [Vitascene](https://www.prodad.com/VitaScene-V5-PRO-103685.html)
+
+<!-- TODO: Link auf die Produktseite von Vitascene 6 umstellen, sobald es sie gibt. -->
+
 <!-- TODO: Mindestwerte für RAM und Grafikspeicher ergänzen. -->
 
 
 ## *p.4* <a name="activation"></a> Installation und Aktivierung
 
 Das Setup installiert Vitascene und richtet die Plugins für alle gefundenen Schnittprogramme ein. Starten Sie das Schnittprogramm danach neu, damit es die Vitascene-Effekte findet.
+
+- Testversion: [https://www.prodad.com/Demoversion-29812.html](https://www.prodad.com/Demoversion-29812.html)
+- Upgrade von einer älteren Version: [https://www.prodad.com/Upgrade-30688.html](https://www.prodad.com/Upgrade-30688.html)
 
 Ohne Lizenz läuft Vitascene im Testbetrieb: Alle Effekte lassen sich ausprobieren, das Ergebnis trägt aber ein Wasserzeichen. Zum Freischalten wählen Sie im Menü **Hilfe** den Punkt **Aktivieren...** oder **Lizenzdatei laden ...** (siehe [*G*](#G)).
 
@@ -446,7 +453,7 @@ Wo Sie die Einträge finden, zeigen die folgenden Abschnitte.
 + [*F.7* Pinnacle Studio](#F.7)
 + [*F.8* Grafikkarte](#F.8)
 
-> :bulb: Welche Versionen der Schnittprogramme unterstützt werden, steht auf [www.prodad.com](https://www.prodad.com).
+> :bulb: Welche Versionen der Schnittprogramme unterstützt werden, steht auf der Übersicht [Plugins je Schnittprogramm](https://www.prodad.com/Plug-ins-je-Schnittprogramm-115168.html).
 
 Der Ablauf ist in allen Schnittprogrammen gleich. Nur die Namen der Fenster und Menüs unterscheiden sich; sie stehen in der Tabelle des jeweiligen Programms.
 
@@ -473,6 +480,8 @@ Der Ablauf ist in allen Schnittprogrammen gleich. Nur die Namen der Fenster und 
 
 ## <a name="F.1"></a> *F.1* Adobe Premiere Pro
 
+Produktinfos: [proDAD für Adobe](https://www.prodad.com/Plug-ins-fuer-Adobe-115160.html)
+
 | | Filter | Übergang |
 |---|---|---|
 | Ort | **Effekte** › **Videoeffekte** › **proDAD** | **Effekte** › **Videoüberblendungen** › **proDAD** |
@@ -481,6 +490,8 @@ Der Ablauf ist in allen Schnittprogrammen gleich. Nur die Namen der Fenster und 
 
 
 ## <a name="F.2"></a> *F.2* Grass Valley EDIUS
+
+Produktinfos: [proDAD für EDIUS](https://www.prodad.com/Plug-ins-fuer-EDIUS-115164.html)
 
 | | Filter | Übergang |
 |---|---|---|
@@ -494,6 +505,8 @@ Jede Änderung in Vitascene sehen Sie sofort auch in der Vorschau von EDIUS.
 
 ## <a name="F.3"></a> *F.3* MAGIX Video Pro X und Video deluxe
 
+Produktinfos: [proDAD für MAGIX](https://www.prodad.com/Plug-ins-fuer-MAGIX-115159.html)
+
 | | Filter | Übergang |
 |---|---|---|
 | Ort | **Effekte** › **proDAD** | **Blenden** › **Zusatz-Blenden** |
@@ -502,6 +515,8 @@ Jede Änderung in Vitascene sehen Sie sofort auch in der Vorschau von EDIUS.
 
 
 ## <a name="F.4"></a> *F.4* DaVinci Resolve
+
+Produktinfos: [proDAD für DaVinci Resolve](https://www.prodad.com/Plug-ins-fuer-DaVinci-Resolve-115161.html)
 
 In Resolve arbeiten Sie mit dem Effekt **Vitascene v6**. Er öffnet über **Edit...** das Vitascene-Fenster, in dem Sie die Vorlage wählen und anpassen.
 
@@ -517,9 +532,11 @@ Bis Sie eine Vorlage wählen, zeigt Resolve ein Schachbrettmuster. Zurück zu Re
 
 > :bulb: **Vitascene Instant-FX:** Mit einem zweiten Setup lässt sich Vitascene zusätzlich als Sammlung fertiger Effekte installieren. Dann erscheint jede Vorlage als eigener Eintrag, verteilt auf 51 Gruppen wie **Vitascene Film Look FX / Film Look**, mit dem Zusatz „-- Vitascene“. Diese Effekte wenden Sie so an, wie sie sind; sie haben keine Schaltfläche **Edit...**.
 >
-> Sind beide Setups installiert, finden Sie das anpassbare Vitascene immer unter **Open FX** › **proDAD** › **Vitascene v6**. Die Gruppen, die mit „Vitascene“ beginnen, gehören zu den Instant-FX.
+> Sind beide Setups installiert, finden Sie das anpassbare Vitascene immer unter **Open FX** › **proDAD** › **Vitascene v6**. Die Gruppen, die mit „Vitascene“ beginnen, gehören zu den Instant-FX. Produktinfos: [Vitascene OFX](https://www.prodad.com/Vitascene-OFX-111089.html)
 
 ## <a name="F.5"></a> *F.5* VEGAS Pro
+
+Produktinfos: [proDAD für VEGAS Pro](https://www.prodad.com/Plug-ins-fuer-VEGAS-Pro-115162.html)
 
 | | Filter | Übergang |
 |---|---|---|
@@ -549,6 +566,8 @@ Jede Vorlage erscheint als eigener Effekt, geordnet nach Effektpaket und Gruppe.
 
 
 ## <a name="F.7"></a> *F.7* Pinnacle Studio
+
+Produktinfos: [proDAD für Pinnacle](https://www.prodad.com/Plug-ins-fuer-Pinnacle-115165.html)
 
 | | Filter | Übergang |
 |---|---|---|
@@ -589,6 +608,12 @@ Im Menü **Hilfe** finden Sie:
 | **Service Update ...** | Nach einer neueren Version suchen |
 | **Bei Problem Email schreiben ...** | Eine Supportanfrage vorbereiten |
 | **Vitascene Homepage öffnen ...** | Tipps, FAQ und Neuigkeiten |
+
+Im Internet:
+
+- Häufige Fragen: [https://www.prodad.com/FAQs-29921.html](https://www.prodad.com/FAQs-29921.html)
+- Anleitungen und Tutorials: [https://www.prodad.com/Anleitungen-29870.html](https://www.prodad.com/Anleitungen-29870.html)
+- Support kontaktieren: [https://www.prodad.com/Contacting-proDAD-29758.html](https://www.prodad.com/Contacting-proDAD-29758.html)
 
 
 <div style="page-break-after: always;"></div>
@@ -663,6 +688,7 @@ proDAD entwickelt seit 1990 Software für Videoeffekte und Videobearbeitung, dar
 - Telefon: +49 (0)7462 9459 0
 - Post: proDAD GmbH, Gauertstr. 2, 78194 Immendingen, Deutschland
 - Homepage: [www.proDAD.com](https://www.prodad.com)
+- Kontaktformular: [https://www.prodad.com/Contacting-proDAD-29758.html](https://www.prodad.com/Contacting-proDAD-29758.html)
 
 ### <a name="copyright"></a> Copyright
 
