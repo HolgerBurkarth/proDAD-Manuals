@@ -507,9 +507,13 @@ In Resolve arbeiten Sie mit dem Effekt **Vitascene v6**. Er öffnet über **Edit
 
 | | Filter | Übergang |
 |---|---|---|
-| Ort | **Effects** › **Open FX** › **Filters** › **proDAD** › **Vitascene v6** | **Effects** › **Open FX** › **Transitions** › **proDAD** › **Vitascene v6** |
-| Einfügen | Auf den Clip ziehen | Zwischen zwei Clips ziehen (Clips vorher trimmen, damit Material für den Übergang da ist) |
-| Öffnen | **Inspector** › **Effects** › **Open FX** › **Edit...** | **Inspector** › **Transition** › **Edit...** |
+| Ort | Seite **Edit** › **Effects** › **Open FX** › **Filters** › **proDAD** › **Vitascene v6** | Seite **Edit** › **Effects** › **Open FX** › **Transitions** › **proDAD** › **Vitascene v6** |
+| Einfügen | Auf den Clip ziehen | Auf den Schnitt zwischen zwei Clips ziehen (Clips vorher trimmen, damit Material für den Übergang da ist) |
+| Öffnen | **Inspector** › **Effects** › **Open FX** › **Customize Effect** › **Edit...** | Übergang anklicken › **Inspector** › **Transition** › **Effects - Vitascene v6** › **Edit...** |
+
+Bis Sie eine Vorlage wählen, zeigt Resolve ein Schachbrettmuster. Zurück zu Resolve geht es mit <kbd>F12</kbd> oder indem Sie das Vitascene-Fenster schließen und die Frage mit **Ja** beantworten.
+
+<!-- TODO: Vitascene v6 ist nur mit Voll-Lizenz aktiv (Holger: so lassen). Hinweis für Nutzer nötig? -->
 
 > :bulb: **Vitascene Instant-FX:** Mit einem zweiten Setup lässt sich Vitascene zusätzlich als Sammlung fertiger Effekte installieren. Dann erscheint jede Vorlage als eigener Eintrag, verteilt auf 51 Gruppen wie **Vitascene Film Look FX / Film Look**, mit dem Zusatz „-- Vitascene“. Diese Effekte wenden Sie so an, wie sie sind; sie haben keine Schaltfläche **Edit...**.
 >
