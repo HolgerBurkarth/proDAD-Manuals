@@ -108,7 +108,7 @@ Il setup installa Vitascene e configura i plugin per tutti i programmi di montag
 - Versione di prova: [https://www.prodad.com/Demoversion-29812.html](https://www.prodad.com/Demoversion-29812.html)
 - Aggiornamento da una versione precedente: [https://www.prodad.com/Upgrade-30688.html](https://www.prodad.com/Upgrade-30688.html)
 
-Senza licenza Vitascene funziona in modalità di prova: tutti gli effetti si possono provare, ma il risultato ha una filigrana. Per sbloccarlo, scegli **Attivare...** o **Carica file di licenza ...** nel menu **Aiuto** (vedi [*G*](#G)).
+Senza licenza Vitascene funziona in modalità di prova: tutti gli effetti si possono provare, ma il risultato ha una filigrana. Per sbloccarlo, scegli **Attiva...** o **Carica file di licenza ...** nel menu **Aiuto** (vedi [*G*](#G)).
 
 
 <div style="page-break-after: always;"></div>
@@ -278,7 +278,7 @@ In alto vedi i preset, sotto i cursori dell'effetto scelto. Ogni preset è un ef
 - Il campo di ricerca trova i preset per nome.
 - Con il pulsante in alto a destra scegli la visualizzazione dell'elenco (icone grandi o piccole, elenco).
 
-> :bulb: Sotto i preset c'è un cursore **Impostazioni**. Raccoglie i cursori più importanti del preset scelto, senza dover cambiare pagina.
+> :bulb: Sotto i preset c'è un cursore **Specializzazione**. Raccoglie i cursori più importanti del preset scelto, senza dover cambiare pagina.
 
 
 ## <a name="B.2"></a> *B.2* Usare i cursori
@@ -304,12 +304,12 @@ In **Tipo di riempimento** puoi usare al posto del video anche un colore unico (
 
 ## <a name="B.4"></a> *B.4* Correzione colore
 
-Con **Luminosità**, **Contrasto**, **Colore**, **Tonalità colore** e **Gamma** adatti il risultato al tuo video. Il pulsante centrale **Neutrale** azzera ogni valore.
+Con **Luminosità**, **Contrasto**, **Saturazione**, **Tonalità colore** e **Gamma** adatti il risultato al tuo video. Il pulsante centrale **Neutrale** azzera ogni valore.
 
 
 ## <a name="B.5"></a> *B.5* Sospendere l'effetto
 
-Tieni premuto il pulsante **Rimuovi effetto** sopra l'anteprima per vedere il video senza effetto. Così confronti rapidamente prima e dopo.
+Tieni premuto il pulsante **Sospendi effetto** sopra l'anteprima per vedere il video senza effetto. Così confronti rapidamente prima e dopo.
 
 
 <div style="page-break-after: always;"></div>
@@ -332,7 +332,7 @@ Il campo con la percentuale nella barra degli strumenti (ad es. **50%**) stabili
 
 ## <a name="C.2"></a> *C.2* Qualità di visualizzazione
 
-Nel menu **Visualizza** scegli tra **Scarsa - Veloce**, **Media**, **Buona** e **Alta qualità - Risultato finale**. Una qualità inferiore rende l'anteprima più fluida; non influisce sul risultato nel programma di montaggio.
+Nel menu **Visualizza** scegli tra **Bassa - Veloce**, **Media**, **Buona** e **Alta qualità - Risultato finale**. Una qualità inferiore rende l'anteprima più fluida; non influisce sul risultato nel programma di montaggio.
 
 
 ## <a name="C.3"></a> *C.3* Anteprima calcolata
@@ -398,7 +398,7 @@ Nel programma di montaggio Vitascene salva le impostazioni nella clip. Un proget
 | **Nuovo progetto** | Iniziare con un effetto vuoto |
 | **Apri ...** | Caricare un progetto Vitascene salvato |
 | **Salva** / **Salva con nome ...** | Salvare il progetto |
-| **Allega progetto ...** | Aggiungere un altro progetto alla fine |
+| **Aggiungi progetto ...** | Aggiungere un altro progetto alla fine |
 | **Torna al programma di montaggio video** | Salvare e tornare al programma di montaggio (<kbd>F12</kbd>) |
 
 
@@ -586,7 +586,7 @@ Nel menu **Aiuto** trovi:
 |---|---|
 | **Guida ...** | Aprire questo manuale (<kbd>F1</kbd>) |
 | **A proposito di Vitascene ...** | Mostrare versione e licenza |
-| **Attivare...** / **Carica file di licenza ...** | Sbloccare Vitascene |
+| **Attiva...** / **Carica file di licenza ...** | Sbloccare Vitascene |
 | **Servizio di aggiornamento ...** | Cercare una versione più recente |
 | **Supporto tecnico via email ...** | Preparare una richiesta di assistenza |
 | **Apri la homepage di Vitascene ...** | Consigli, FAQ e novità |

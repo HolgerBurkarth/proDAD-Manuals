@@ -108,7 +108,7 @@ El instalador instala Vitascene y configura los plugins para todos los programas
 - Versión de prueba: [https://www.prodad.com/Demoversion-29812.html](https://www.prodad.com/Demoversion-29812.html)
 - Actualización desde una versión anterior: [https://www.prodad.com/Upgrade-30688.html](https://www.prodad.com/Upgrade-30688.html)
 
-Sin licencia, Vitascene funciona en modo de prueba: puede probar todos los efectos, pero el resultado lleva una marca de agua. Para desbloquearlo, elija **Activar...** o **Cargar fichero de licencia ...** en el menú **Ayuda** (vea [*G*](#G)).
+Sin licencia, Vitascene funciona en modo de prueba: puede probar todos los efectos, pero el resultado lleva una marca de agua. Para desbloquearlo, elija **Activar...** o **Cargar archivo de licencia ...** en el menú **Ayuda** (vea [*G*](#G)).
 
 
 <div style="page-break-after: always;"></div>
@@ -228,7 +228,7 @@ Cuando haya ajustado un efecto a su gusto, guárdelo como preset propio y reutil
 
 A la izquierda de la ventana elige en qué está trabajando. La navegación muestra Vitascene, a elegir, como:
 
-- **Menú:** las páginas en el orden habitual de trabajo.
+- **Barra de navegación:** las páginas en el orden habitual de trabajo.
 - **Vista de árbol:** todos los elementos del efecto actual en forma de árbol.
 
 El cambio se hace en la parte inferior de la navegación.
@@ -304,12 +304,12 @@ En **Tipo de relleno** puede usar, en lugar del vídeo, un color único (**Unico
 
 ## <a name="B.4"></a> *B.4* Corrección de color
 
-Con **Brillo**, **Contraste**, **Color**, **Tonalidad** y **Gamma** adapta el resultado a su vídeo. El botón central **Neutral** restablece cada valor.
+Con **Brillo**, **Contraste**, **Saturación**, **Tonalidad** y **Gamma** adapta el resultado a su vídeo. El botón central **Neutral** restablece cada valor.
 
 
 ## <a name="B.5"></a> *B.5* Suspender el efecto
 
-Mantenga pulsado el botón **Anular efecto** sobre la vista previa para ver el vídeo sin el efecto. Así compara rápidamente el antes y el después.
+Mantenga pulsado el botón **Suspender efecto** sobre la vista previa para ver el vídeo sin el efecto. Así compara rápidamente el antes y el después.
 
 
 <div style="page-break-after: always;"></div>
@@ -391,7 +391,7 @@ El taller [*W.2*](#workshop-keyframes) muestra un ejemplo paso a paso.
 
 ## <a name="E.1"></a> *E.1* Proyecto
 
-En el programa de edición, Vitascene guarda sus ajustes en el clip. Solo necesita un proyecto propio si quiere conservar o compartir un efecto. Los comandos están en el menú **Fichero** y en la barra de herramientas:
+En el programa de edición, Vitascene guarda sus ajustes en el clip. Solo necesita un proyecto propio si quiere conservar o compartir un efecto. Los comandos están en el menú **Archivo** y en la barra de herramientas:
 
 | Comando | Función |
 |---|---|
@@ -586,7 +586,7 @@ En el menú **Ayuda** encontrará:
 |---|---|
 | **Manual ...** | Abrir este manual (<kbd>F1</kbd>) |
 | **Acerca de Vitascene ...** | Mostrar versión y licencia |
-| **Activar...** / **Cargar fichero de licencia ...** | Desbloquear Vitascene |
+| **Activar...** / **Cargar archivo de licencia ...** | Desbloquear Vitascene |
 | **Servicio de actualización ...** | Buscar una versión más reciente |
 | **Envíe un e-mail al servicio de asistencia ...** | Preparar una solicitud de soporte |
 | **Abrir el sitio Web de Vitascene ...** | Consejos, preguntas frecuentes y novedades |

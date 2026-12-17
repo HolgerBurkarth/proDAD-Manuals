@@ -108,7 +108,7 @@ De setup installeert Vitascene en richt de plug-ins in voor alle gevonden videob
 - Proefversie: [https://www.prodad.com/Demoversion-29812.html](https://www.prodad.com/Demoversion-29812.html)
 - Upgrade van een oudere versie: [https://www.prodad.com/Upgrade-30688.html](https://www.prodad.com/Upgrade-30688.html)
 
-Zonder licentie draait Vitascene in proefmodus: u kunt alle effecten uitproberen, maar het resultaat krijgt een watermerk. Om te ontgrendelen kiest u in het menu **Help** de optie **Activeer...** of **Licentiefile laden ...** (zie [*G*](#G)).
+Zonder licentie draait Vitascene in proefmodus: u kunt alle effecten uitproberen, maar het resultaat krijgt een watermerk. Om te ontgrendelen kiest u in het menu **Help** de optie **Activeer...** of **Licentiebestand laden ...** (zie [*G*](#G)).
 
 
 <div style="page-break-after: always;"></div>
@@ -245,7 +245,7 @@ U schakelt onderaan de navigatie om.
 | **Video A** / **Video B** | Bron van het effect; in het programma de video van de clip |
 | **Filter** | De schuifregelaars van het eigenlijke effect, zie [*B*](#B) |
 | **Kleurcorrectie** | Helderheid, contrast, verzadiging, tint, gamma |
-| **Trailer** | Een berekend voorbeeld maken, zie [*C.3*](#C.3) |
+| **Voorbeeld** | Een berekend voorbeeld maken, zie [*C.3*](#C.3) |
 | **Exporteren** | Animatie of losse beelden uitvoeren, zie [*E.2*](#E.2) |
 | **Instellingen** | Zie [*E.3*](#E.3) |
 | **Recent geopende projecten** | Een eerder project openen |
@@ -253,7 +253,7 @@ U schakelt onderaan de navigatie om.
 
 ## <a name="A.2"></a> *A.2* Terug en vooruit
 
-Net als in een webbrowser springt u met **Terug** en **Voorwaarts** tussen de laatst bezochte pagina's. Beide opdrachten staan in het menu **Extra's**.
+Net als in een webbrowser springt u met **Terug** en **Volgende** tussen de laatst bezochte pagina's. Beide opdrachten staan in het menu **Extra's**.
 
 
 <div style="page-break-after: always;"></div>
@@ -304,7 +304,7 @@ Onder **Vultype** kunt u in plaats van de video ook een effen kleur (**Effen kle
 
 ## <a name="B.4"></a> *B.4* Kleurcorrectie
 
-Met **Helderheid**, **Contrast**, **Kleur**, **Kleurnuance** en **Gamma** stemt u het resultaat af op uw video. De middelste knop **neutraal** zet elke waarde terug.
+Met **Helderheid**, **Contrast**, **Verzadiging**, **Kleurnuance** en **Gamma** stemt u het resultaat af op uw video. De middelste knop **neutraal** zet elke waarde terug.
 
 
 ## <a name="B.5"></a> *B.5* Effect onderbreken
@@ -337,7 +337,7 @@ In het menu **Weergave** kiest u tussen **gering - snel**, **midden**, **goed** 
 
 ## <a name="C.3"></a> *C.3* Berekend voorbeeld
 
-Is een effect te zwaar om vloeiend af te spelen, bereken dan via **Trailer** in de navigatie een voorbeeldanimatie. Die speelt daarna op volle snelheid af.
+Is een effect te zwaar om vloeiend af te spelen, bereken dan via **Voorbeeld** in de navigatie een voorbeeldanimatie. Die speelt daarna op volle snelheid af.
 
 
 <div style="page-break-after: always;"></div>
@@ -391,14 +391,14 @@ Workshop [*W.2*](#workshop-keyframes) toont een voorbeeld stap voor stap.
 
 ## <a name="E.1"></a> *E.1* Project
 
-In het videobewerkingsprogramma slaat Vitascene zijn instellingen op in de clip. Een eigen project hebt u alleen nodig als u een effect wilt bewaren of doorgeven. De opdrachten staan in het menu **File** en in de werkbalk:
+In het videobewerkingsprogramma slaat Vitascene zijn instellingen op in de clip. Een eigen project hebt u alleen nodig als u een effect wilt bewaren of doorgeven. De opdrachten staan in het menu **Bestand** en in de werkbalk:
 
 | Opdracht | Werking |
 |---|---|
 | **Nieuw project** | Beginnen met een leeg effect |
 | **Openen ...** | Een opgeslagen Vitascene-project laden |
 | **Opslaan** / **Opslaan als ...** | Het project opslaan |
-| **Projekt anhängen ...** | Een ander project achteraan toevoegen |
+| **Project toevoegen ...** | Een ander project achteraan toevoegen |
 | **terug naar videobewerkingsprogramma** | Opslaan en terugkeren naar het programma (<kbd>F12</kbd>) |
 
 
@@ -586,9 +586,9 @@ In het menu **Help** vindt u:
 |---|---|
 | **Gebruiksaanwijzing ...** | Deze handleiding openen (<kbd>F1</kbd>) |
 | **Over Vitascene ...** | Versie en licentie tonen |
-| **Activeer...** / **Licentiefile laden ...** | Vitascene ontgrendelen |
+| **Activeer...** / **Licentiebestand laden ...** | Vitascene ontgrendelen |
 | **Service update ...** | Naar een nieuwere versie zoeken |
-| **Bij probleem email schrijven ...** | Een supportaanvraag voorbereiden |
+| **Bij problemen een e-mail sturen ...** | Een supportaanvraag voorbereiden |
 | **Vitascene homepage openen ...** | Tips, FAQ en nieuws |
 
 Op internet:

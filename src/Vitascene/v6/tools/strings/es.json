@@ -13,14 +13,14 @@
   "ui": {
     "title": "Vitascene",
     "menu": [
-      "Fichero",
+      "Archivo",
       "Edición",
       "Efectos",
       "Ver",
       "Herramientas",
       "Ayuda"
     ],
-    "suspend": "Anular efecto",
+    "suspend": "Suspender efecto",
     "back": "Volver al programa de edición",
     "zoom": "50%",
     "nav": [
@@ -35,7 +35,7 @@
       "Últimos proyectos"
     ],
     "nav_tabs": [
-      "Menú",
+      "Barra de navegación",
       "Vista de árbol"
     ],
     "presets": "Plantillas",
@@ -84,7 +84,7 @@
         "10 %"
       ],
       [
-        "Cálido/fresco",
+        "Cálido/Frío",
         "-100%",
         "0%",
         "100%",
