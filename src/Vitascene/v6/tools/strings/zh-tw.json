@@ -1,0 +1,172 @@
+{
+  "_comment": "Texte für die synthetischen Bilder (zh-tw). Vitascene-Oberfläche: Texte aus dem Setup 6.0.609.2 (al/*/main.genlag, epmain-resource.dat).",
+  "common": {
+    "clipA": "Clip A.mp4",
+    "clipB": "Clip B.mp4",
+    "clip": "Clip.mp4",
+    "track": "V1",
+    "drag": "拖曳",
+    "doubleclick": "按兩下",
+    "rightclick": "按右鍵"
+  },
+  "hosts": {},
+  "ui": {
+    "title": "Vitascene",
+    "menu": [
+      "檔案",
+      "編輯",
+      "特效",
+      "檢視",
+      "其他功能",
+      "說明"
+    ],
+    "suspend": "暫停特效",
+    "back": "回到編輯程式",
+    "zoom": "50%",
+    "nav": [
+      "Vitascene",
+      "濾鏡 - 預設項目",
+      "視訊 A",
+      "濾鏡",
+      "顏色調整",
+      "預覽",
+      "匯出",
+      "設定",
+      "最近開啟的專案"
+    ],
+    "nav_tabs": [
+      "導覽列",
+      "樹狀檢視"
+    ],
+    "presets": "預設項目",
+    "search": "搜尋",
+    "filter_group": "Film Look",
+    "filter_presets": [
+      "Ingrid #379",
+      "Basic #324",
+      "Visage #171",
+      "Cool #170",
+      "Warm #232",
+      "Floor #120"
+    ],
+    "transition_group": "Shape Wipes",
+    "transition_presets": [
+      "Circle Wipe #12",
+      "Star Wipe #45",
+      "Heart Wipe #218",
+      "Diamond #61",
+      "Clock #77",
+      "Blinds #90"
+    ],
+    "rays_group": "Text/Logo + Rays",
+    "rays_presets": [
+      "Rays #461",
+      "Rays #462",
+      "Rays #463",
+      "Rays #470",
+      "Rays #471",
+      "Rays #475"
+    ],
+    "specialisation": "特殊化",
+    "sliders": [
+      [
+        "Gamma 值",
+        "-100%",
+        "0%",
+        "100%",
+        "-11 %"
+      ],
+      [
+        "對比度",
+        "-100%",
+        "0%",
+        "100%",
+        "10 %"
+      ],
+      [
+        "暖/冷",
+        "-100%",
+        "0%",
+        "100%",
+        "-14 %"
+      ]
+    ],
+    "rays_sliders": [
+      [
+        "密度",
+        "0%",
+        "50%",
+        "100%",
+        "20 %"
+      ],
+      [
+        "長度",
+        "0%",
+        "50%",
+        "100%",
+        "35 %"
+      ],
+      [
+        "Gamma 值",
+        "-100%",
+        "0%",
+        "100%",
+        "0 %"
+      ]
+    ],
+    "slider_parts": [
+      "滑桿",
+      "最小值",
+      "初始值",
+      "最大值",
+      "數值欄位"
+    ],
+    "status": "PLAY   1.46 s",
+    "preset_label": "預設：「{}」",
+    "playline": "Play: 1.43 (46 fps) 0.0 至 2.0",
+    "keyframes": "主畫格",
+    "splash_sub": "適用於影片剪輯軟體的光效與影像特效",
+    "letters": {
+      "A": "導覽",
+      "B": "調整特效",
+      "C": "預覽",
+      "D": "時間軸",
+      "E": "專案",
+      "F": "剪輯軟體",
+      "G": "說明"
+    }
+  },
+  "generic": {
+    "title": "影片剪輯軟體",
+    "filter": {
+      "browser": "效果",
+      "tree": [
+        "視訊效果",
+        "proDAD",
+        "Vitascene"
+      ],
+      "panel": "效果控制項",
+      "rows": [
+        "Vitascene"
+      ],
+      "buttons": [
+        "編輯 ..."
+      ]
+    },
+    "transition": {
+      "browser": "效果",
+      "tree": [
+        "轉場",
+        "proDAD",
+        "Vitascene"
+      ],
+      "panel": "效果控制項",
+      "rows": [
+        "Vitascene"
+      ],
+      "buttons": [
+        "編輯 ..."
+      ]
+    }
+  }
+}

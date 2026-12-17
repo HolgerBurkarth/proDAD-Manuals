@@ -1,0 +1,172 @@
+{
+  "_comment": "Texte für die synthetischen Bilder (es). Vitascene-Oberfläche: Texte aus dem Setup 6.0.609.2 (al/*/main.genlag, epmain-resource.dat).",
+  "common": {
+    "clipA": "Clip A.mp4",
+    "clipB": "Clip B.mp4",
+    "clip": "Clip.mp4",
+    "track": "V1",
+    "drag": "arrastrar",
+    "doubleclick": "Doble clic",
+    "rightclick": "Clic derecho"
+  },
+  "hosts": {},
+  "ui": {
+    "title": "Vitascene",
+    "menu": [
+      "Fichero",
+      "Edición",
+      "Efectos",
+      "Ver",
+      "Herramientas",
+      "Ayuda"
+    ],
+    "suspend": "Anular efecto",
+    "back": "Volver al programa de edición",
+    "zoom": "50%",
+    "nav": [
+      "Vitascene",
+      "Plantillas de filtro",
+      "Vídeo A",
+      "Filtro",
+      "Corrección del color",
+      "Vista previa",
+      "Exportar",
+      "Ajustes",
+      "Últimos proyectos"
+    ],
+    "nav_tabs": [
+      "Menú",
+      "Vista de árbol"
+    ],
+    "presets": "Plantillas",
+    "search": "Buscar",
+    "filter_group": "Film Look",
+    "filter_presets": [
+      "Ingrid #379",
+      "Basic #324",
+      "Visage #171",
+      "Cool #170",
+      "Warm #232",
+      "Floor #120"
+    ],
+    "transition_group": "Shape Wipes",
+    "transition_presets": [
+      "Circle Wipe #12",
+      "Star Wipe #45",
+      "Heart Wipe #218",
+      "Diamond #61",
+      "Clock #77",
+      "Blinds #90"
+    ],
+    "rays_group": "Text/Logo + Rays",
+    "rays_presets": [
+      "Rays #461",
+      "Rays #462",
+      "Rays #463",
+      "Rays #470",
+      "Rays #471",
+      "Rays #475"
+    ],
+    "specialisation": "Especialización",
+    "sliders": [
+      [
+        "Gamma",
+        "-100%",
+        "0%",
+        "100%",
+        "-11 %"
+      ],
+      [
+        "Contraste",
+        "-100%",
+        "0%",
+        "100%",
+        "10 %"
+      ],
+      [
+        "Cálido/fresco",
+        "-100%",
+        "0%",
+        "100%",
+        "-14 %"
+      ]
+    ],
+    "rays_sliders": [
+      [
+        "Intensidad",
+        "0%",
+        "50%",
+        "100%",
+        "20 %"
+      ],
+      [
+        "Expansión",
+        "0%",
+        "50%",
+        "100%",
+        "35 %"
+      ],
+      [
+        "Gamma",
+        "-100%",
+        "0%",
+        "100%",
+        "0 %"
+      ]
+    ],
+    "slider_parts": [
+      "Control deslizante",
+      "Mínimo",
+      "Valor inicial",
+      "Máximo",
+      "Campo numérico"
+    ],
+    "status": "PLAY   1,46 s",
+    "preset_label": "Preset: «{}»",
+    "playline": "Play: 1,43 (46 fps) de 0,0 a 2,0",
+    "keyframes": "Fotogramas clave",
+    "splash_sub": "Efectos de luz e imagen para su programa de edición",
+    "letters": {
+      "A": "Navegación",
+      "B": "Ajustar efecto",
+      "C": "Vista previa",
+      "D": "Línea de tiempo",
+      "E": "Proyecto",
+      "F": "Programa de edición",
+      "G": "Ayuda"
+    }
+  },
+  "generic": {
+    "title": "Programa de edición",
+    "filter": {
+      "browser": "Efectos",
+      "tree": [
+        "Efectos de vídeo",
+        "proDAD",
+        "Vitascene"
+      ],
+      "panel": "Controles de efectos",
+      "rows": [
+        "Vitascene"
+      ],
+      "buttons": [
+        "Editar ..."
+      ]
+    },
+    "transition": {
+      "browser": "Efectos",
+      "tree": [
+        "Transiciones",
+        "proDAD",
+        "Vitascene"
+      ],
+      "panel": "Controles de efectos",
+      "rows": [
+        "Vitascene"
+      ],
+      "buttons": [
+        "Editar ..."
+      ]
+    }
+  }
+}

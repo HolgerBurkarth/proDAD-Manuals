@@ -6,3 +6,5 @@ Alle Bilder der Anleitung sind synthetisch: schematische Nachbauten von Vitascen
 2. `python3 make_ui_images.py <sprache>` (Vitascene-Fenster) und `python3 make_host_images.py <sprache>` (allgemeines Schnittprogramm; mit `--hosts` zusätzlich je Programm) ausführen. Die PNGs landen in `../<sprache>/m/`.
 
 Voraussetzungen: Python 3, Node.js mit Playwright (Chromium) für `render.js` (bei globaler Installation `NODE_PATH=$(npm root -g)` setzen).
+
+Texte im Abschnitt `ui` stammen aus der Vitascene-Oberfläche: Setup 6.0.609.2, `al/<sprache>-default/main.genlag` und `al/epmain-resource.dat` (Polnisch aus dem Projektstand vom 17.12.2026). Türkisch hat keine UI-Übersetzung und nutzt Englisch; Vereinfachtes Chinesisch ist aus Traditionell umgesetzt, wo `epmain-resource.dat` keinen Text hat.

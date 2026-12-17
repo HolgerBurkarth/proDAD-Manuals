@@ -1,0 +1,172 @@
+{
+  "_comment": "Texte für die synthetischen Bilder (pl). Vitascene-Oberfläche: Polnisch aus vitascene-polnisch-texte.csv.",
+  "common": {
+    "clipA": "Clip A.mp4",
+    "clipB": "Clip B.mp4",
+    "clip": "Clip.mp4",
+    "track": "V1",
+    "drag": "przeciągnij",
+    "doubleclick": "Dwuklik",
+    "rightclick": "Prawy klik"
+  },
+  "hosts": {},
+  "ui": {
+    "title": "Vitascene",
+    "menu": [
+      "Plik",
+      "Edycja",
+      "Efekty",
+      "Wyświetlanie",
+      "Dodatki",
+      "Pomoc"
+    ],
+    "suspend": "Wstrzymaj efekt",
+    "back": "powrót do programu montażowego",
+    "zoom": "50%",
+    "nav": [
+      "Vitascene",
+      "Szablony filtrów",
+      "Wideo A",
+      "Filtr",
+      "Korekcja kolorów",
+      "Podgląd",
+      "Eksportuj",
+      "Ustawienia",
+      "Ostatnio otwarte projekty"
+    ],
+    "nav_tabs": [
+      "Pasek nawigacji",
+      "Widok drzewa"
+    ],
+    "presets": "Szablony",
+    "search": "Szukaj",
+    "filter_group": "Film Look",
+    "filter_presets": [
+      "Ingrid #379",
+      "Basic #324",
+      "Visage #171",
+      "Cool #170",
+      "Warm #232",
+      "Floor #120"
+    ],
+    "transition_group": "Shape Wipes",
+    "transition_presets": [
+      "Circle Wipe #12",
+      "Star Wipe #45",
+      "Heart Wipe #218",
+      "Diamond #61",
+      "Clock #77",
+      "Blinds #90"
+    ],
+    "rays_group": "Text/Logo + Rays",
+    "rays_presets": [
+      "Rays #461",
+      "Rays #462",
+      "Rays #463",
+      "Rays #470",
+      "Rays #471",
+      "Rays #475"
+    ],
+    "specialisation": "Specjalizacja",
+    "sliders": [
+      [
+        "Gamma",
+        "-100%",
+        "0%",
+        "100%",
+        "-11 %"
+      ],
+      [
+        "Kontrast",
+        "-100%",
+        "0%",
+        "100%",
+        "10 %"
+      ],
+      [
+        "Ciepło/Zimno",
+        "-100%",
+        "0%",
+        "100%",
+        "-14 %"
+      ]
+    ],
+    "rays_sliders": [
+      [
+        "Intensywność",
+        "0%",
+        "50%",
+        "100%",
+        "20 %"
+      ],
+      [
+        "Długość",
+        "0%",
+        "50%",
+        "100%",
+        "35 %"
+      ],
+      [
+        "Gamma",
+        "-100%",
+        "0%",
+        "100%",
+        "0 %"
+      ]
+    ],
+    "slider_parts": [
+      "Suwak",
+      "Minimum",
+      "Wartość wyjściowa",
+      "Maksimum",
+      "Pole liczbowe"
+    ],
+    "status": "PLAY   1,46 s",
+    "preset_label": "Szablon: „{}”",
+    "playline": "Play: 1,43 (46 fps) od 0,0 do 2,0",
+    "keyframes": "Klatki kluczowe",
+    "splash_sub": "Efekty świetlne i obrazowe dla Twojego programu montażowego",
+    "letters": {
+      "A": "Nawigacja",
+      "B": "Dostosuj efekt",
+      "C": "Podgląd",
+      "D": "Oś czasu",
+      "E": "Projekt",
+      "F": "Program montażowy",
+      "G": "Pomoc"
+    }
+  },
+  "generic": {
+    "title": "Program montażowy",
+    "filter": {
+      "browser": "Efekty",
+      "tree": [
+        "Efekty wideo",
+        "proDAD",
+        "Vitascene"
+      ],
+      "panel": "Ustawienia efektu",
+      "rows": [
+        "Vitascene"
+      ],
+      "buttons": [
+        "Edytuj ..."
+      ]
+    },
+    "transition": {
+      "browser": "Efekty",
+      "tree": [
+        "Przejścia",
+        "proDAD",
+        "Vitascene"
+      ],
+      "panel": "Ustawienia efektu",
+      "rows": [
+        "Vitascene"
+      ],
+      "buttons": [
+        "Edytuj ..."
+      ]
+    }
+  }
+}
