@@ -68,7 +68,7 @@ Most products are available as both SAL and plugin; the manual covers both unles
 |---------|---------|:-------:|---------|
 | **Heroglyph** | Titles & animation | 5 | [EN](Heroglyph%20v5/en/Heroglyph.pdf) · [DE](Heroglyph%20v5/de/Heroglyph.pdf) · [FR](Heroglyph%20v5/fr/Heroglyph.pdf) · [JA](Heroglyph%20v5/ja/Heroglyph.pdf) |
 | **Heroglyph** | Titles & animation | 4 | [EN](Heroglyph%20v4/en/Heroglyph.pdf) · [DE](Heroglyph%20v4/de/Heroglyph.pdf) · [JA](Heroglyph%20v4/ja/Heroglyph.pdf) |
-| **Vitascene** | Light & visual effects | 2–6 | [EN](Vitascene%20v2-v6/en/vitascene-help.pdf) · [DE](Vitascene%20v2-v6/de/vitascene-help.pdf) |
+| **Vitascene** | Light & visual effects | 2–6 | [EN](Vitascene%20v2-v6/en/vitascene-help.pdf) · [DE](Vitascene%20v2-v6/de/vitascene-help.pdf) · [FR](Vitascene%20v2-v6/fr/vitascene-help.pdf) · [IT](Vitascene%20v2-v6/it/vitascene-help.pdf) · [ES](Vitascene%20v2-v6/es/vitascene-help.pdf) · [NL](Vitascene%20v2-v6/nl/vitascene-help.pdf) · [PL](Vitascene%20v2-v6/pl/vitascene-help.pdf) · [TR](Vitascene%20v2-v6/tr/vitascene-help.pdf) · [JA](Vitascene%20v2-v6/js/vitascene-help.pdf) · [ZH-CN](Vitascene%20v2-v6/zh/vitascene-help.pdf) · [ZH-TW](Vitascene%20v2-v6/zh-tw/vitascene-help.pdf) |
 | **Ango** (Exchange) | Effect exchange | 1 | [EN](Ango%20v1/en/proDAD%20Ango%20Exchange.pdf) · [DE](Ango%20v1/de/proDAD%20Ango%20Exchange.pdf) · [TR](Ango%20v1/tr/proDAD%20Ango%20Exchange.pdf) |
 
 ---

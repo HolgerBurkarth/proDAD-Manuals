@@ -1,0 +1,681 @@
+<!-- title: Vitascene 6 -->
+<!-- author: Holger Burkarth -->
+<!-- version: 6.0 -->
+<!-- date: 2026-12-17 -->
+
+<!-- 
+Ignore Spelling: proDAD Immendingen Gauertstr Holger Burkarth lightgray kbd Vitascene Keyframe Keyframes Timeline Overscan Bokeh Seamless Glitch Spectral Ripples OFX Resolve Filmora EDIUS NLE CUDA OpenCL Direct3D
+-->
+
+<!--
+DRAFT. Translated from ../de/Vitascene.md (fr). Open points are marked "TODO" (HTML comments, invisible in the PDF).
+Images: generated synthetically with ../tools (strings/fr.json).
+-->
+
+<style>
+  
+  em 
+  {
+    background-color: gold;
+    color: black;
+    padding-left: 0.3em;
+    padding-right: 0.3em;
+    font-weight: bold;
+  }
+  h1
+  {
+    background-color: lightgray;
+
+  }
+  kbd
+  {
+    background-color: lightgray;
+    color: black;
+    border: 1px solid black;
+    border-radius: 0.3em;
+    border-color: black;
+    padding-left: 0.3em;
+    padding-right: 0.3em;
+    margin-left: 0.2em;
+    margin-right: 0.2em;
+
+  }
+
+</style>
+# *p* <a name="Root"></a> proDAD Vitascene 6
+
+![](./m/splash.png "Écran de démarrage de proDAD Vitascene 6")
+
+Vitascene est une collection d'effets de lumière et d'image pour votre logiciel de montage. Vous appliquez Vitascene comme **filtre** sur un clip ou comme **transition** entre deux clips. Près de 2 000 presets prêts à l'emploi sont disponibles : looks cinéma, flou et rayons de lumière, effets pour textes et logos, et des centaines de transitions.
+
+Le principe est simple : choisir un preset, l'ajuster si nécessaire, c'est fini. Pour aller plus loin, modifiez les effets avec quelques curseurs ou animez-les dans le temps avec des images clés.
+
+> Cette documentation a été rédigée par Holger Burkarth avec l'aide de l'IA.
+
+> :bulb: Les noms de l'interface de Vitascene et des logiciels de montage sont indiqués en anglais dans cette version.
+
+
+<div style="page-break-after: always;"></div>
+
+## *p.1* <a name="table-of-content"></a> Sommaire
+
++ [*p.2* Nouveautés de Vitascene 6](#new-features)
++ [*p.3* Configuration requise](#system-requirements)
++ [*p.4* Installation et activation](#activation)
++ [*p.5* Interface principale](#MainUI)
++ [*W* Ateliers](#workshops)
++ [*A* Navigation](#A)
++ [*B* Ajuster l'effet](#B)
++ [*C* Aperçu](#C)
++ [*D* Timeline et images clés](#D)
++ [*E* Projet et réglages](#E)
++ [*F* Vitascene dans le logiciel de montage](#F)
++ [*G* Aide, infos, mises à jour](#G)
++ [*X.1* Raccourcis clavier](#short-cuts)
++ [*X.2* Packs d'effets](#effect-packs)
++ [*X.3* À propos de proDAD, contact, copyright](#prodad)
+
+
+<div style="page-break-after: always;"></div>
+
+## *p.2* <a name="new-features"></a> Nouveautés de Vitascene 6
+
+Par rapport à Vitascene 5, la plupart des changements se trouvent sous le capot :
+
+- **Plus rapide grâce à la carte graphique :** Vitascene calcule désormais avec Direct3D 11. Lorsque le logiciel de montage le permet, Vitascene échange les images directement sur la carte graphique (par ex. CUDA dans Adobe Premiere Pro, OpenCL ou CUDA dans DaVinci Resolve). L'aperçu et l'export sont nettement plus rapides.
+- **Profondeur de couleur plus élevée :** dans Premiere Pro, DaVinci Resolve et VEGAS Pro, Vitascene traite aussi les images en virgule flottante 32 bits.
+- **Nouveaux logiciels de montage :** Vitascene fonctionne aussi dans Wondershare Filmora et dans les versions actuelles des logiciels de montage connus (voir [*F* Vitascene dans le logiciel de montage](#F)).
+- **Interface revue :** un design sombre et plus calme, de nouvelles icônes et une recherche dans les presets.
+
+<!-- TODO: Prüfen, ob die neue Oberfläche in 6.0 erscheint. -->
+
+
+## *p.3* <a name="system-requirements"></a> Configuration requise
+
+- Windows 10 ou 11, 64 bits
+- Carte graphique compatible Direct3D 11
+- Un des logiciels de montage pris en charge (voir [*F*](#F))
+
+Informations à jour sur la page produit : [Vitascene](https://www.prodad.com/VitaScene-V5-PRO-103685.html)
+
+<!-- TODO: Link auf die Produktseite von Vitascene 6 umstellen. -->
+
+
+## *p.4* <a name="activation"></a> Installation et activation
+
+Le programme d'installation installe Vitascene et configure les plugins pour tous les logiciels de montage trouvés. Redémarrez ensuite le logiciel de montage pour qu'il trouve les effets Vitascene.
+
+- Version d'essai : [https://www.prodad.com/Demoversion-29812.html](https://www.prodad.com/Demoversion-29812.html)
+- Mise à niveau depuis une version antérieure : [https://www.prodad.com/Upgrade-30688.html](https://www.prodad.com/Upgrade-30688.html)
+
+Sans licence, Vitascene fonctionne en mode d'essai : vous pouvez essayer tous les effets, mais le résultat porte un filigrane. Pour le débloquer, choisissez **Activate...** ou **Import licence file ...** dans le menu **Help** (voir [*G*](#G)).
+
+
+<div style="page-break-after: always;"></div>
+
+# *p.5* <a name="MainUI"></a> Interface principale
+
+Vitascene s'ouvre depuis le logiciel de montage dans sa propre fenêtre. La version autonome a la même interface.
+
+![Fenêtre principale](./m/mainui.png "Fenêtre principale de Vitascene 6 avec les zones A à G")
+
++ [*A* Navigation](#A) : choisir les zones et les pages de Vitascene
++ [*B* Ajuster l'effet](#B) : choisir les presets et régler les curseurs
++ [*C* Aperçu](#C) : voir le résultat
++ [*D* Timeline et images clés](#D) : lire, choisir un instant, modifications dans le temps
++ [*E* Projet et réglages](#E) : barre de menus et barre d'outils
++ [*F* Vitascene dans le logiciel de montage](#F) : insérer l'effet et revenir
++ [*G* Aide, infos, mises à jour](#G)
+
+
+<div style="page-break-after: always;"></div>
+
+# <a name="workshops"></a> *W* Ateliers
+
++ [*W.1* Démarrage rapide](#workshop-quick-start)
++ [*W.2* Animer un filtre avec des images clés](#workshop-keyframes)
++ [*W.3* Ajuster une transition](#workshop-transition)
++ [*W.4* Enregistrer son propre preset](#workshop-own-preset)
+
+
+## <a name="workshop-quick-start"></a> *W.1* Démarrage rapide
+
+Voici comment appliquer un filtre Vitascene à un clip. L'exemple est Adobe Premiere Pro ; dans les autres logiciels de montage, les entrées se trouvent à l'endroit indiqué au chapitre [*F*](#F).
+
+> :exclamation: Les ateliers utilisent la fenêtre Vitascene. Dans DaVinci Resolve, utilisez pour cela l'effet **Vitascene v6** (voir [*F.4*](#F.4)). Dans Wondershare Filmora, vous choisissez les presets directement dans le logiciel de montage et ne les ajustez pas davantage (voir [*F.6*](#F.6)).
+
+> 1. Faites glisser l'effet **Vitascene** depuis les effets vidéo (dossier **proDAD**) sur un clip de la timeline.
+
+> 2. Ouvrez Vitascene avec le bouton dans les options d'effet du clip.
+
+> 3. En haut de la liste des presets, choisissez un groupe, par ex. **Film Look**. Un clic sur une vignette affiche aussitôt l'effet dans l'[*C* Aperçu](#C).
+
+![](./m/workshop-quickstart-2.png "Choisir un preset")
+
+> :bulb: Le champ de recherche au-dessus des presets trouve les effets par leur nom, par ex. « Heart ».
+
+> 4. Ajustez l'effet si nécessaire, par ex. la luminosité ou l'intensité (voir [*B* Ajuster l'effet](#B)).
+
+> 5. Revenez avec <kbd>F12</kbd> ou avec le bouton **back to the editing program**. Vitascene enregistre automatiquement les réglages dans le clip.
+
+![](./m/workshop-quickstart-3.png "Retour au logiciel de montage")
+
+Pour modifier l'effet plus tard, rouvrez Vitascene depuis les options d'effet du clip.
+
+
+<div style="page-break-after: always;"></div>
+
+## <a name="workshop-keyframes"></a> *W.2* Animer un filtre avec des images clés
+
+Un effet ne doit pas forcément rester identique sur toute sa durée. Avec les images clés, vous pouvez par ex. le faire apparaître lentement. Exemple : des rayons de lumière (**Rays**) qui s'intensifient derrière un titre.
+
+> 1. Appliquez Vitascene au clip et choisissez un preset du groupe **Text/Logo + Rays** (voir [*W.1*](#workshop-quick-start)).
+
+> 2. Activez **Keyframes** sous la timeline.
+
+![](./m/workshop-keyframes-1.png "Activer les images clés")
+
+> 3. Placez le curseur temporel au début. Faites glisser le curseur de l'intensité des rayons sur une petite valeur. Vitascene crée automatiquement une image clé à cet endroit.
+
+> 4. Placez le curseur temporel à peu près au milieu et faites glisser le même curseur sur une valeur élevée. Une deuxième image clé est créée.
+
+![](./m/workshop-keyframes-2.png "Deux images clés dans la timeline")
+
+> 5. Lisez l'effet (<kbd>Espace</kbd> ou bouton de lecture). Les rayons s'intensifient régulièrement entre les deux images clés.
+
+> 6. Revenez au logiciel de montage avec <kbd>F12</kbd>.
+
+> :bulb: Pour supprimer une image clé, placez le curseur temporel dessus et appuyez sur <kbd>Suppr</kbd>. Plus d'informations en [*D.3*](#D.3).
+
+
+<div style="page-break-after: always;"></div>
+
+## <a name="workshop-transition"></a> *W.3* Ajuster une transition
+
+> 1. Faites glisser **Vitascene** depuis les transitions du logiciel de montage entre deux clips (voir [*F*](#F)).
+
+> 2. Ouvrez Vitascene depuis les réglages de la transition.
+
+> 3. Choisissez un groupe dans **Transition Group**, par ex. **Shape Wipes**, et cliquez sur un preset.
+
+![](./m/workshop-transition-1.png "Choisir un preset de transition")
+
+> 4. Lisez la transition dans l'aperçu. Dans la timeline, vous voyez comment le clip A passe au clip B.
+
+> 5. Modifiez par ex. la couleur de la lumière ou la douceur du bord avec les curseurs (voir [*B*](#B)).
+
+> 6. Revenez au logiciel de montage avec <kbd>F12</kbd>.
+
+> :exclamation: C'est le logiciel de montage qui détermine la durée de la transition. Modifiez-la là-bas, pas dans Vitascene.
+
+
+## <a name="workshop-own-preset"></a> *W.4* Enregistrer son propre preset
+
+Lorsque vous avez réglé un effet à votre goût, enregistrez-le comme preset personnel et réutilisez-le dans d'autres clips.
+
+> 1. Terminez le réglage de l'effet.
+
+> 2. Enregistrez-le dans la liste des presets comme nouveau preset et donnez-lui un nom.
+
+> 3. Dans un autre clip, vous trouvez le preset dans la même liste et l'appliquez d'un clic.
+
+<!-- TODO: Genauen Weg zum Speichern einer eigenen Vorlage prüfen. -->
+
+
+<div style="page-break-after: always;"></div>
+
+# <a name="A"></a> *A* Navigation
+
+![](./m/ui-a.png "Navigation")
+
+À gauche de la fenêtre, vous choisissez sur quoi vous travaillez. La navigation affiche Vitascene au choix comme :
+
+- **Navigation bar :** les pages dans l'ordre de travail habituel.
+- **Tree view :** tous les éléments de l'effet actuel sous forme d'arborescence.
+
+Le basculement se fait en bas de la navigation.
+
++ [*A.1* Zones](#A.1)
++ [*A.2* Précédent et suivant](#A.2)
+
+
+## <a name="A.1"></a> *A.1* Zones
+
+| Zone | Rôle |
+|---|---|
+| **Filter Presets** | Choisir les presets (dans une transition, les presets de transition) |
+| **Video A** / **Video B** | Source de l'effet ; dans le logiciel de montage, la vidéo du clip |
+| **Filter** | Les curseurs de l'effet proprement dit, voir [*B*](#B) |
+| **Color Adjustment** | Luminosité, contraste, saturation, teinte, gamma |
+| **Preview** | Créer un aperçu calculé, voir [*C.3*](#C.3) |
+| **Export** | Sortir une animation ou des images fixes, voir [*E.2*](#E.2) |
+| **Settings** | Voir [*E.3*](#E.3) |
+| **Recently opened projects** | Ouvrir un projet antérieur |
+
+
+## <a name="A.2"></a> *A.2* Précédent et suivant
+
+Comme dans un navigateur web, **Back** et **Next** permettent de passer d'une page récemment visitée à l'autre. Les deux commandes se trouvent dans le menu **Extras**.
+
+
+<div style="page-break-after: always;"></div>
+
+# <a name="B"></a> *B* Ajuster l'effet
+
+![](./m/ui-b.png "Presets et curseurs")
+
+En haut se trouvent les presets, en dessous les curseurs de l'effet choisi. Chaque preset est un effet complet ; les curseurs le modifient.
+
++ [*B.1* Choisir un preset](#B.1)
++ [*B.2* Utiliser les curseurs](#B.2)
++ [*B.3* Source : Video A et Video B](#B.3)
++ [*B.4* Correction des couleurs](#B.4)
++ [*B.5* Suspendre l'effet](#B.5)
+
+
+## <a name="B.1"></a> *B.1* Choisir un preset
+
+- La liste en haut permet de choisir un groupe, par ex. **Film Look** ou **Sparkle**. La flèche à côté mène au groupe parent.
+- Un clic sur une vignette applique le preset. Le preset choisi est entouré de couleur.
+- Le champ de recherche trouve les presets par leur nom.
+- Le bouton en haut à droite permet de choisir l'affichage de la liste (grandes ou petites icônes, liste).
+
+> :bulb: Sous les presets se trouve un curseur **Specialisation**. Il rassemble les curseurs les plus importants du preset choisi, sans changer de page.
+
+<!-- TODO: Regler "Spezialisierung" in 6.0 prüfen. -->
+
+
+## <a name="B.2"></a> *B.2* Utiliser les curseurs
+
+![](./m/slider.png "Curseur avec champs pour minimum, valeur par défaut et maximum")
+
+À côté du curseur, chaque réglage possède trois boutons et un champ numérique :
+
+- **Faire glisser le curseur :** modifier la valeur grossièrement.
+- **Bouton gauche et droit :** passe à la plus petite ou à la plus grande valeur usuelle.
+- **Bouton du milieu (par ex. « 0 % » ou « neutral ») :** remet le curseur à sa valeur par défaut.
+- **Champ numérique :** saisir la valeur exacte ; les petites flèches à côté la modifient pas à pas.
+
+Si **Keyframes** est activé, chaque modification crée une image clé à l'instant actuel (voir [*D.3*](#D.3)).
+
+
+## <a name="B.3"></a> *B.3* Source : Video A et Video B
+
+Dans le logiciel de montage, **Video A** est le clip sur lequel se trouve le filtre. Dans une transition, **Video A** est le premier et **Video B** le second clip. En général, rien n'est à régler ici.
+
+Sous **Type of fill**, vous pouvez utiliser une couleur unie (**single-colour**) ou une **Image / animation** à la place de la vidéo, par ex. pour appliquer un effet à un logo.
+
+
+## <a name="B.4"></a> *B.4* Correction des couleurs
+
+Avec **Brightness**, **Contrast**, **Saturation**, **Hue** et **Gamma**, vous adaptez le résultat à votre vidéo. Le bouton du milieu **neutral** réinitialise chaque valeur.
+
+
+## <a name="B.5"></a> *B.5* Suspendre l'effet
+
+Maintenez le bouton **Suspend Effect** au-dessus de l'aperçu enfoncé pour voir la vidéo sans l'effet. Vous comparez ainsi rapidement avant et après.
+
+
+<div style="page-break-after: always;"></div>
+
+# <a name="C"></a> *C* Aperçu
+
+![](./m/ui-c.png "Aperçu")
+
+L'aperçu montre le résultat à l'instant actuel. Au-dessus figurent la position temporelle et le nom du preset choisi.
+
++ [*C.1* Taille d'affichage](#C.1)
++ [*C.2* Qualité d'affichage](#C.2)
++ [*C.3* Aperçu calculé](#C.3)
+
+
+## <a name="C.1"></a> *C.1* Taille d'affichage
+
+Le champ de pourcentage dans la barre d'outils (par ex. **50%**) détermine la taille de l'image affichée. Vous pouvez aussi modifier la taille avec <kbd>+</kbd> et <kbd>-</kbd>.
+
+
+## <a name="C.2"></a> *C.2* Qualité d'affichage
+
+Dans le menu **Display**, choisissez entre **slow - fast**, **Medium**, **Good** et **high quality - final result**. Une qualité plus faible rend l'aperçu plus fluide ; elle n'a aucune influence sur le résultat dans le logiciel de montage.
+
+
+## <a name="C.3"></a> *C.3* Aperçu calculé
+
+Si un effet est trop lourd pour être lu de façon fluide, calculez une animation d'aperçu via **Preview** dans la navigation. Elle est ensuite lue à pleine vitesse.
+
+
+<div style="page-break-after: always;"></div>
+
+# <a name="D"></a> *D* Timeline et images clés
+
+![](./m/ui-d.png "Lecture et timeline")
+
++ [*D.1* Lecture](#D.1)
++ [*D.2* Timeline](#D.2)
++ [*D.3* Images clés](#D.3)
+
+
+## <a name="D.1"></a> *D.1* Lecture
+
+Le bouton du milieu démarre et arrête la lecture ; les deux boutons extérieurs sautent au début ou à la fin. La ligne en dessous indique la position actuelle, la cadence atteinte et la plage lue, par ex. « Play: 1,43 (46 fps) de 0,0 à 2,0 ».
+
+
+## <a name="D.2"></a> *D.2* Timeline
+
+La timeline représente la durée de l'effet. Le trait vertical rouge est le curseur temporel ; faites-le glisser pour choisir un instant. Les deux repères aux extrémités délimitent la plage lue.
+
+> :exclamation: Dans le logiciel de montage, c'est le clip ou la transition qui détermine la durée. Elle ne peut pas être modifiée dans Vitascene.
+
+
+## <a name="D.3"></a> *D.3* Images clés
+
+Les images clés modifient un effet dans le temps.
+
+- **Activer :** cochez **Keyframes** sous la timeline.
+- **Créer :** placez le curseur temporel à l'instant voulu, puis modifiez un curseur. L'image clé apparaît sous forme de losange dans la timeline.
+- **Modifier :** placez le curseur temporel sur l'image clé et déplacez le curseur.
+- **Supprimer :** placez le curseur temporel sur l'image clé et appuyez sur <kbd>Suppr</kbd>.
+
+Entre deux images clés, Vitascene calcule lui-même les valeurs ; l'effet change donc de façon régulière. Si **Keyframes** est désactivé, chaque modification s'applique à toute la durée.
+
+L'atelier [*W.2*](#workshop-keyframes) montre un exemple pas à pas.
+
+
+<div style="page-break-after: always;"></div>
+
+# <a name="E"></a> *E* Projet et réglages
+
+![](./m/ui-e.png "Barre de menus et barre d'outils")
+
++ [*E.1* Projet](#E.1)
++ [*E.2* Exporter](#E.2)
++ [*E.3* Réglages](#E.3)
++ [*E.4* Annuler et rétablir](#E.4)
+
+
+## <a name="E.1"></a> *E.1* Projet
+
+Dans le logiciel de montage, Vitascene enregistre ses réglages dans le clip. Un projet séparé n'est utile que si vous voulez conserver ou transmettre un effet. Les commandes se trouvent dans le menu **File** et dans la barre d'outils :
+
+| Commande | Action |
+|---|---|
+| **New project** | Commencer avec un effet vide |
+| **Open ...** | Charger un projet Vitascene enregistré |
+| **Save** / **Save as ...** | Enregistrer le projet |
+| **Append project ...** | Ajouter un autre projet à la fin |
+| **back to the editing program** | Enregistrer et revenir au logiciel de montage (<kbd>F12</kbd>) |
+
+
+## <a name="E.2"></a> *E.2* Exporter
+
+Sous **Export**, vous sortez l'effet sous forme d'**Animation** (fichier vidéo) ou de **Single frames** (séquence d'images). C'est utile pour utiliser un effet en dehors du logiciel de montage, par ex. comme arrière-plan. En utilisation normale comme plugin, c'est le logiciel de montage qui calcule ; aucun export n'est alors nécessaire.
+
+
+## <a name="E.3"></a> *E.3* Réglages
+
+### <a name="E.3.1"></a> *E.3.1* Chemins de recherche pour images et animations
+
+Les projets ne contiennent pas les images et animations utilisées, seulement leur chemin. Si vous ouvrez un projet sur un autre ordinateur, Vitascene cherche les fichiers manquants dans les dossiers indiqués ici. **New** ajoute un dossier, **Remove** le supprime.
+
+> :exclamation: Les sous-dossiers ne sont pas parcourus.
+
+
+## <a name="E.4"></a> *E.4* Annuler et rétablir
+
+<kbd>Ctrl</kbd>+<kbd>Z</kbd> annule la dernière étape ; **Redo** dans le menu **Edit** la rétablit.
+
+
+<div style="page-break-after: always;"></div>
+
+# <a name="F"></a> *F* Vitascene dans le logiciel de montage
+
+Vitascene fonctionne de la même façon dans tous les logiciels de montage :
+
+1. Placer le **filtre** Vitascene sur un clip ou la **transition** Vitascene entre deux clips.
+2. Ouvrir Vitascene depuis les options d'effet.
+3. Choisir un preset et l'ajuster.
+4. Revenir avec <kbd>F12</kbd>. Les réglages restent enregistrés dans le clip.
+
+Les sections suivantes indiquent où trouver les entrées.
+
++ [*F.1* Adobe Premiere Pro](#F.1)
++ [*F.2* Grass Valley EDIUS](#F.2)
++ [*F.3* MAGIX Video Pro X et Video deluxe](#F.3)
++ [*F.4* DaVinci Resolve](#F.4)
++ [*F.5* VEGAS Pro](#F.5)
++ [*F.6* Wondershare Filmora](#F.6)
++ [*F.7* Pinnacle Studio](#F.7)
++ [*F.8* Carte graphique](#F.8)
+
+> :bulb: Les versions des logiciels de montage prises en charge figurent dans l'aperçu [Plugins par logiciel de montage](https://www.prodad.com/Plug-ins-je-Schnittprogramm-115168.html).
+
+Le déroulement est le même partout. Seuls les noms des fenêtres et des menus diffèrent ; ils figurent dans le tableau de chaque logiciel.
+
+**Comme filtre**
+
+![](./m/f-filter.png "Vitascene comme filtre")
+
+1. Dans la fenêtre des effets du logiciel de montage, ouvrir le groupe (**Emplacement** dans le tableau).
+2. Faire glisser **Vitascene** sur le clip (**Insérer**).
+3. Ouvrir la fenêtre Vitascene dans les options d'effet (**Ouvrir**).
+
+**Comme transition**
+
+![](./m/f-transition.png "Vitascene comme transition")
+
+1. Dans la fenêtre des effets, ouvrir le groupe des transitions.
+2. Faire glisser **Vitascene** entre deux clips.
+3. Ouvrir la fenêtre Vitascene dans les réglages de la transition.
+
+> :exclamation: Dans DaVinci Resolve, choisissez à l'étape 2 l'effet **Vitascene v6** sous **Open FX** › **proDAD** (voir [*F.4*](#F.4)). Dans Wondershare Filmora, l'étape 3 n'existe pas ; chaque preset y est un effet distinct (voir [*F.6*](#F.6)).
+
+<!-- TODO: Menünamen der Hosts in der jeweiligen Sprache prüfen (derzeit Englisch). -->
+
+
+## <a name="F.1"></a> *F.1* Adobe Premiere Pro
+
+Infos produit : [proDAD pour Adobe](https://www.prodad.com/Plug-ins-fuer-Adobe-115160.html)
+
+| | Filtre | Transition |
+|---|---|---|
+| Emplacement | **Effects** › **Video Effects** › **proDAD** | **Effects** › **Video Transitions** › **proDAD** |
+| Insérer | Faire glisser sur le clip | Faire glisser entre deux clips |
+| Ouvrir | **Effect Controls** › Vitascene › **Setup** | Cliquer sur la transition › **Effect Controls** › **Custom** |
+
+
+## <a name="F.2"></a> *F.2* Grass Valley EDIUS
+
+Infos produit : [proDAD pour EDIUS](https://www.prodad.com/Plug-ins-fuer-EDIUS-115164.html)
+
+| | Filtre | Transition |
+|---|---|---|
+| Emplacement | **Effect** › **Video Filters** › **proDAD** | **Effect** › **Transitions** › **proDAD** |
+| Insérer | Faire glisser sur le clip | Faire glisser entre deux clips |
+| Ouvrir | Double-clic sur l'entrée dans la **Information palette** | Double-clic sur l'entrée dans la **Information palette** |
+
+
+Chaque modification dans Vitascene apparaît aussitôt dans l'aperçu d'EDIUS.
+
+
+## <a name="F.3"></a> *F.3* MAGIX Video Pro X et Video deluxe
+
+Infos produit : [proDAD pour MAGIX](https://www.prodad.com/Plug-ins-fuer-MAGIX-115159.html)
+
+| | Filtre | Transition |
+|---|---|---|
+| Emplacement | **Effects** › **proDAD** | **Fades** › **Additional fades** |
+| Insérer | Sélectionner le clip, puis cliquer sur **Vitascene** | Faire glisser dans la transition de deux clips qui se chevauchent |
+| Ouvrir | Démarre directement | Clic droit sur la transition › **Settings** |
+
+
+## <a name="F.4"></a> *F.4* DaVinci Resolve
+
+Infos produit : [proDAD pour DaVinci Resolve](https://www.prodad.com/Plug-ins-fuer-DaVinci-Resolve-115161.html)
+
+Dans Resolve, vous travaillez avec l'effet **Vitascene v6**. Son bouton **Edit...** ouvre la fenêtre Vitascene, dans laquelle vous choisissez et ajustez le preset.
+
+| | Filtre | Transition |
+|---|---|---|
+| Emplacement | Page **Edit** › **Effects** › **Open FX** › **Filters** › **proDAD** › **Vitascene v6** | Page **Edit** › **Effects** › **Open FX** › **Transitions** › **proDAD** › **Vitascene v6** |
+| Insérer | Faire glisser sur le clip | Faire glisser sur la coupe entre deux clips (raccourcir les clips avant pour qu'il y ait de la matière pour la transition) |
+| Ouvrir | **Inspector** › **Effects** › **Open FX** › **Customize Effect** › **Edit...** | Cliquer sur la transition › **Inspector** › **Transition** › **Effects - Vitascene v6** › **Edit...** |
+
+Tant que vous n'avez pas choisi de preset, Resolve affiche un damier. Pour revenir à Resolve, appuyez sur <kbd>F12</kbd> ou fermez la fenêtre Vitascene et répondez **Yes** à la question.
+
+> :bulb: **Vitascene Instant-FX :** un second programme d'installation peut installer en plus Vitascene comme collection d'effets prêts à l'emploi. Chaque preset apparaît alors comme entrée distincte, répartie sur 51 groupes comme **Vitascene Film Look FX / Film Look**, avec le suffixe « -- Vitascene ». Ces effets s'appliquent tels quels ; ils n'ont pas de bouton **Edit...**.
+>
+> Si les deux sont installés, vous trouvez toujours le Vitascene réglable sous **Open FX** › **proDAD** › **Vitascene v6**. Les groupes qui commencent par « Vitascene » appartiennent aux Instant-FX. Infos produit : [Vitascene OFX](https://www.prodad.com/Vitascene-OFX-111089.html)
+
+## <a name="F.5"></a> *F.5* VEGAS Pro
+
+Infos produit : [proDAD pour VEGAS Pro](https://www.prodad.com/Plug-ins-fuer-VEGAS-Pro-115162.html)
+
+| | Filtre | Transition |
+|---|---|---|
+| Emplacement | **Video FX** › **Vitascene FX** | **Transitions** › **Vitascene FX** |
+| Insérer | Faire glisser sur le clip | Faire glisser entre deux clips qui se chevauchent |
+| Choisir le preset | Dans la fenêtre **Video Event FX**, dans la liste des presets | Dans la fenêtre de la transition, dans la liste des presets |
+
+
+Il y a une entrée par groupe, par ex. **Vitascene Film Look**. Vous choisissez les presets du groupe comme preset dans VEGAS.
+
+
+## <a name="F.6"></a> *F.6* Wondershare Filmora
+
+Chaque preset apparaît comme effet distinct, classé par pack d'effets et par groupe. Ici aussi, les presets s'appliquent tels quels ; la fenêtre Vitascene ne s'ouvre pas.
+
+| | Filtre | Transition |
+|---|---|---|
+| Emplacement | **Effects** › **Vitascene …** | **Transitions** › **Vitascene …** |
+| Insérer | Faire glisser sur le clip | Faire glisser entre deux clips |
+
+
+> :exclamation: Pour un calcul rapide sur la carte graphique, l'option **Use GPU** doit être activée dans Filmora.
+
+
+## <a name="F.7"></a> *F.7* Pinnacle Studio
+
+Infos produit : [proDAD pour Pinnacle](https://www.prodad.com/Plug-ins-fuer-Pinnacle-115165.html)
+
+| | Filtre | Transition |
+|---|---|---|
+| Emplacement | **Effects** › **proDAD** › **Vitascene** | **Transitions** › **proDAD** › **Vitascene** |
+| Insérer | Faire glisser sur le clip | Faire glisser à la fin d'un clip |
+| Ouvrir | Double-clic sur la ligne magenta du clip › **Edit** | Clic droit sur la transition › **Transition effects** › **Edit** › **Edit** |
+
+
+Après le retour de Vitascene, confirmez la boîte de dialogue de Studio avec **OK**.
+
+
+## <a name="F.8"></a> *F.8* Carte graphique
+
+Vitascene calcule toujours sur la carte graphique. Le fait que les images soient aussi échangées directement sur la carte graphique avec le logiciel de montage dépend du logiciel et de ses réglages :
+
+| Logiciel de montage | Voie rapide |
+|---|---|
+| Adobe Premiere Pro | Moteur de rendu **Mercury Playback Engine GPU Acceleration (CUDA)** |
+| DaVinci Resolve | Traitement GPU **CUDA** ou **OpenCL** |
+| MAGIX | automatique |
+| Wondershare Filmora | Activer **Use GPU** |
+| VEGAS Pro, EDIUS, Pinnacle Studio | Échange via la mémoire principale |
+
+
+<div style="page-break-after: always;"></div>
+
+# <a name="G"></a> *G* Aide, infos, mises à jour
+
+Le menu **Help** contient :
+
+| Commande | Action |
+|---|---|
+| **Manual ...** | Ouvrir ce manuel (<kbd>F1</kbd>) |
+| **About Vitascene ...** | Afficher la version et la licence |
+| **Activate...** / **Import licence file ...** | Débloquer Vitascene |
+| **Service update ...** | Rechercher une version plus récente |
+| **In case of problems, please send us an E-mail...** | Préparer une demande d'assistance |
+| **Open Vitascene homepage...** | Conseils, FAQ et nouveautés |
+
+Sur Internet :
+
+- Questions fréquentes : [https://www.prodad.com/FAQs-29921.html](https://www.prodad.com/FAQs-29921.html)
+- Manuels et tutoriels : [https://www.prodad.com/Anleitungen-29870.html](https://www.prodad.com/Anleitungen-29870.html)
+- Contacter l'assistance : [https://www.prodad.com/Contacting-proDAD-29758.html](https://www.prodad.com/Contacting-proDAD-29758.html)
+
+
+<div style="page-break-after: always;"></div>
+
+# ⌨️ <a name="short-cuts"></a> *X.1* Raccourcis clavier
+
+| Touches | Action | Voir aussi |
+|:---|:---|:---|
+| <kbd>F12</kbd> | Enregistrer et revenir au logiciel de montage | [*F*](#F) |
+| <kbd>F1</kbd> | Ouvrir le manuel | [*G*](#G) |
+| <kbd>Espace</kbd> | Démarrer et arrêter la lecture | [*D.1*](#D.1) |
+| <kbd>Suppr</kbd> | Supprimer l'image clé au curseur temporel | [*D.3*](#D.3) |
+| <kbd>+</kbd> ; <kbd>-</kbd> | Agrandir / réduire l'aperçu | [*C.1*](#C.1) |
+| <kbd>Ctrl</kbd>+<kbd>Z</kbd> | Annuler | [*E.4*](#E.4) |
+| <kbd>Ctrl</kbd>+<kbd>S</kbd> | Enregistrer le projet | [*E.1*](#E.1) |
+| <kbd>Ctrl</kbd>+<kbd>O</kbd> | Ouvrir un projet | [*E.1*](#E.1) |
+| <kbd>Ctrl</kbd>+<kbd>Q</kbd> | Quitter | |
+
+
+<div style="page-break-after: always;"></div>
+
+# <a name="effect-packs"></a> *X.2* Packs d'effets
+
+Vitascene 6 contient 1 972 presets : 294 filtres et 1 678 transitions répartis en 20 packs d'effets.
+
+### Filtres
+
+| Pack | Presets | Contenu |
+|---|---:|---|
+| Film Look FX | 63 | Looks cinéma, looks extrêmes et vieux film |
+| Art Look FX | 43 | Looks de film teintés, looks artistiques et de contraste |
+| Defocus/Blur FX | 15 | Flou et bokeh |
+| Photo Frame FX | 36 | Cadres photo, masques et image dans l'image |
+| Lights/Reflections FX | 44 | Rayons de lumière, scintillements, étoiles, projecteur |
+| Text/Logo FX | 74 | Rayons, lumière, ombre, aura et biseau pour textes et logos |
+| View FX | 19 | Verre, salissures et tilt-shift |
+
+### Transitions
+
+| Pack | Presets | Contenu |
+|---|---:|---|
+| Text | 48 | Transitions avec effet de texte |
+| Only IN/OUT | 172 | Effets uniquement pour l'entrée ou la sortie |
+| Defocus and Blur | 25 | Transitions douces avec flou et bokeh |
+| Glitch | 316 | Perturbations numériques |
+| Seamless | 671 | Transitions fluides avec mouvement |
+| Spectral | 153 | Spectres de couleurs et réfraction |
+| Ripples | 43 | Vagues et cercles |
+| Lights and Reflections | 68 | Paillettes, scintillements, lumière et rayons |
+| Glow | 37 | Volets lumineux |
+| Fire and Ice | 33 | Brûlure, givre, arc-en-ciel |
+| Misc | 31 | Formes, radial et divers |
+| Classics | 24 | Volets classiques |
+| Stripe | 57 | Bandes, briques, écho, éventail, feuilles, traînées |
+
+
+<div style="page-break-after: always;"></div>
+
+## *X.3* <a name="prodad"></a> À propos de proDAD
+
+Depuis 1990, proDAD développe des logiciels d'effets vidéo et de montage, dont Mercalli (stabilisation), Heroglyph (titres) et Vitascene (effets de lumière et d'image). Les produits fonctionnent de manière autonome et comme plugins dans de nombreux logiciels de montage.
+
+![proDAD Logo](./m/prodad.png "proDAD Logo")
+
+### <a name="contact"></a> Contact
+
+- E-mail : [support@prodad.com](mailto:support@prodad.com)
+- Téléphone : +49 (0)7462 9459 0
+- Courrier : proDAD GmbH, Gauertstr. 2, 78194 Immendingen, Allemagne
+- Site web : [www.proDAD.com](https://www.prodad.com)
+- Formulaire de contact : [https://www.prodad.com/Contacting-proDAD-29758.html](https://www.prodad.com/Contacting-proDAD-29758.html)
+
+### <a name="copyright"></a> Copyright
+
+Copyright proDAD GmbH. Tous droits réservés.
+
+En installant le logiciel, vous acceptez le contrat de licence affiché par le programme d'installation. Tous les produits et marques cités sont des marques de leurs propriétaires respectifs. Ce manuel a été rédigé avec le plus grand soin ; des erreurs ne peuvent toutefois pas être totalement exclues. Sous réserve de modifications techniques et visuelles.
+
+proDAD GmbH * Gauertstr. 2 * 78194 Immendingen * Allemagne * HRB 1077
