@@ -18,4 +18,5 @@ Alle Bilder mit deutscher Oberfläche von Vitascene 6.0, Ablage `de/m/`. Hauptfe
 | workshop-keyframes-1.png | Keyframes eingeschaltet | W.2 |
 | workshop-keyframes-2.png | Zwei Keyframes, Rays-Regler | W.2 |
 | workshop-transition-1.png | Übergangsvorlage Shape Wipes | W.3 |
+| f-resolve.png | Resolve: Vitascene-Vorlage im Inspector (Effects › Open FX) | F.4 |
 | prodad260.png | proDAD-Logo (vorhanden, aus Disguise) | X.3 |

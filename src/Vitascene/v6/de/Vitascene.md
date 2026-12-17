@@ -138,6 +138,8 @@ Vitascene öffnet sich aus dem Schnittprogramm in einem eigenen Fenster. Die Sta
 
 So legen Sie einen Vitascene-Filter auf einen Clip. Als Beispiel dient Adobe Premiere Pro; in anderen Schnittprogrammen finden Sie die Einträge an der Stelle, die in Kapitel [*F*](#F) steht.
 
+> :exclamation: Die Workshops nutzen das Vitascene-Fenster. In DaVinci Resolve und Wondershare Filmora wählen Sie die Vorlagen direkt im Schnittprogramm aus und passen sie nicht weiter an (siehe [*F.4*](#F.4)).
+
 > 1. Ziehen Sie den Effekt **Vitascene** aus den Videoeffekten (Ordner **proDAD**) auf einen Clip in der Zeitleiste.
 
 ![](./m/workshop-quickstart-1.png "Vitascene-Filter auf einen Clip ziehen")
@@ -487,9 +489,17 @@ In Resolve erscheint jede Vitascene-Vorlage als eigener Effekt. Die Einträge si
 |---|---|---|
 | Ort | **Effects** › **Open FX** › **Filters** › **Vitascene …** | **Effects** › **Open FX** › **Transitions** › **Vitascene …** |
 | Einfügen | Auf den Clip ziehen | Zwischen zwei Clips ziehen (Clips vorher trimmen, damit Material für den Übergang da ist) |
-| Einstellen | **Inspector** › **Effects** | **Inspector** › **Transitions** |
+| Einstellungen | **Inspector** › **Effects** › **Open FX** | **Inspector** › **Transition** |
 
-<!-- TODO: Kann in Resolve (Vorlage als eigener Effekt) noch das Vitascene-Fenster geöffnet werden? Laut Code ist "Edit..." bei Vorlagen ausgeblendet. -->
+In Resolve wenden Sie die Vorlagen so an, wie sie sind; das Vitascene-Fenster öffnet sich hier nicht. Im Inspector finden Sie nur:
+
+- **Information / Vitascene ...**: Version und Lizenz
+- **Activate Effect Package #n**: das Effektpaket der Vorlage freischalten (nur ohne Lizenz sichtbar)
+- **Use Alpha**: den Alphakanal des Clips berücksichtigen
+
+Möchten Sie einen anderen Effekt, ersetzen Sie die Vorlage durch eine andere aus der Liste.
+
+![](./m/f-resolve.png "Vitascene-Vorlage im Inspector von DaVinci Resolve")
 
 
 ## <a name="F.5"></a> *F.5* VEGAS Pro
@@ -507,7 +517,7 @@ Je Gruppe gibt es einen Eintrag, z. B. **Vitascene Film Look**. Die einzelnen Vo
 
 ## <a name="F.6"></a> *F.6* Wondershare Filmora
 
-Wie in Resolve erscheint jede Vorlage als eigener Effekt, geordnet nach Effektpaket und Gruppe.
+Wie in Resolve erscheint jede Vorlage als eigener Effekt, geordnet nach Effektpaket und Gruppe. Auch hier wenden Sie die Vorlagen so an, wie sie sind; das Vitascene-Fenster öffnet sich nicht.
 
 | | Filter | Übergang |
 |---|---|---|
