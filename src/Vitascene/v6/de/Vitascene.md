@@ -51,7 +51,7 @@ Vitascene ist eine Sammlung von Licht- und Bildeffekten für Ihr Schnittprogramm
 
 Die Arbeitsweise ist einfach: Vorlage wählen, bei Bedarf anpassen, fertig. Wer tiefer einsteigen möchte, verändert die Effekte mit wenigen Reglern oder animiert sie mit Keyframes über die Zeit.
 
-> Diese Dokumentation wurde von Holger Burkarth verfasst.
+> Diese Dokumentation wurde von Holger Burkarth unter Einsatz von KI verfasst.
 
 
 <div style="page-break-after: always;"></div>
