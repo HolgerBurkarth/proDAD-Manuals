@@ -339,5 +339,38 @@
       "F": "Schnittprogramm",
       "G": "Hilfe"
     }
+  },
+  "generic": {
+    "title": "Schnittprogramm",
+    "filter": {
+      "browser": "Effekte",
+      "tree": [
+        "Videoeffekte",
+        "proDAD",
+        "Vitascene"
+      ],
+      "panel": "Effekteinstellungen",
+      "rows": [
+        "Vitascene"
+      ],
+      "buttons": [
+        "Bearbeiten ..."
+      ]
+    },
+    "transition": {
+      "browser": "Effekte",
+      "tree": [
+        "Übergänge",
+        "proDAD",
+        "Vitascene"
+      ],
+      "panel": "Effekteinstellungen",
+      "rows": [
+        "Vitascene"
+      ],
+      "buttons": [
+        "Bearbeiten ..."
+      ]
+    }
   }
 }

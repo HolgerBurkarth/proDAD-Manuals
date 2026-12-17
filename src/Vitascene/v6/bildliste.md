@@ -11,5 +11,5 @@ Alle Bilder der Anleitung sind synthetisch: schematische Nachbauten von Vitascen
 | workshop-quickstart-2.png, -3.png | Vorlage wählen, zurück zum Schnittprogramm | W.1 | make_ui_images.py |
 | workshop-keyframes-1.png, -2.png | Keyframes einschalten, zwei Keyframes | W.2 | make_ui_images.py |
 | workshop-transition-1.png | Übergangsvorlage wählen | W.3 | make_ui_images.py |
-| f-&lt;host&gt;-filter.png, f-&lt;host&gt;-transition.png | Vitascene in den sieben Schnittprogrammen | F, W.1 | make_host_images.py |
-| prodad260.png | proDAD-Logo (aus Disguise übernommen) | X.3 | – |
+| f-filter.png, f-transition.png | Vitascene als Filter bzw. Übergang, allgemein für alle Schnittprogramme | F, W.1 | make_host_images.py |
+| prodad.png | proDAD-Logo, aus D:\E\doc\Images\proDAD\prodad_high.png auf 520 px verkleinert | X.3 | – |

@@ -156,15 +156,21 @@ def build(host_key, mode, host, common):
 
 
 def main():
-    lang = sys.argv[1] if len(sys.argv) > 1 else "de"
+    args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    lang = args[0] if args else "de"
     here = Path(__file__).resolve().parent
     data = json.loads((here / "strings" / f"{lang}.json").read_text(encoding="utf-8"))
     dest = here.parent / lang / "m"
     dest.mkdir(parents=True, exist_ok=True)
     svgs = []
-    for key, host in data["hosts"].items():
+    # Standard: ein allgemeines Bild je Modus (f-filter, f-transition).
+    # Mit --hosts zusaetzlich je Schnittprogramm (f-<host>-<modus>).
+    jobs = [("generic", "", data["generic"])]
+    if "--hosts" in sys.argv:
+        jobs += [(k, f"{k}-", h) for k, h in data["hosts"].items()]
+    for key, prefix, host in jobs:
         for mode in ("filter", "transition"):
-            p = dest / f"f-{key}-{mode}.svg"
+            p = dest / f"f-{prefix}{mode}.svg"
             p.write_text(build(key, mode, host, data["common"]), encoding="utf-8")
             svgs.append(str(p))
     subprocess.run(["node", str(here / "render.js"), *svgs], check=True)

@@ -142,7 +142,17 @@ def main():
     imgs["mainui"] = svg(o)
 
     # Ausschnitte
-    imgs["ui-a"] = svg(base(), (0, 70, 226, 830))
+    # Navigation kompakt: nur die Eintraege, Reiter direkt darunter
+    n = len(u["nav"])
+    tab_y = 104 + n * 30
+    nav = [rect(0, 0, 226, tab_y + 50, BG), rect(6, 76, 214, tab_y - 30, PANEL, 6)]
+    ny = 104
+    for i, name in enumerate(u["nav"]):
+        nav.append(t(18 if i == 0 else 34, ny, name, 14, INK if i in (0, 1) else MUT, 600 if i == 0 else 400))
+        ny += 30
+    nav.append(rect(14, tab_y - 18, 96, 30, PANEL2, 4, ACC, 1) + t(62, tab_y + 2, u["nav_tabs"][0], 13, INK, 600, "middle"))
+    nav.append(t(160, tab_y + 2, u["nav_tabs"][1], 13, MUT, 400, "middle"))
+    imgs["ui-a"] = svg(nav, (0, 70, 226, tab_y - 30))
     imgs["ui-b"] = svg(base(), (220, 70, 546, 830))
     imgs["ui-c"] = svg(base(), (760, 70, 840, 650))
     imgs["ui-d"] = svg(base(kfs=(1000, 1300), kf=True), (760, 710, 840, 190))
