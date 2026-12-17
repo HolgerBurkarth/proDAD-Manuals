@@ -4,7 +4,7 @@ const fs = require('fs');
 
 (async () => {
   const browser = await chromium.launch();
-  const page = await browser.newPage({ viewport: { width: 1200, height: 640 }, deviceScaleFactor: 1.5 });
+  const page = await browser.newPage({ viewport: { width: 1700, height: 1000 }, deviceScaleFactor: 1.5 });
   for (const file of process.argv.slice(2)) {
     const svg = fs.readFileSync(file, 'utf8');
     await page.setContent(`<html><body style="margin:0">${svg}</body></html>`);

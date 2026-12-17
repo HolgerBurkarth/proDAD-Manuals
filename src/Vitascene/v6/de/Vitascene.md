@@ -142,7 +142,7 @@ So legen Sie einen Vitascene-Filter auf einen Clip. Als Beispiel dient Adobe Pre
 
 > 1. Ziehen Sie den Effekt **Vitascene** aus den Videoeffekten (Ordner **proDAD**) auf einen Clip in der Zeitleiste.
 
-![](./m/workshop-quickstart-1.png "Vitascene-Filter auf einen Clip ziehen")
+![](./m/f-premiere-filter.png "Vitascene-Filter auf einen Clip ziehen")
 
 > 2. Öffnen Sie Vitascene über die Schaltfläche in den Effekteinstellungen des Clips.
 
@@ -156,7 +156,7 @@ So legen Sie einen Vitascene-Filter auf einen Clip. Als Beispiel dient Adobe Pre
 
 > 5. Kehren Sie mit <kbd>F12</kbd> oder mit der Schaltfläche **zurück zum Schnittprogramm** zurück. Vitascene speichert die Einstellungen dabei automatisch im Clip.
 
-![](./m/workshop-quickstart-3.png "Ergebnis im Schnittprogramm")
+![](./m/workshop-quickstart-3.png "Zurück zum Schnittprogramm")
 
 Um den Effekt später zu ändern, öffnen Sie Vitascene erneut über die Effekteinstellungen des Clips.
 

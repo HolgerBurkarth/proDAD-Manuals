@@ -1,25 +1,15 @@
 # Bildliste Vitascene 6 (de)
 
-Alle Bilder mit deutscher Oberfläche von Vitascene 6.0, Ablage `de/m/`. Hauptfenster in voller Größe, Ausschnitte nur mit dem jeweiligen Bereich.
+Alle Bilder der Anleitung sind synthetisch: schematische Nachbauten von Vitascene und den Schnittprogrammen, keine Screenshots. Ihre Texte stehen in `tools/strings/<sprache>.json`. Für eine Übersetzung nur diese Tabelle übersetzen und die Skripte laufen lassen (siehe `tools/README.md`).
 
-| Datei | Inhalt | Kapitel |
-|---|---|---|
-| splash.png | Startbild Vitascene 6 | p |
-| mainui.png | Hauptfenster mit Kennbuchstaben A bis G | p.5 |
-| ui-a.png | Navigation (Struktur und Gliederung) | A |
-| ui-b.png | Vorlagenliste mit Suchfeld und Reglern | B |
-| slider.png | Ein Regler mit Minimum, Neutral, Maximum, Zahlenfeld | B.2 |
-| ui-c.png | Vorschau mit Zeitposition und Vorlagenname | C |
-| ui-d.png | Wiedergabe, Zeitleiste mit Keyframes, Häkchen Keyframes | D |
-| ui-e.png | Menüleiste und Symbolleiste | E |
-| workshop-quickstart-1.png | Premiere: Vitascene auf Clip ziehen | W.1 |
-| workshop-quickstart-2.png | Vorlage Film Look auswählen | W.1 |
-| workshop-quickstart-3.png | Ergebnis in Premiere | W.1 |
-| workshop-keyframes-1.png | Keyframes eingeschaltet | W.2 |
-| workshop-keyframes-2.png | Zwei Keyframes, Rays-Regler | W.2 |
-| workshop-transition-1.png | Übergangsvorlage Shape Wipes | W.3 |
-| prodad260.png | proDAD-Logo (vorhanden, aus Disguise) | X.3 |
-
-## Erzeugte Bilder (Kapitel F)
-
-Die Bilder `f-<host>-filter.png` und `f-<host>-transition.png` sind schematische Nachbauten der Schnittprogramme, keine Screenshots. Sie entstehen aus `tools/strings/<sprache>.json` mit `tools/make_host_images.py <sprache>` (siehe `tools/README.md`). Für eine Übersetzung nur die Texttabelle übersetzen und das Skript laufen lassen.
+| Datei | Inhalt | Kapitel | Skript |
+|---|---|---|---|
+| splash.png | Startbild | p | make_ui_images.py |
+| mainui.png | Hauptfenster mit Kennbuchstaben A bis G | p.5 | make_ui_images.py |
+| ui-a.png … ui-e.png | Ausschnitte Navigation, Vorlagen und Regler, Vorschau, Zeitleiste, Menü | A–E | make_ui_images.py |
+| slider.png | Ein Regler mit Erklärung 1–5 | B.2 | make_ui_images.py |
+| workshop-quickstart-2.png, -3.png | Vorlage wählen, zurück zum Schnittprogramm | W.1 | make_ui_images.py |
+| workshop-keyframes-1.png, -2.png | Keyframes einschalten, zwei Keyframes | W.2 | make_ui_images.py |
+| workshop-transition-1.png | Übergangsvorlage wählen | W.3 | make_ui_images.py |
+| f-&lt;host&gt;-filter.png, f-&lt;host&gt;-transition.png | Vitascene in den sieben Schnittprogrammen | F, W.1 | make_host_images.py |
+| prodad260.png | proDAD-Logo (aus Disguise übernommen) | X.3 | – |
