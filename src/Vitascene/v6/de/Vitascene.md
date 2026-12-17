@@ -138,7 +138,7 @@ Vitascene öffnet sich aus dem Schnittprogramm in einem eigenen Fenster. Die Sta
 
 So legen Sie einen Vitascene-Filter auf einen Clip. Als Beispiel dient Adobe Premiere Pro; in anderen Schnittprogrammen finden Sie die Einträge an der Stelle, die in Kapitel [*F*](#F) steht.
 
-> :exclamation: Die Workshops nutzen das Vitascene-Fenster. In DaVinci Resolve und Wondershare Filmora wählen Sie die Vorlagen direkt im Schnittprogramm aus und passen sie nicht weiter an (siehe [*F.4*](#F.4)).
+> :exclamation: Die Workshops nutzen das Vitascene-Fenster. In DaVinci Resolve nutzen Sie dafür den Effekt **Vitascene v6** (siehe [*F.4*](#F.4)). In Wondershare Filmora wählen Sie die Vorlagen direkt im Schnittprogramm aus und passen sie nicht weiter an (siehe [*F.6*](#F.6)).
 
 > 1. Ziehen Sie den Effekt **Vitascene** aus den Videoeffekten (Ordner **proDAD**) auf einen Clip in der Zeitleiste.
 
@@ -466,7 +466,7 @@ Der Ablauf ist in allen Schnittprogrammen gleich. Nur die Namen der Fenster und 
 2. **Vitascene** zwischen zwei Clips ziehen.
 3. In den Einstellungen des Übergangs das Vitascene-Fenster öffnen.
 
-> :exclamation: In DaVinci Resolve und Wondershare Filmora entfällt Schritt 3. Dort ist jede Vorlage ein eigener Effekt, siehe [*F.4*](#F.4) und [*F.6*](#F.6).
+> :exclamation: In DaVinci Resolve wählen Sie in Schritt 2 den Effekt **Vitascene v6** unter **Open FX** › **proDAD** (siehe [*F.4*](#F.4)). In Wondershare Filmora entfällt Schritt 3, dort ist jede Vorlage ein eigener Effekt (siehe [*F.6*](#F.6)).
 
 <!-- TODO: Anzeigenamen der Einträge in jedem Host mit 6.0 prüfen. -->
 
@@ -503,23 +503,17 @@ Jede Änderung in Vitascene sehen Sie sofort auch in der Vorschau von EDIUS.
 
 ## <a name="F.4"></a> *F.4* DaVinci Resolve
 
-In Resolve erscheint jede Vitascene-Vorlage als eigener Effekt. Die Einträge sind nach Effektpaket und Gruppe geordnet, z. B. **Vitascene Film Look FX / Film Look**, und tragen den Zusatz „-- Vitascene“.
+In Resolve arbeiten Sie mit dem Effekt **Vitascene v6**. Er öffnet über **Edit...** das Vitascene-Fenster, in dem Sie die Vorlage wählen und anpassen.
 
 | | Filter | Übergang |
 |---|---|---|
-| Ort | **Effects** › **Open FX** › **Filters** › **Vitascene …** | **Effects** › **Open FX** › **Transitions** › **Vitascene …** |
+| Ort | **Effects** › **Open FX** › **Filters** › **proDAD** › **Vitascene v6** | **Effects** › **Open FX** › **Transitions** › **proDAD** › **Vitascene v6** |
 | Einfügen | Auf den Clip ziehen | Zwischen zwei Clips ziehen (Clips vorher trimmen, damit Material für den Übergang da ist) |
-| Einstellungen | **Inspector** › **Effects** › **Open FX** | **Inspector** › **Transition** |
+| Öffnen | **Inspector** › **Effects** › **Open FX** › **Edit...** | **Inspector** › **Transition** › **Edit...** |
 
-
-In Resolve wenden Sie die Vorlagen so an, wie sie sind; das Vitascene-Fenster öffnet sich hier nicht. Im Inspector finden Sie nur:
-
-- **Information / Vitascene ...**: Version und Lizenz
-- **Activate Effect Package #n**: das Effektpaket der Vorlage freischalten (nur ohne Lizenz sichtbar)
-- **Use Alpha**: den Alphakanal des Clips berücksichtigen
-
-Möchten Sie einen anderen Effekt, ersetzen Sie die Vorlage durch eine andere aus der Liste.
-
+> :bulb: **Vitascene Instant-FX:** Mit einem zweiten Setup lässt sich Vitascene zusätzlich als Sammlung fertiger Effekte installieren. Dann erscheint jede Vorlage als eigener Eintrag, verteilt auf 51 Gruppen wie **Vitascene Film Look FX / Film Look**, mit dem Zusatz „-- Vitascene“. Diese Effekte wenden Sie so an, wie sie sind; sie haben keine Schaltfläche **Edit...**.
+>
+> Sind beide Setups installiert, finden Sie das anpassbare Vitascene immer unter **Open FX** › **proDAD** › **Vitascene v6**. Die Gruppen, die mit „Vitascene“ beginnen, gehören zu den Instant-FX.
 
 ## <a name="F.5"></a> *F.5* VEGAS Pro
 
@@ -537,7 +531,7 @@ Je Gruppe gibt es einen Eintrag, z. B. **Vitascene Film Look**. Die einzelnen Vo
 
 ## <a name="F.6"></a> *F.6* Wondershare Filmora
 
-Wie in Resolve erscheint jede Vorlage als eigener Effekt, geordnet nach Effektpaket und Gruppe. Auch hier wenden Sie die Vorlagen so an, wie sie sind; das Vitascene-Fenster öffnet sich nicht.
+Jede Vorlage erscheint als eigener Effekt, geordnet nach Effektpaket und Gruppe. Auch hier wenden Sie die Vorlagen so an, wie sie sind; das Vitascene-Fenster öffnet sich nicht.
 
 | | Filter | Übergang |
 |---|---|---|
