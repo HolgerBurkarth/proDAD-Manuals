@@ -61,7 +61,7 @@ Produktseite: [https://www.prodad.com/VitaScene-V5-PRO-103685.html](https://www.
 
 **Softwareentwickler:** Holger Burkarth<br>
 **Autor des Handbuchs:** Holger Burkarth. Diese Dokumentation wurde unter Einsatz von KI verfasst.<br>
-**Holger Burkarth im Netz:** [GitHub](https://github.com/HolgerBurkarth)
+**Holger Burkarth im Netz:** GitHub [https://github.com/HolgerBurkarth](https://github.com/HolgerBurkarth)
 
 <!-- TODO: LinkedIn-Link von Holger ergänzen. -->
 
