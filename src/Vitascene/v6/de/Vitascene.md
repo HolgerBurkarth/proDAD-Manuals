@@ -57,7 +57,13 @@ Produktseite: [https://www.prodad.com/VitaScene-V5-PRO-103685.html](https://www.
 
 <!-- TODO: Link auf die Produktseite von Vitascene 6 umstellen, sobald es sie gibt. Einleitung nach den Angaben der V5-PRO-Seite (Stand 18.12.2026). -->
 
-> Diese Dokumentation wurde von Holger Burkarth unter Einsatz von KI verfasst.
+---
+
+**Softwareentwickler:** Holger Burkarth<br>
+**Autor des Handbuchs:** Holger Burkarth. Diese Dokumentation wurde unter Einsatz von KI verfasst.<br>
+**Holger Burkarth im Netz:** [GitHub](https://github.com/HolgerBurkarth)
+
+<!-- TODO: LinkedIn-Link von Holger ergänzen. -->
 
 
 <div style="page-break-after: always;"></div>
