@@ -134,7 +134,19 @@
       "E": "Project",
       "F": "Editing program",
       "G": "Help"
-    }
+    },
+    "help_menu": [
+      "Manual ...",
+      "About Vitascene ...",
+      "-",
+      "Activate...",
+      "Import licence file ...",
+      "-",
+      "Service update ...",
+      "In case of problems, please send us an E-mail...",
+      "Open Vitascene homepage..."
+    ],
+    "help_activate": 3
   },
   "generic": {
     "title": "Editing program",

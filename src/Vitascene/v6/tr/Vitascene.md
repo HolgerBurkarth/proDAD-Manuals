@@ -1,7 +1,7 @@
 <!-- title: Vitascene 6 -->
 <!-- author: Holger Burkarth -->
 <!-- version: 6.0 -->
-<!-- date: 2026-12-17 -->
+<!-- date: 2026-12-18 -->
 
 <!-- 
 Ignore Spelling: proDAD Immendingen Gauertstr Holger Burkarth lightgray kbd Vitascene Keyframe Keyframes Timeline Overscan Bokeh Seamless Glitch Spectral Ripples OFX Resolve Filmora EDIUS NLE CUDA OpenCL Direct3D
@@ -46,23 +46,36 @@ Images: generated synthetically with ../tools (strings/tr.json).
 
 ![](./m/splash.png "proDAD Vitascene 6 başlangıç ekranı")
 
-Vitascene, video düzenleme programınız için bir ışık ve görüntü efektleri koleksiyonudur. Vitascene'i bir klipte **filtre** olarak ya da iki klip arasında **geçiş** olarak kullanırsınız. Yaklaşık 2.000 hazır şablon bulunur: film görünümleri, bulanıklık ve ışık hüzmelerinden metin ve logo efektlerine ve yüzlerce geçişe kadar.
+Vitascene, ışık ve video efektleri için bir yazılımdır. Bağımsız bir program olarak ve Adobe Premiere Pro, DaVinci Resolve, EDIUS, MAGIX ve VEGAS Pro gibi birçok video düzenleme programında eklenti olarak çalışır. Vitascene'i bir klipte **filtre** olarak ya da iki klip arasında **geçiş** olarak kullanırsınız.
 
-Kullanımı kolaydır: şablonu seçin, gerekirse ayarlayın, bitti. Daha ileri gitmek isteyenler efektleri birkaç kaydırıcıyla değiştirir veya anahtar karelerle zaman içinde canlandırır.
+Yaklaşık 2.000 hazır şablon bulunur: film görünümleri, bulanıklık ve bokeh, ışık hüzmeleri ve parlamalar, alfa kanallı metin ve grafikler için efektler ve silme, yakınlaştırma ve bozulma geçişlerinden 300'ü aşkın glitch efektine kadar yüzlerce geçiş. Parlaklık, kontrast ve renk ayarlanabilir ve anahtar karelerle zaman içinde değiştirilebilir. Vitascene ekran kartında hesaplar ve önizlemeyi 8K'ya kadar yüksek çözünürlüklerde bile gerçek zamanlı gösterir.
 
-> Bu belge Holger Burkarth tarafından yapay zekâ desteğiyle yazılmıştır.
+Kullanımı kolaydır: şablonu seçin, gerekirse ayarlayın, bitti.
 
-> :bulb: Bu sürümde Vitascene ve video düzenleme programlarının arayüzündeki adlar İngilizce olarak verilmiştir.
+Ürün sayfası: [https://www.prodad.com/VitaScene-V5-PRO-103685.html](https://www.prodad.com/VitaScene-V5-PRO-103685.html)
+
+<!-- TODO: Vitascene 6 ürün sayfası çıkınca bağlantıyı değiştir. Giriş V5 PRO sayfasına göre (18.12.2026 itibarıyla). -->
+
+---
+
+**Yazılım geliştirici:** Holger Burkarth<br>
+**Kılavuzun yazarı:** Holger Burkarth. Bu belge yapay zekâ desteğiyle yazılmıştır.<br>
+**Holger Burkarth internette:** GitHub [https://github.com/HolgerBurkarth](https://github.com/HolgerBurkarth)
+
+<!-- TODO: Holger'in LinkedIn bağlantısını ekle. -->
 
 
 <div style="page-break-after: always;"></div>
 
 ## *p.1* <a name="table-of-content"></a> İçindekiler
 
-+ [*p.2* Vitascene 6'daki yenilikler](#new-features)
-+ [*p.3* Sistem gereksinimleri](#system-requirements)
-+ [*p.4* Kurulum ve etkinleştirme](#activation)
-+ [*p.5* Ana arayüz](#MainUI)
++ [*p.2* proDAD hakkında](#prodad)
++ [*p.3* İletişim ve yasal bilgiler](#contact)
++ [*p.4* Vitascene 6'daki yenilikler](#new-features)
++ [*p.5* Sistem gereksinimleri](#system-requirements)
++ [*p.6* Kurulum](#installation)
++ [*p.7* Etkinleştirme ve lisanslar](#activation)
++ [*p.8* Ana arayüz](#MainUI)
 + [*W* Atölyeler](#workshops)
 + [*A* Gezinme](#A)
 + [*B* Efekti ayarlama](#B)
@@ -73,12 +86,54 @@ Kullanımı kolaydır: şablonu seçin, gerekirse ayarlayın, bitti. Daha ileri 
 + [*G* Yardım, bilgi, güncellemeler](#G)
 + [*X.1* Klavye kısayolları](#short-cuts)
 + [*X.2* Efekt paketleri](#effect-packs)
-+ [*X.3* proDAD hakkında, iletişim, telif hakkı](#prodad)
 
 
 <div style="page-break-after: always;"></div>
 
-## *p.2* <a name="new-features"></a> Vitascene 6'daki yenilikler
+## *p.2* <a name="prodad"></a> proDAD hakkında
+
+![proDAD Logo](./m/prodad.png "proDAD Logo")
+
+proDAD, yüksek kaliteli video ve görüntü düzenleme yazılımlarının geliştirilmesi ve satışında uzmanlaşmış bir Alman şirketidir. 1990'daki kuruluşundan bu yana proDAD, video düzenleme için yenilikçi çözümler sunan bir sağlayıcı olarak yerini sağlamlaştırmıştır.
+
+proDAD, dijital görüntü ve video teknolojisindeki deneyimini kendi yazılım geliştirmesiyle birleştirir. Ürünler videoları ve görüntüleri iyileştirmek, düzenlemek ve tasarlamak için araçlar sunar: efektler, filtreler, sabitleme ve daha fazlası. Kolay kullanım, yüksek performans ve mükemmel kaliteleriyle öne çıkarlar; hem yeni başlayanlara hem de profesyonellere uygundur.
+
+Odak noktalarından biri video sabitlemedir. proDAD, sarsıntıları etkili biçimde azaltan ve sakin, profesyonel bir görüntü sağlayan birkaç patentli yöntem geliştirmiştir. Film, televizyon ve spor alanındaki birçok profesyonel bu teknolojiyi kullanır.
+
+proDAD, önde gelen video düzenleme programı üreticileriyle yakın çalışır. Ürünler bağımsız programlar olarak sunulur, ancak eklenti olarak mevcut video düzenleme programlarına da sorunsuz biçimde entegre edilebilir. Dünya genelinde video editörleri, film yapımcıları, YouTuber'lar ve diğer içerik üreticileri etkileyici videolar oluşturmak için bunları kullanır.
+
+
+<div style="page-break-after: always;"></div>
+
+## *p.3* <a name="contact"></a> İletişim ve yasal bilgiler
+
+### İletişim bilgileri
+
+proDAD olarak programımızla ilgili tüm sorularınızı memnuniyetle yanıtlıyoruz.
+
+- **E-posta:** [support@prodad.com](mailto:support@prodad.com)
+- **Telefon:** +49 (0)7462 9459 0
+- **Posta adresi:** proDAD GmbH, Gauertstr. 2, 78194 Immendingen, Almanya
+- **Web sitesi:** [www.proDAD.com](https://www.prodad.com)
+- **İletişim formu:** [https://www.prodad.com/Contacting-proDAD-29758.html](https://www.prodad.com/Contacting-proDAD-29758.html)
+
+### <a name="copyright"></a> Lisans ve telif hakkı bilgileri
+
+**Vitascene**, proDAD GmbH tarafından geliştirilen ve dağıtılan tescilli bir yazılım ürünüdür. Copyright © 2027 proDAD GmbH. Tüm hakları saklıdır. Yazılımın kullanımı proDAD GmbH'nin lisans koşullarına tabidir. Adı geçen tüm ürünler ve markalar ilgili sahiplerinin ticari markalarıdır.
+
+### Lisans sözleşmesi
+
+- **Kurulum:** Yazılımı kurarak telif hakkı koşullarını, lisans sözleşmesini ve lisanslama prosedürünü kabul etmiş olursunuz.
+- **Kullanım:** proDAD GmbH size bu ürünü amacına uygun olarak bir bilgisayarda kullanma hakkı verir.
+- **Sorumluluk:** Her türlü talep için sorumluluk, ürünün değiştirilmesi veya satın alma fiyatıyla sınırlıdır. proDAD GmbH ve lisans verenleri, bu ürünün kullanılamamasından doğan zararlardan sorumlu değildir.
+- **Belgeler:** Kılavuz büyük bir özenle hazırlanmıştır; ancak proDAD, hatalı bilgi veya açıklamaların sonuçlarından sorumluluk kabul etmez. Teknik ve görsel değişiklik hakkı saklıdır.
+
+proDAD GmbH * Gauertstr. 2 * 78194 Immendingen * Almanya * HRB 1077
+
+
+<div style="page-break-after: always;"></div>
+
+## *p.4* <a name="new-features"></a> Vitascene 6'daki yenilikler
 
 Vitascene 5'e göre değişikliklerin çoğu arka planda gerçekleşti:
 
@@ -90,7 +145,7 @@ Vitascene 5'e göre değişikliklerin çoğu arka planda gerçekleşti:
 <!-- TODO: Prüfen, ob die neue Oberfläche in 6.0 erscheint. -->
 
 
-## *p.3* <a name="system-requirements"></a> Sistem gereksinimleri
+## *p.5* <a name="system-requirements"></a> Sistem gereksinimleri
 
 - Windows 10 veya 11, 64 bit
 - Direct3D 11 destekli ekran kartı
@@ -98,22 +153,85 @@ Vitascene 5'e göre değişikliklerin çoğu arka planda gerçekleşti:
 
 Güncel bilgileri ürün sayfasında bulabilirsiniz: [Vitascene](https://www.prodad.com/VitaScene-V5-PRO-103685.html)
 
-<!-- TODO: Link auf die Produktseite von Vitascene 6 umstellen. -->
+## *p.6* <a name="installation"></a> Kurulum
+
+Kurulum programı Vitascene'i kurar ve bulunan tüm video düzenleme programları için eklentileri ayarlar. Ardından video düzenleme programını yeniden başlatın, böylece Vitascene efektlerini bulur.
+
+- Demo sürümü: [https://www.prodad.com/Demoversion-29812.html](https://www.prodad.com/Demoversion-29812.html)
+- Eski bir sürümden yükseltme: [https://www.prodad.com/Upgrade-30688.html](https://www.prodad.com/Upgrade-30688.html)
 
 
-## *p.4* <a name="activation"></a> Kurulum ve etkinleştirme
+## *p.7* <a name="activation"></a> Etkinleştirme ve lisanslar
 
-Kurulum programı Vitascene'i yükler ve bulunan tüm video düzenleme programları için eklentileri ayarlar. Ardından programın Vitascene efektlerini bulması için onu yeniden başlatın.
+### <a name="activation-steps"></a> Vitascene'i etkinleştirme
 
-- Deneme sürümü: [https://www.prodad.com/Demoversion-29812.html](https://www.prodad.com/Demoversion-29812.html)
-- Eski sürümden yükseltme: [https://www.prodad.com/Upgrade-30688.html](https://www.prodad.com/Upgrade-30688.html)
+Satın aldıktan sonra bir etkinleştirme kodu (seri numarası) alırsınız; elektronik teslimatta e-posta ile. Vitascene'in kilidini şöyle açarsınız:
 
-Lisans olmadan Vitascene deneme modunda çalışır: tüm efektleri deneyebilirsiniz, ancak sonuçta filigran bulunur. Kilidi açmak için **Help** menüsünde **Activate...** veya **Import licence file ...** komutunu seçin (bkz. [*G*](#G)).
+> 1. Vitascene'i bağımsız program olarak veya video düzenleme programından eklenti olarak başlatın.
+
+> 2. **Yardım** menüsünden **Etkinleştir...** komutunu seçin.
+
+![Etkinleştir komutuyla Yardım menüsü](./m/activate-menu.png)
+
+> 3. Etkinleştirme kodunu girin ve **Etkinleştir** düğmesine tıklayın.
+
+> :exclamation: Etkinleştirme için bilgisayarın internet bağlantısı olmalıdır. Başarısız olursa kodu ve güvenlik ayarlarını (ör. güvenlik duvarı) kontrol edip tekrar deneyin.
+
+Bir etkinleştirme kodu bağımsız program ve tüm eklentiler için geçerlidir. Bir bilgisayarda etkindir. Vitascene'i başka bir bilgisayara taşımak istiyorsanız, müşteri hesabınızda etkinleştirmeyi sıfırlayın (aşağıya bakın) ve Vitascene'i yeni bilgisayarda aynı kodla etkinleştirin.
+
+### <a name="account"></a> prodad.com'da müşteri hesabı
+
+[www.prodad.com](https://www.prodad.com) üzerinde, satın alırken kullandığınız e-posta adresiyle bir müşteri hesabı oluşturun. Hesabı onay e-postasındaki bağlantıyla onaylayın. Ardından sağ üstte **Hesabım** › **Satın aldıklarım** altında şunları bulursunuz:
+
+- satın aldığınız tüm ürünler ve etkinleştirme kodları,
+- her kodun yanında **Etkinleştirmeyi sıfırla** düğmesi. Böylece kod yeniden serbest kalır, örneğin yeni veya yeniden kurulmuş bir bilgisayar için.
+
+- Hesap oluşturma ve onaylama: [https://www.prodad.com/FAQ-115368.html](https://www.prodad.com/FAQ-115368.html)
+- Etkinleştirmeyi kendiniz sıfırlama: [https://www.prodad.com/FAQ-115367.html](https://www.prodad.com/FAQ-115367.html)
+- Kayıp kod: [https://www.prodad.com/FAQ-115196.html](https://www.prodad.com/FAQ-115196.html)
+
+Destek ekibinden bir lisans dosyası aldıysanız, onu **Yardım** › **Lisans dosyası yükle ...** ile yükleyin.
+
+<!-- TODO: 6.0 etkinleştirme penceresini kontrol et. -->
+
+### <a name="demo-mode"></a> Demo sürümünü tanıma
+
+Etkinleştirilmeden Vitascene demo sürümü olarak çalışır. Tüm efektleri deneyebilirsiniz, ancak video düzenleme programındaki sonuçta bir filigran bulunur. Demo sürümünü şunlardan tanırsınız:
+
+- **Başlık çubuğu:** Program adının arkasında **[kayıtlı değil]** yazar.
+- **Bilgi penceresi:** **Yardım** › **Hakkında ...** altında lisans sahibi olarak adınız yerine **Henüz kaydedilmedi!** yazar.
+- Önizlemede ve dışa aktarılan videoda **filigran**.
+
+Etkinleştirmeden sonra bu işaretler kaybolur.
+
+### <a name="licenses"></a> Lisanslar: Full ve LE
+
+| | Full | LE |
+|---|---|---|
+| Şablonlar | 1.972'nin tümü (294 filtre, 1.678 geçiş) | bir seçki (Vitascene 5: 320'den fazla) |
+| Bağımsız program ve eklentiler | evet | evet |
+| DaVinci Resolve: kendi penceresiyle Vitascene, şablonlar ayarlanabilir | evet | hayır |
+
+Fiyatları ve tam kapsamı [ürün sayfasında](https://www.prodad.com/VitaScene-V5-PRO-103685.html) bulabilirsiniz. Satın aldığınız lisansları ve kodları [müşteri hesabınızda](#account) görürsünüz.
+
+### <a name="vitascene-ofx"></a> Vitascene ve Vitascene OFX
+
+Vitascene'in (Full ve LE) yanında DaVinci Resolve ve VEGAS Pro için ayrı bir ürün olan **Vitascene OFX** vardır. Ayrı olarak satın alınır ve kurulur.
+
+| | Vitascene (Full, LE) | Vitascene OFX |
+|---|---|---|
+| Ne alırsınız | Vitascene penceresini açan tek bir efekt; şablonu orada seçer ve ayarlarsınız | her şablon, video düzenleme programında ayrı ve hazır bir efekt olarak (Resolve'da 51 grup) |
+| Ayarlama | şablon serbestçe ayarlanabilir, anahtar karelerle | yalnızca video düzenleme programının ayarları, Vitascene penceresi yok |
+| Bağımsız program | evet | hayır |
+| Video düzenleme programları | [*F*](#F) bölümündekilerin tümü | DaVinci Resolve, VEGAS Pro |
+| Ürün sayfası | [Vitascene](https://www.prodad.com/VitaScene-V5-PRO-103685.html) | [Vitascene OFX](https://www.prodad.com/Vitascene-OFX-111089.html) |
+
+Bu kılavuz Vitascene'i anlatır. Vitascene OFX'in hazır efektleri ("Instant-FX" olarak da bilinir) bu kılavuzun konusu değildir.
 
 
 <div style="page-break-after: always;"></div>
 
-# *p.5* <a name="MainUI"></a> Ana arayüz
+# *p.8* <a name="MainUI"></a> Ana arayüz
 
 Vitascene, video düzenleme programından kendi penceresinde açılır. Bağımsız sürüm de aynı arayüze sahiptir.
 
@@ -156,7 +274,7 @@ Bir klibe Vitascene filtresini şöyle uygularsınız. Örnek olarak Adobe Premi
 
 > 4. Gerekirse efekti ayarlayın, ör. parlaklık veya güç (bkz. [*B* Efekti ayarlama](#B)).
 
-> 5. <kbd>F12</kbd> tuşuyla veya **back to the editing program** düğmesiyle geri dönün. Vitascene bu sırada ayarları otomatik olarak klibe kaydeder.
+> 5. <kbd>F12</kbd> tuşuyla veya **Kurgu programına dön** düğmesiyle geri dönün. Vitascene bu sırada ayarları otomatik olarak klibe kaydeder.
 
 ![](./m/workshop-quickstart-3.png "Video düzenleme programına geri dönme")
 
@@ -171,7 +289,7 @@ Bir efektin tüm süre boyunca aynı kalması gerekmez. Anahtar karelerle örne�
 
 > 1. Vitascene'i klibe uygulayın ve **Text/Logo + Rays** grubundan bir şablon seçin (bkz. [*W.1*](#workshop-quick-start)).
 
-> 2. Zaman çizelgesinin altında **Keyframes** seçeneğini açın.
+> 2. Zaman çizelgesinin altında **Anahtar kareler** seçeneğini açın.
 
 ![](./m/workshop-keyframes-1.png "Anahtar kareleri açma")
 
@@ -228,8 +346,8 @@ Bir efekti istediğiniz gibi ayarladıysanız, onu kendi şablonunuz olarak kayd
 
 Pencerenin solunda neyle çalışacağınızı seçersiniz. Gezinme alanı Vitascene'i iki şekilde gösterebilir:
 
-- **Navigation bar:** sayfalar, genellikle çalışılan sırayla.
-- **Tree view:** geçerli efektin tüm parçaları ağaç biçiminde.
+- **Yapı:** sayfalar, genellikle çalışılan sırayla.
+- **Ağaç görünümü:** geçerli efektin tüm parçaları ağaç biçiminde.
 
 Gezinme alanının altından ikisi arasında geçiş yaparsınız.
 
@@ -243,17 +361,17 @@ Gezinme alanının altından ikisi arasında geçiş yaparsınız.
 |---|---|
 | **Filter Presets** | Şablon seçme (geçişte geçiş şablonları) |
 | **Video A** / **Video B** | Efektin kaynağı; video düzenleme programında klibin videosu |
-| **Filter** | Asıl efektin kaydırıcıları, bkz. [*B*](#B) |
-| **Color Adjustment** | Parlaklık, kontrast, doygunluk, ton, gama |
-| **Preview** | Hesaplanmış önizleme oluşturma, bkz. [*C.3*](#C.3) |
-| **Export** | Animasyon veya tek kareler çıkarma, bkz. [*E.2*](#E.2) |
-| **Settings** | Bkz. [*E.3*](#E.3) |
-| **Recently opened projects** | Önceki bir projeyi açma |
+| **Filtre** | Asıl efektin kaydırıcıları, bkz. [*B*](#B) |
+| **Renk düzeltme** | Parlaklık, kontrast, doygunluk, ton, gama |
+| **Önizleme** | Hesaplanmış önizleme oluşturma, bkz. [*C.3*](#C.3) |
+| **Dışa aktar** | Animasyon veya tek kareler çıkarma, bkz. [*E.2*](#E.2) |
+| **Ayarlar** | Bkz. [*E.3*](#E.3) |
+| **Son açılan projeler** | Önceki bir projeyi açma |
 
 
 ## <a name="A.2"></a> *A.2* Geri ve ileri
 
-Bir web tarayıcısında olduğu gibi **Back** ve **Next** ile son ziyaret edilen sayfalar arasında geçiş yaparsınız. İki komut da **Extras** menüsündedir.
+Bir web tarayıcısında olduğu gibi **Geri** ve **İleri** ile son ziyaret edilen sayfalar arasında geçiş yaparsınız. İki komut da **Ekstralar** menüsündedir.
 
 
 <div style="page-break-after: always;"></div>
@@ -278,7 +396,7 @@ Bir web tarayıcısında olduğu gibi **Back** ve **Next** ile son ziyaret edile
 - Arama alanı şablonları adlarına göre bulur.
 - Sağ üstteki düğmeyle listenin görünümünü seçersiniz (büyük veya küçük simgeler, liste).
 
-> :bulb: Şablonların altında **Specialisation** kaydırıcısı bulunur. Sayfa değiştirmeden seçilen şablonun en önemli ayarlarını bir araya getirir.
+> :bulb: Şablonların altında **Özelleştirme** kaydırıcısı bulunur. Sayfa değiştirmeden seçilen şablonun en önemli ayarlarını bir araya getirir.
 
 
 ## <a name="B.2"></a> *B.2* Kaydırıcıları kullanma
@@ -289,27 +407,27 @@ Kaydırıcının yanında her ayarın üç düğmesi ve bir sayı alanı vardır
 
 - **Kaydırıcıyı sürüklemek:** değeri kabaca değiştirir.
 - **Sol ve sağ düğme:** en küçük veya en büyük olağan değere atlar.
-- **Orta düğme (ör. "0 %" veya "neutral"):** ayarı başlangıç değerine döndürür.
+- **Orta düğme (ör. "0 %" veya "nötr"):** ayarı başlangıç değerine döndürür.
 - **Sayı alanı:** değeri tam olarak girer; yanındaki küçük oklar adım adım değiştirir.
 
-**Keyframes** açıksa her değişiklik geçerli zaman noktasında bir anahtar kare oluşturur (bkz. [*D.3*](#D.3)).
+**Anahtar kareler** açıksa her değişiklik geçerli zaman noktasında bir anahtar kare oluşturur (bkz. [*D.3*](#D.3)).
 
 
 ## <a name="B.3"></a> *B.3* Kaynak: Video A ve Video B
 
 Video düzenleme programında **Video A**, filtrenin uygulandığı kliptir. Geçişte **Video A** birinci, **Video B** ikinci kliptir. Normalde burada bir şey ayarlamanız gerekmez.
 
-**Type of fill** altında video yerine düz bir renk (**single-colour**) veya bir **Image / animation** kullanabilirsiniz, ör. bir logoya efekt vermek için.
+**Dolgu türü:** altında video yerine düz bir renk (**Düz renk**) veya bir **Grafik / Animasyon** kullanabilirsiniz, ör. bir logoya efekt vermek için.
 
 
 ## <a name="B.4"></a> *B.4* Renk düzeltme
 
-**Brightness**, **Contrast**, **Saturation**, **Hue** ve **Gamma** ile sonucu videonuza uyarlarsınız. Ortadaki **neutral** düğmesi her değeri sıfırlar.
+**Parlaklık**, **Kontrast**, **Renk**, **Renk tonu** ve **Gama** ile sonucu videonuza uyarlarsınız. Ortadaki **nötr** düğmesi her değeri sıfırlar.
 
 
 ## <a name="B.5"></a> *B.5* Efekti askıya alma
 
-Videoyu efektsiz görmek için önizlemenin üzerindeki **Suspend Effect** düğmesini basılı tutun. Böylece önceki ve sonraki hâli hızla karşılaştırırsınız.
+Videoyu efektsiz görmek için önizlemenin üzerindeki **Efekti askıya al** düğmesini basılı tutun. Böylece önceki ve sonraki hâli hızla karşılaştırırsınız.
 
 
 <div style="page-break-after: always;"></div>
@@ -332,12 +450,12 @@ Araç çubuğundaki yüzde alanı (ör. **50%**) görüntünün ne kadar büyük
 
 ## <a name="C.2"></a> *C.2* Görüntü kalitesi
 
-**Display** menüsünde **slow - fast**, **Medium**, **Good** ve **high quality - final result** arasında seçim yaparsınız. Düşük kalite önizlemeyi daha akıcı yapar; video düzenleme programındaki sonucu etkilemez.
+**Görünüm** menüsünde **düşük - hızlı**, **orta**, **iyi** ve **yüksek kalite - son sonuç** arasında seçim yaparsınız. Düşük kalite önizlemeyi daha akıcı yapar; video düzenleme programındaki sonucu etkilemez.
 
 
 ## <a name="C.3"></a> *C.3* Hesaplanmış önizleme
 
-Bir efekt akıcı oynatmak için fazla ağırsa, gezinmedeki **Preview** ile bir önizleme animasyonu hesaplayın. Bu animasyon daha sonra tam hızda oynar.
+Bir efekt akıcı oynatmak için fazla ağırsa, gezinmedeki **Önizleme** ile bir önizleme animasyonu hesaplayın. Bu animasyon daha sonra tam hızda oynar.
 
 
 <div style="page-break-after: always;"></div>
@@ -367,12 +485,12 @@ Zaman çizelgesi efektin uzunluğunu temsil eder. Kırmızı dikey çizgi zaman 
 
 Anahtar karelerle bir efekti zaman içinde değiştirirsiniz.
 
-- **Açma:** zaman çizelgesinin altındaki **Keyframes** onay kutusu.
+- **Açma:** zaman çizelgesinin altındaki **Anahtar kareler** onay kutusu.
 - **Ekleme:** zaman imlecini istediğiniz noktaya getirin, ardından bir ayarı değiştirin. Anahtar kare zaman çizelgesinde bir eşkenar dörtgen olarak görünür.
 - **Değiştirme:** zaman imlecini anahtar kareye getirin ve ayarı değiştirin.
 - **Silme:** zaman imlecini anahtar kareye getirin ve <kbd>Del</kbd> tuşuna basın.
 
-İki anahtar kare arasındaki değerleri Vitascene kendisi hesaplar; böylece efekt düzgün biçimde değişir. **Keyframes** kapalıysa her değişiklik tüm süre için geçerlidir.
+İki anahtar kare arasındaki değerleri Vitascene kendisi hesaplar; böylece efekt düzgün biçimde değişir. **Anahtar kareler** kapalıysa her değişiklik tüm süre için geçerlidir.
 
 [*W.2*](#workshop-keyframes) atölyesi adım adım bir örnek gösterir.
 
@@ -391,34 +509,34 @@ Anahtar karelerle bir efekti zaman içinde değiştirirsiniz.
 
 ## <a name="E.1"></a> *E.1* Proje
 
-Video düzenleme programında Vitascene ayarlarını klibe kaydeder. Ayrı bir projeye yalnızca bir efekti saklamak veya paylaşmak istediğinizde ihtiyaç duyarsınız. Komutlar **File** menüsünde ve araç çubuğundadır:
+Video düzenleme programında Vitascene ayarlarını klibe kaydeder. Ayrı bir projeye yalnızca bir efekti saklamak veya paylaşmak istediğinizde ihtiyaç duyarsınız. Komutlar **Dosya** menüsünde ve araç çubuğundadır:
 
 | Komut | İşlev |
 |---|---|
-| **New project** | Boş bir efektle başlama |
-| **Open ...** | Kaydedilmiş bir Vitascene projesini yükleme |
-| **Save** / **Save as ...** | Projeyi kaydetme |
-| **Append project ...** | Başka bir projeyi sona ekleme |
-| **back to the editing program** | Kaydedip programa geri dönme (<kbd>F12</kbd>) |
+| **Yeni proje** | Boş bir efektle başlama |
+| **Aç ...** | Kaydedilmiş bir Vitascene projesini yükleme |
+| **Kaydet** / **Farklı kaydet ...** | Projeyi kaydetme |
+| **Proje ekle ...** | Başka bir projeyi sona ekleme |
+| **Kurgu programına dön** | Kaydedip programa geri dönme (<kbd>F12</kbd>) |
 
 
 ## <a name="E.2"></a> *E.2* Dışa aktarma
 
-**Export** altında efekti **Animation** (video dosyası) veya **Single frames** (görüntü dizisi) olarak çıkarırsınız. Bu, efekti video düzenleme programının dışında kullanmak istediğinizde işe yarar, ör. arka plan olarak. Eklenti olarak normal kullanımda işlemeyi video düzenleme programı yapar; dışa aktarma gerekmez.
+**Dışa aktar** altında efekti **Animasyon** (video dosyası) veya **Tek kareler** (görüntü dizisi) olarak çıkarırsınız. Bu, efekti video düzenleme programının dışında kullanmak istediğinizde işe yarar, ör. arka plan olarak. Eklenti olarak normal kullanımda işlemeyi video düzenleme programı yapar; dışa aktarma gerekmez.
 
 
 ## <a name="E.3"></a> *E.3* Ayarlar
 
 ### <a name="E.3.1"></a> *E.3.1* Görüntü ve animasyonlar için arama yolları
 
-Projeler kullanılan görüntüleri ve animasyonları içermez, yalnızca yollarını içerir. Bir projeyi başka bir bilgisayarda açtığınızda Vitascene eksik dosyaları burada listelenen klasörlerde arar. **New** ile klasör ekler, **Remove** ile kaldırırsınız.
+Projeler kullanılan görüntüleri ve animasyonları içermez, yalnızca yollarını içerir. Bir projeyi başka bir bilgisayarda açtığınızda Vitascene eksik dosyaları burada listelenen klasörlerde arar. **Yeni** ile klasör ekler, **Kaldır** ile kaldırırsınız.
 
 > :exclamation: Alt klasörlerde arama yapılmaz.
 
 
 ## <a name="E.4"></a> *E.4* Geri alma ve yineleme
 
-<kbd>Ctrl</kbd>+<kbd>Z</kbd> son adımı geri alır; **Edit** menüsündeki **Redo** onu geri getirir.
+<kbd>Ctrl</kbd>+<kbd>Z</kbd> son adımı geri alır; **Düzenle** menüsündeki **Yinele** onu geri getirir.
 
 
 <div style="page-break-after: always;"></div>
@@ -508,7 +626,7 @@ Vitascene'deki her değişikliği EDIUS önizlemesinde de hemen görürsünüz.
 
 Ürün bilgisi: [DaVinci Resolve için proDAD](https://www.prodad.com/Plug-ins-fuer-DaVinci-Resolve-115161.html)
 
-Resolve'da **Vitascene v6** efektiyle çalışırsınız. **Edit...** ile şablonu seçip ayarladığınız Vitascene penceresi açılır.
+Resolve'da Vitascene efektinin adı **Vitascene v6**'dır. Bir kapsayıcıdır: **Edit...** düğmesiyle Vitascene penceresini açar, şablonu orada seçer ve ayarlarsınız.
 
 | | Filtre | Geçiş |
 |---|---|---|
@@ -518,9 +636,9 @@ Resolve'da **Vitascene v6** efektiyle çalışırsınız. **Edit...** ile şablo
 
 Siz bir şablon seçene kadar Resolve dama tahtası deseni gösterir. Resolve'a <kbd>F12</kbd> ile veya Vitascene penceresini kapatıp soruyu **Yes** ile yanıtlayarak dönersiniz.
 
-> :bulb: **Vitascene Instant-FX:** ikinci bir kurulumla Vitascene'i ek olarak hazır efektler koleksiyonu biçiminde yükleyebilirsiniz. Bu durumda her şablon, **Vitascene Film Look FX / Film Look** gibi 51 gruba dağılmış ve "-- Vitascene" ekiyle ayrı bir öğe olarak görünür. Bu efektler olduğu gibi uygulanır; **Edit...** düğmeleri yoktur.
+> :bulb: **Vitascene OFX ayrı bir üründür.** Onu da kurduysanız, **Open FX** içinde adı "Vitascene" ile başlayan 51 ek grup görürsünüz, örneğin **Vitascene Film Look FX / Film Look**. Bu gruplarda her şablon "-- Vitascene" ekiyle hazır bir efekttir; Vitascene penceresi ve **Edit...** yoktur. Bu efektler Vitascene Full veya LE'ye dahil değildir (bkz. [Vitascene ve Vitascene OFX](#vitascene-ofx)).
 >
-> Her ikisi de yüklüyse, düzenlenebilir Vitascene'i her zaman **Open FX** › **proDAD** › **Vitascene v6** altında bulursunuz. "Vitascene" ile başlayan gruplar Instant-FX'e aittir. Ürün bilgisi: [Vitascene OFX](https://www.prodad.com/Vitascene-OFX-111089.html)
+> Ayarlanabilir Vitascene'i her zaman **Open FX** › **proDAD** › **Vitascene v6** altında bulursunuz. Ürün sayfaları: [Vitascene](https://www.prodad.com/VitaScene-V5-PRO-103685.html), [Vitascene OFX](https://www.prodad.com/Vitascene-OFX-111089.html), [DaVinci Resolve için proDAD](https://www.prodad.com/Plug-ins-fuer-DaVinci-Resolve-115161.html)
 
 ## <a name="F.5"></a> *F.5* VEGAS Pro
 
@@ -580,16 +698,16 @@ Vitascene her zaman ekran kartında hesaplar. Görüntülerin programla ayrıca 
 
 # <a name="G"></a> *G* Yardım, bilgi, güncellemeler
 
-**Help** menüsünde şunları bulursunuz:
+**Yardım** menüsünde şunları bulursunuz:
 
 | Komut | İşlev |
 |---|---|
-| **Manual ...** | Bu kılavuzu açma (<kbd>F1</kbd>) |
-| **About Vitascene ...** | Sürüm ve lisansı gösterme |
-| **Activate...** / **Import licence file ...** | Vitascene'in kilidini açma |
-| **Service update ...** | Daha yeni bir sürüm arama |
-| **In case of problems, please send us an E-mail...** | Destek talebi hazırlama |
-| **Open Vitascene homepage...** | İpuçları, SSS ve haberler |
+| **Kılavuz ...** | Bu kılavuzu açma (<kbd>F1</kbd>) |
+| **Hakkında ...** | Sürüm ve lisansı gösterme |
+| **Etkinleştir...** / **Lisans dosyası yükle ...** | Vitascene'in kilidini açma |
+| **Servis güncellemesi ...** | Daha yeni bir sürüm arama |
+| **Sorun olursa e-posta gönder ...** | Destek talebi hazırlama |
+| **Vitascene ana sayfasını aç ...** | İpuçları, SSS ve haberler |
 
 İnternette:
 
@@ -650,28 +768,3 @@ Vitascene 6, 20 efekt paketinde 1.972 şablon içerir: 294 filtre ve 1.678 geçi
 | Misc | 31 | Şekiller, radyal ve diğerleri |
 | Classics | 24 | Klasik geçişler |
 | Stripe | 57 | Şeritler, tuğlalar, yankı, yelpaze, sayfa çevirme, izler |
-
-
-<div style="page-break-after: always;"></div>
-
-## *X.3* <a name="prodad"></a> proDAD hakkında
-
-proDAD, 1990'dan bu yana video efektleri ve video düzenleme yazılımları geliştirmektedir; bunlar arasında Mercalli (stabilizasyon), Heroglyph (yazılar) ve Vitascene (ışık ve görüntü efektleri) bulunur. Ürünler hem bağımsız olarak hem de birçok video düzenleme programında eklenti olarak çalışır.
-
-![proDAD Logo](./m/prodad.png "proDAD Logo")
-
-### <a name="contact"></a> İletişim
-
-- E-posta: [support@prodad.com](mailto:support@prodad.com)
-- Telefon: +49 (0)7462 9459 0
-- Posta: proDAD GmbH, Gauertstr. 2, 78194 Immendingen, Almanya
-- Web sitesi: [www.proDAD.com](https://www.prodad.com)
-- İletişim formu: [https://www.prodad.com/Contacting-proDAD-29758.html](https://www.prodad.com/Contacting-proDAD-29758.html)
-
-### <a name="copyright"></a> Telif hakkı
-
-Copyright proDAD GmbH. Tüm hakları saklıdır.
-
-Kurulum yaparak, kurulum programının gösterdiği lisans sözleşmesini kabul etmiş olursunuz. Adı geçen tüm ürünler ve markalar ilgili sahiplerinin ticari markalarıdır. Bu kılavuz büyük bir özenle hazırlanmıştır; ancak hatalar tamamen göz ardı edilemez. Teknik ve görsel değişiklik hakkı saklıdır.
-
-proDAD GmbH * Gauertstr. 2 * 78194 Immendingen * Almanya * HRB 1077

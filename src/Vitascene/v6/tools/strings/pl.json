@@ -134,7 +134,19 @@
       "E": "Projekt",
       "F": "Program montażowy",
       "G": "Pomoc"
-    }
+    },
+    "help_menu": [
+      "Instrukcja ...",
+      "O programie Vitascene ...",
+      "-",
+      "Aktywuj...",
+      "Wczytaj plik licencji ...",
+      "-",
+      "Aktualizacja serwisowa ...",
+      "W razie problemów wyślij nam e-mail...",
+      "Otwórz stronę Vitascene ..."
+    ],
+    "help_activate": 3
   },
   "generic": {
     "title": "Program montażowy",
