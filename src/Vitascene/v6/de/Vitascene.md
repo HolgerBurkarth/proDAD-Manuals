@@ -1,7 +1,7 @@
 <!-- title: Vitascene 6 -->
 <!-- author: Holger Burkarth -->
 <!-- version: 6.0 -->
-<!-- date: 2026-12-17 -->
+<!-- date: 2026-12-18 -->
 
 <!-- 
 Ignore Spelling: proDAD Immendingen Gauertstr Holger Burkarth lightgray kbd Vitascene Keyframe Keyframes Timeline Overscan Bokeh Seamless Glitch Spectral Ripples OFX Resolve Filmora EDIUS NLE CUDA OpenCL Direct3D
@@ -114,7 +114,7 @@ Wir bei proDAD beantworten gerne alle Fragen zu unserem Programm.
 
 ### <a name="copyright"></a> Lizenz- und Copyright-Informationen
 
-**Vitascene** ist ein proprietäres Softwareprodukt, das von der proDAD GmbH entwickelt und vertrieben wird. Copyright © 2026 proDAD GmbH. Alle Rechte vorbehalten. Die Nutzung der Software unterliegt den Lizenzbedingungen der proDAD GmbH. Alle genannten Produkte und Marken sind Marken ihrer jeweiligen Eigentümer.
+**Vitascene** ist ein proprietäres Softwareprodukt, das von der proDAD GmbH entwickelt und vertrieben wird. Copyright © 2027 proDAD GmbH. Alle Rechte vorbehalten. Die Nutzung der Software unterliegt den Lizenzbedingungen der proDAD GmbH. Alle genannten Produkte und Marken sind Marken ihrer jeweiligen Eigentümer.
 
 ### Lizenzvereinbarung
 
@@ -155,7 +155,7 @@ Aktuelle Angaben finden Sie auf der [Produktseite](https://www.prodad.com/VitaSc
 
 Das Setup installiert Vitascene und richtet die Plugins für alle gefundenen Schnittprogramme ein. Starten Sie das Schnittprogramm danach neu, damit es die Vitascene-Effekte findet.
 
-- Testversion: [https://www.prodad.com/Demoversion-29812.html](https://www.prodad.com/Demoversion-29812.html)
+- Demoversion: [https://www.prodad.com/Demoversion-29812.html](https://www.prodad.com/Demoversion-29812.html)
 - Upgrade von einer älteren Version: [https://www.prodad.com/Upgrade-30688.html](https://www.prodad.com/Upgrade-30688.html)
 
 
@@ -169,19 +169,32 @@ Nach dem Kauf erhalten Sie einen Aktivierungscode (Seriennummer), bei elektronis
 
 > 2. Wählen Sie im Menü **Hilfe** den Punkt **Aktivieren...**.
 
+![Menü Hilfe mit dem Punkt Aktivieren](./m/activate-menu.png)
+
 > 3. Geben Sie den Aktivierungscode ein und klicken Sie auf **Aktivieren**.
 
 > :exclamation: Für die Aktivierung braucht der Computer eine Internetverbindung. Schlägt sie fehl, prüfen Sie den Code und die Sicherheitseinstellungen (z. B. Firewall) und versuchen Sie es erneut.
 
-Ein Aktivierungscode gilt für das eigenständige Programm und für alle Plugins. Er ist auf einem Computer aktiv. Wenn Sie Vitascene auf einen anderen Computer umziehen möchten, lässt sich die Aktivierung zurücksetzen; wenden Sie sich dazu an den [Support](#contact).
+Ein Aktivierungscode gilt für das eigenständige Programm und für alle Plugins. Er ist auf einem Computer aktiv. Wenn Sie Vitascene auf einen anderen Computer umziehen möchten, setzen Sie die Aktivierung in Ihrem Kundenkonto zurück (siehe unten) und aktivieren Vitascene auf dem neuen Computer mit demselben Code.
+
+### <a name="account"></a> Kundenkonto auf prodad.com
+
+Legen Sie auf [www.prodad.com](https://www.prodad.com) ein Kundenkonto an, mit derselben E-Mail-Adresse wie beim Kauf. Bestätigen Sie das Konto über den Link in der E-Mail „proDAD: Bitte bestätigen Sie Ihr Konto“. Danach finden Sie oben rechts unter **Mein Konto** › **Meine Käufe**:
+
+- alle gekauften Produkte mit ihren Aktivierungscodes,
+- bei jedem Code die Schaltfläche **Aktivierung zurücksetzen**. Damit wird der Code wieder frei, etwa für einen neuen oder neu eingerichteten Computer.
+
+- Konto anlegen und bestätigen: [https://www.prodad.com/FAQ-115368.html](https://www.prodad.com/FAQ-115368.html)
+- Aktivierung selbst zurücksetzen: [https://www.prodad.com/FAQ-115367.html](https://www.prodad.com/FAQ-115367.html)
+- Code verloren: [https://www.prodad.com/FAQ-115196.html](https://www.prodad.com/FAQ-115196.html)
 
 Haben Sie vom Support eine Lizenzdatei erhalten, laden Sie sie über **Hilfe** › **Lizenzdatei laden ...**.
 
 <!-- TODO: Aktivierungsdialog von 6.0 prüfen (Beschriftung der Felder und Schaltflächen, erscheint er beim ersten Start automatisch?). -->
 
-### <a name="demo-mode"></a> Testbetrieb erkennen
+### <a name="demo-mode"></a> Demoversion erkennen
 
-Ohne Aktivierung läuft Vitascene im Testbetrieb. Alle Effekte lassen sich ausprobieren, das Ergebnis im Schnittprogramm trägt aber ein Wasserzeichen. Den Testbetrieb erkennen Sie an:
+Ohne Aktivierung läuft Vitascene als Demoversion. Alle Effekte lassen sich ausprobieren, das Ergebnis im Schnittprogramm trägt aber ein Wasserzeichen. Die Demoversion erkennen Sie an:
 
 - **Titelleiste:** Hinter dem Programmnamen steht **[nicht registriert]**.
 - **Info-Fenster:** Unter **Hilfe** › **Über Vitascene ...** steht **Noch nicht registriert !** statt Ihres Namens als Lizenznehmer.
@@ -195,9 +208,23 @@ Nach der Aktivierung verschwinden diese Hinweise.
 |---|---|---|
 | Vorlagen | alle 1.972 (294 Filter, 1.678 Übergänge) | eine Auswahl (bei Vitascene 5: über 320) |
 | Eigenständiges Programm und Plugins | ja | ja |
-| DaVinci Resolve: Effekt **Vitascene v6** mit **Edit...** | ja | nein |
+| DaVinci Resolve: Vitascene mit eigenem Fenster, Vorlagen anpassbar | ja | nein |
 
-Preise und den genauen Umfang finden Sie auf der [Produktseite](https://www.prodad.com/VitaScene-V5-PRO-103685.html).
+Preise und den genauen Umfang finden Sie auf der [Produktseite](https://www.prodad.com/VitaScene-V5-PRO-103685.html). Ihre gekauften Lizenzen und Codes sehen Sie in Ihrem [Kundenkonto](#account).
+
+### <a name="vitascene-ofx"></a> Vitascene und Vitascene OFX
+
+Neben Vitascene (Full und LE) gibt es das eigene Produkt **Vitascene OFX** für DaVinci Resolve und VEGAS Pro. Es wird separat gekauft und installiert.
+
+| | Vitascene (Full, LE) | Vitascene OFX |
+|---|---|---|
+| Was Sie bekommen | ein Effekt, der das Vitascene-Fenster öffnet; dort wählen Sie die Vorlage und passen sie an | jede Vorlage als eigener, fertiger Effekt im Schnittprogramm (in Resolve 51 Gruppen) |
+| Anpassen | Vorlage frei anpassbar, mit Keyframes | nur die Einstellungen des Schnittprogramms, kein Vitascene-Fenster |
+| Eigenständiges Programm | ja | nein |
+| Schnittprogramme | alle in Kapitel [*F*](#F) | DaVinci Resolve, VEGAS Pro |
+| Produktseite | [Vitascene](https://www.prodad.com/VitaScene-V5-PRO-103685.html) | [Vitascene OFX](https://www.prodad.com/Vitascene-OFX-111089.html) |
+
+Diese Anleitung beschreibt Vitascene. Die fertigen Effekte von Vitascene OFX (auch „Instant-FX“ genannt) sind darin nicht enthalten.
 
 <!-- TODO: Holger fragen: Umfang von LE in 6.0 (Anzahl Vorlagen, Pakete), Verhalten nicht enthaltener Vorlagen (ausgeblendet oder mit Wasserzeichen/"SHOP"), Upgrade-Weg LE -> Full, Resolve-Edit-Plugin mit LE. -->
 
@@ -606,7 +633,7 @@ Produktinfos: [proDAD für MAGIX](https://www.prodad.com/Plug-ins-fuer-MAGIX-115
 
 Produktinfos: [proDAD für DaVinci Resolve](https://www.prodad.com/Plug-ins-fuer-DaVinci-Resolve-115161.html)
 
-In Resolve arbeiten Sie mit dem Effekt **Vitascene v6**. Er öffnet über **Edit...** das Vitascene-Fenster, in dem Sie die Vorlage wählen und anpassen.
+In Resolve heißt der Effekt von Vitascene **Vitascene v6**. Er ist ein Platzhalter: Über die Schaltfläche **Edit...** öffnen Sie das Vitascene-Fenster, wählen dort die Vorlage und passen sie an.
 
 | | Filter | Übergang |
 |---|---|---|
@@ -618,9 +645,9 @@ Bis Sie eine Vorlage wählen, zeigt Resolve ein Schachbrettmuster. Zurück zu Re
 
 <!-- TODO: Vitascene v6 ist nur mit Voll-Lizenz aktiv (Holger: so lassen). Hinweis für Nutzer nötig? -->
 
-> :bulb: **Vitascene Instant-FX:** Mit einem zweiten Setup lässt sich Vitascene zusätzlich als Sammlung fertiger Effekte installieren. Dann erscheint jede Vorlage als eigener Eintrag, verteilt auf 51 Gruppen wie **Vitascene Film Look FX / Film Look**, mit dem Zusatz „-- Vitascene“. Diese Effekte wenden Sie so an, wie sie sind; sie haben keine Schaltfläche **Edit...**.
+> :bulb: **Vitascene OFX ist ein eigenes Produkt.** Haben Sie es zusätzlich installiert, sehen Sie in **Open FX** 51 weitere Gruppen, deren Name mit „Vitascene“ beginnt, etwa **Vitascene Film Look FX / Film Look**. Darin ist jede Vorlage ein fertiger Effekt mit dem Zusatz „-- Vitascene“, ohne Vitascene-Fenster und ohne **Edit...**. Diese Effekte gehören nicht zu Vitascene Full oder LE (siehe [Vitascene und Vitascene OFX](#vitascene-ofx)).
 >
-> Sind beide Setups installiert, finden Sie das anpassbare Vitascene immer unter **Open FX** › **proDAD** › **Vitascene v6**. Die Gruppen, die mit „Vitascene“ beginnen, gehören zu den Instant-FX. Produktinfos: [Vitascene OFX](https://www.prodad.com/Vitascene-OFX-111089.html)
+> Das anpassbare Vitascene finden Sie immer unter **Open FX** › **proDAD** › **Vitascene v6**. Produktseiten: [Vitascene](https://www.prodad.com/VitaScene-V5-PRO-103685.html), [Vitascene OFX](https://www.prodad.com/Vitascene-OFX-111089.html), [proDAD für DaVinci Resolve](https://www.prodad.com/Plug-ins-fuer-DaVinci-Resolve-115161.html)
 
 ## <a name="F.5"></a> *F.5* VEGAS Pro
 

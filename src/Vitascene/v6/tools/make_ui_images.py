@@ -204,6 +204,32 @@ def main():
     o += [marker(620, 99, 3), marker(760, 230, 3)]
     imgs["workshop-transition-1"] = svg(o, (220, 70, 1380, 660))
 
+    # Menü Hilfe geöffnet, "Aktivieren..." markiert (nur wenn die Sprache die Texte hat)
+    if "help_menu" in u:
+        o = base()
+        items = u["help_menu"]
+        mw = max(tw(i, 14) for i in items if i != "-") + 60
+        mh = sum(10 if i == "-" else 28 for i in items) + 12
+        mx0 = min(hx - 6, W - mw - 10)
+        o.append(rect(hx - 6, 3, hw, 25, "#cce4f7", 2))
+        o.append(t(hx, 21, u["menu"][-1], 14, "#111"))
+        o.append(f'<rect x="{mx0+4}" y="34" width="{mw}" height="{mh}" fill="#000" opacity=".35"/>')
+        o.append(rect(mx0, 30, mw, mh, "#f7f7f7", 0, "#a0a0a0", 1))
+        y = 36
+        for k, it in enumerate(items):
+            if it == "-":
+                o.append(f'<line x1="{mx0+8}" y1="{y+5}" x2="{mx0+mw-8}" y2="{y+5}" stroke="#ccc"/>')
+                y += 10
+                continue
+            if k == u["help_activate"]:
+                o.append(rect(mx0 + 2, y, mw - 4, 26, "#cce4f7", 2))
+                o.append(frame(mx0 - 2, y - 2, mw + 4, 30))
+                o.append(marker(mx0 + mw + 28, y + 13, 2))
+            o.append(t(mx0 + 28, y + 18, it, 14, "#111"))
+            y += 28
+        right = max(mx0 + mw + 60, hx + hw + 40)
+        imgs["activate-menu"] = svg(o, (0, 0, min(W, max(right, 640)), mh + 44))
+
     # Startbild
     o = [rect(0, 0, 1200, 500, "#0f1013", 0), scene(0, 0, 1200, 500, "s"),
          f'<rect x="0" y="300" width="1200" height="200" fill="#000" opacity=".55"/>',

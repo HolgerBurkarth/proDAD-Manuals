@@ -338,7 +338,19 @@
       "E": "Projekt",
       "F": "Schnittprogramm",
       "G": "Hilfe"
-    }
+    },
+    "help_menu": [
+      "Anleitung ...",
+      "Über Vitascene ...",
+      "-",
+      "Aktivieren...",
+      "Lizenzdatei laden ...",
+      "-",
+      "Service Update ...",
+      "Bei Problem Email schreiben ...",
+      "Vitascene Homepage öffnen ..."
+    ],
+    "help_activate": 3
   },
   "generic": {
     "title": "Schnittprogramm",
