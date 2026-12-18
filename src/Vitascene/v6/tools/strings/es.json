@@ -134,7 +134,19 @@
       "E": "Proyecto",
       "F": "Programa de edición",
       "G": "Ayuda"
-    }
+    },
+    "help_menu": [
+      "Manual ...",
+      "Acerca de Vitascene ...",
+      "-",
+      "Activar...",
+      "Cargar archivo de licencia ...",
+      "-",
+      "Servicio de actualización ...",
+      "Envíe un e-mail al servicio de asistencia ...",
+      "Abrir el sitio Web de Vitascene ..."
+    ],
+    "help_activate": 3
   },
   "generic": {
     "title": "Programa de edición",

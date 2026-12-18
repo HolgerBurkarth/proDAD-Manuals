@@ -1,7 +1,7 @@
 <!-- title: Vitascene 6 -->
 <!-- author: Holger Burkarth -->
 <!-- version: 6.0 -->
-<!-- date: 2026-12-17 -->
+<!-- date: 2026-12-18 -->
 
 <!-- 
 Ignore Spelling: proDAD Immendingen Gauertstr Holger Burkarth lightgray kbd Vitascene Keyframe Keyframes Timeline Overscan Bokeh Seamless Glitch Spectral Ripples OFX Resolve Filmora EDIUS NLE CUDA OpenCL Direct3D
@@ -46,23 +46,36 @@ Images: generated synthetically with ../tools (strings/nl.json).
 
 ![](./m/splash.png "Startscherm van proDAD Vitascene 6")
 
-Vitascene is een verzameling licht- en beeldeffecten voor uw videobewerkingsprogramma. U past Vitascene toe als **filter** op een clip of als **overgang** tussen twee clips. Er zijn bijna 2.000 kant-en-klare presets: van filmlooks, onscherpte en lichtstralen tot effecten voor teksten en logo's en honderden overgangen.
+Vitascene is software voor licht- en video-effecten. Het werkt als zelfstandig programma en als plug-in in veel videobewerkingsprogramma's, zoals Adobe Premiere Pro, DaVinci Resolve, EDIUS, MAGIX en VEGAS Pro. U past Vitascene toe als **filter** op een clip of als **overgang** tussen twee clips.
 
-De werkwijze is eenvoudig: preset kiezen, zo nodig aanpassen, klaar. Wie verder wil gaan, wijzigt de effecten met een paar schuifregelaars of animeert ze in de tijd met keyframes.
+Er zijn bijna 2.000 kant-en-klare presets: filmlooks, onscherpte en bokeh, lichtstralen en glanslichten, effecten voor teksten en afbeeldingen met alfakanaal en honderden overgangen, van wipes, zooms en vervormingen tot meer dan 300 glitch-effecten. Helderheid, contrast en kleur zijn aan te passen en met keyframes in de tijd te sturen. Vitascene rekent op de grafische kaart en toont het voorbeeld in realtime, ook bij hoge resoluties tot 8K.
 
-> Deze documentatie is geschreven door Holger Burkarth met behulp van AI.
+De werkwijze is eenvoudig: preset kiezen, zo nodig aanpassen, klaar.
 
-> :bulb: In deze versie staan de namen in de interface van de videobewerkingsprogramma's in het Engels.
+Productpagina: [https://www.prodad.com/VitaScene-V5-PRO-103685.html](https://www.prodad.com/VitaScene-V5-PRO-103685.html)
+
+<!-- TODO: Link vervangen door de productpagina van Vitascene 6 zodra die bestaat. Inleiding op basis van de V5 PRO-pagina (stand 18-12-2026). -->
+
+---
+
+**Softwareontwikkelaar:** Holger Burkarth<br>
+**Auteur van de handleiding:** Holger Burkarth. Deze documentatie is geschreven met behulp van AI.<br>
+**Holger Burkarth online:** GitHub [https://github.com/HolgerBurkarth](https://github.com/HolgerBurkarth)
+
+<!-- TODO: LinkedIn-link van Holger toevoegen. -->
 
 
 <div style="page-break-after: always;"></div>
 
 ## *p.1* <a name="table-of-content"></a> Inhoud
 
-+ [*p.2* Nieuw in Vitascene 6](#new-features)
-+ [*p.3* Systeemvereisten](#system-requirements)
-+ [*p.4* Installatie en activering](#activation)
-+ [*p.5* Hoofdinterface](#MainUI)
++ [*p.2* Over proDAD](#prodad)
++ [*p.3* Contact en juridische informatie](#contact)
++ [*p.4* Nieuw in Vitascene 6](#new-features)
++ [*p.5* Systeemvereisten](#system-requirements)
++ [*p.6* Installatie](#installation)
++ [*p.7* Activering en licenties](#activation)
++ [*p.8* Hoofdinterface](#MainUI)
 + [*W* Workshops](#workshops)
 + [*A* Navigatie](#A)
 + [*B* Effect aanpassen](#B)
@@ -73,12 +86,54 @@ De werkwijze is eenvoudig: preset kiezen, zo nodig aanpassen, klaar. Wie verder 
 + [*G* Help, info, updates](#G)
 + [*X.1* Sneltoetsen](#short-cuts)
 + [*X.2* Effectpakketten](#effect-packs)
-+ [*X.3* Over proDAD, contact, copyright](#prodad)
 
 
 <div style="page-break-after: always;"></div>
 
-## *p.2* <a name="new-features"></a> Nieuw in Vitascene 6
+## *p.2* <a name="prodad"></a> Over proDAD
+
+![proDAD Logo](./m/prodad.png "proDAD Logo")
+
+proDAD is een Duits bedrijf dat gespecialiseerd is in de ontwikkeling en verkoop van hoogwaardige software voor video- en beeldbewerking. Sinds de oprichting in 1990 heeft proDAD zich gevestigd als aanbieder van innovatieve oplossingen voor videobewerking.
+
+proDAD combineert ervaring in digitale beeld- en videotechniek met eigen softwareontwikkeling. De producten bieden hulpmiddelen om video's en afbeeldingen te optimaliseren, te bewerken en vorm te geven: effecten, filters, stabilisatie en meer. Ze onderscheiden zich door eenvoudige bediening, hoge prestaties en uitstekende kwaliteit en zijn geschikt voor zowel beginners als professionals.
+
+Een zwaartepunt is videostabilisatie. proDAD heeft meerdere gepatenteerde methoden ontwikkeld die trillingen effectief verminderen en zorgen voor een rustig, professioneel beeld. Veel professionals in film, televisie en sport gebruiken deze techniek.
+
+proDAD werkt nauw samen met toonaangevende fabrikanten van videobewerkingsprogramma's. De producten zijn verkrijgbaar als zelfstandige programma's, maar laten zich ook naadloos als plug-ins in bestaande videobewerkingsprogramma's integreren. Video-editors, filmmakers, YouTubers en andere creatieven wereldwijd gebruiken ze om indrukwekkende video's te maken.
+
+
+<div style="page-break-after: always;"></div>
+
+## *p.3* <a name="contact"></a> Contact en juridische informatie
+
+### Contactgegevens
+
+Wij bij proDAD beantwoorden graag al uw vragen over ons programma.
+
+- **E-mail:** [support@prodad.com](mailto:support@prodad.com)
+- **Telefoon:** +49 (0)7462 9459 0
+- **Postadres:** proDAD GmbH, Gauertstr. 2, 78194 Immendingen, Duitsland
+- **Website:** [www.proDAD.com](https://www.prodad.com)
+- **Contactformulier:** [https://www.prodad.com/Contacting-proDAD-29758.html](https://www.prodad.com/Contacting-proDAD-29758.html)
+
+### <a name="copyright"></a> Licentie en copyright
+
+**Vitascene** is een eigen softwareproduct dat door proDAD GmbH wordt ontwikkeld en verkocht. Copyright © 2027 proDAD GmbH. Alle rechten voorbehouden. Het gebruik van de software is onderworpen aan de licentievoorwaarden van proDAD GmbH. Alle genoemde producten en merken zijn merken van hun respectieve eigenaren.
+
+### Licentieovereenkomst
+
+- **Installatie:** door de software te installeren gaat u akkoord met de copyrightvoorwaarden, de licentieovereenkomst en de licentieprocedure.
+- **Gebruik:** proDAD GmbH verleent u het recht dit product voor het beoogde doel op één computer te gebruiken.
+- **Aansprakelijkheid:** de aansprakelijkheid voor welke claim dan ook is beperkt tot vervanging of de aankoopprijs van het product. proDAD GmbH en haar licentiegevers zijn niet aansprakelijk voor schade die voortvloeit uit het niet kunnen gebruiken van dit product.
+- **Documentatie:** de handleiding is met de grootste zorg opgesteld; proDAD aanvaardt echter geen verantwoordelijkheid voor de gevolgen van onjuiste gegevens of informatie. Technische en optische wijzigingen voorbehouden.
+
+proDAD GmbH * Gauertstr. 2 * 78194 Immendingen * Duitsland * HRB 1077
+
+
+<div style="page-break-after: always;"></div>
+
+## *p.4* <a name="new-features"></a> Nieuw in Vitascene 6
 
 Ten opzichte van Vitascene 5 is er vooral onder de motorkap veel veranderd:
 
@@ -90,7 +145,7 @@ Ten opzichte van Vitascene 5 is er vooral onder de motorkap veel veranderd:
 <!-- TODO: Prüfen, ob die neue Oberfläche in 6.0 erscheint. -->
 
 
-## *p.3* <a name="system-requirements"></a> Systeemvereisten
+## *p.5* <a name="system-requirements"></a> Systeemvereisten
 
 - Windows 10 of 11, 64-bits
 - Videokaart met Direct3D 11
@@ -98,22 +153,85 @@ Ten opzichte van Vitascene 5 is er vooral onder de motorkap veel veranderd:
 
 Actuele gegevens vindt u op de productpagina: [Vitascene](https://www.prodad.com/VitaScene-V5-PRO-103685.html)
 
-<!-- TODO: Link auf die Produktseite von Vitascene 6 umstellen. -->
+## *p.6* <a name="installation"></a> Installatie
 
+Setup installeert Vitascene en richt de plug-ins in voor alle gevonden videobewerkingsprogramma's. Start het videobewerkingsprogramma daarna opnieuw, zodat het de Vitascene-effecten vindt.
 
-## *p.4* <a name="activation"></a> Installatie en activering
-
-De setup installeert Vitascene en richt de plug-ins in voor alle gevonden videobewerkingsprogramma's. Start het programma daarna opnieuw, zodat het de Vitascene-effecten vindt.
-
-- Proefversie: [https://www.prodad.com/Demoversion-29812.html](https://www.prodad.com/Demoversion-29812.html)
+- Demoversie: [https://www.prodad.com/Demoversion-29812.html](https://www.prodad.com/Demoversion-29812.html)
 - Upgrade van een oudere versie: [https://www.prodad.com/Upgrade-30688.html](https://www.prodad.com/Upgrade-30688.html)
 
-Zonder licentie draait Vitascene in proefmodus: u kunt alle effecten uitproberen, maar het resultaat krijgt een watermerk. Om te ontgrendelen kiest u in het menu **Help** de optie **Activeer...** of **Licentiebestand laden ...** (zie [*G*](#G)).
+
+## *p.7* <a name="activation"></a> Activering en licenties
+
+### <a name="activation-steps"></a> Vitascene activeren
+
+Na de aankoop ontvangt u een activeringscode (serienummer), bij elektronische levering per e-mail. Zo activeert u Vitascene:
+
+> 1. Start Vitascene, als zelfstandig programma of als plug-in vanuit het videobewerkingsprogramma.
+
+> 2. Kies in het menu **Help** de optie **Activeer...**.
+
+![Menu Help met de optie Activeer](./m/activate-menu.png)
+
+> 3. Voer de activeringscode in en klik op **Activeer**.
+
+> :exclamation: Voor de activering heeft de computer een internetverbinding nodig. Mislukt ze, controleer dan de code en de beveiligingsinstellingen (bijv. firewall) en probeer het opnieuw.
+
+Een activeringscode geldt voor het zelfstandige programma en voor alle plug-ins. Hij is actief op één computer. Wilt u Vitascene naar een andere computer verhuizen, reset dan de activering in uw klantaccount (zie hieronder) en activeer Vitascene op de nieuwe computer met dezelfde code.
+
+### <a name="account"></a> Klantaccount op prodad.com
+
+Maak op [www.prodad.com](https://www.prodad.com) een klantaccount aan, met hetzelfde e-mailadres als bij de aankoop. Bevestig het account via de link in de bevestigingsmail. Daarna vindt u rechtsboven onder **Mijn account** › **Mijn aankopen**:
+
+- alle gekochte producten met hun activeringscodes,
+- bij elke code de knop **Activering resetten**. Daarmee komt de code weer vrij, bijvoorbeeld voor een nieuwe of opnieuw ingerichte computer.
+
+- Account aanmaken en bevestigen: [https://www.prodad.com/FAQ-115368.html](https://www.prodad.com/FAQ-115368.html)
+- Activering zelf resetten: [https://www.prodad.com/FAQ-115367.html](https://www.prodad.com/FAQ-115367.html)
+- Code kwijt: [https://www.prodad.com/FAQ-115196.html](https://www.prodad.com/FAQ-115196.html)
+
+Hebt u van de support een licentiebestand ontvangen, laad het dan via **Help** › **Licentiebestand laden ...**.
+
+<!-- TODO: Activeringsvenster van 6.0 controleren. -->
+
+### <a name="demo-mode"></a> De demoversie herkennen
+
+Zonder activering draait Vitascene als demoversie. Alle effecten zijn uit te proberen, maar het resultaat in het videobewerkingsprogramma krijgt een watermerk. U herkent de demoversie aan:
+
+- **Titelbalk:** achter de programmanaam staat **[niet geregistreerd]**.
+- **Infovenster:** onder **Help** › **Over Vitascene ...** staat **Nog niet geregistreerd !** in plaats van uw naam als licentiehouder.
+- **Watermerk** in het voorbeeld en in de geëxporteerde video.
+
+Na de activering verdwijnen deze aanwijzingen.
+
+### <a name="licenses"></a> Licenties: Full en LE
+
+| | Full | LE |
+|---|---|---|
+| Presets | alle 1.972 (294 filters, 1.678 overgangen) | een selectie (Vitascene 5: meer dan 320) |
+| Zelfstandig programma en plug-ins | ja | ja |
+| DaVinci Resolve: Vitascene met eigen venster, presets aanpasbaar | ja | nee |
+
+Prijzen en de precieze inhoud vindt u op de [productpagina](https://www.prodad.com/VitaScene-V5-PRO-103685.html). Uw gekochte licenties en codes ziet u in uw [klantaccount](#account).
+
+### <a name="vitascene-ofx"></a> Vitascene en Vitascene OFX
+
+Naast Vitascene (Full en LE) bestaat het aparte product **Vitascene OFX** voor DaVinci Resolve en VEGAS Pro. Het wordt apart gekocht en geïnstalleerd.
+
+| | Vitascene (Full, LE) | Vitascene OFX |
+|---|---|---|
+| Wat u krijgt | één effect dat het Vitascene-venster opent; daar kiest u de preset en past u hem aan | elke preset als eigen, kant-en-klaar effect in het videobewerkingsprogramma (51 groepen in Resolve) |
+| Aanpassen | preset vrij aanpasbaar, met keyframes | alleen de instellingen van het videobewerkingsprogramma, geen Vitascene-venster |
+| Zelfstandig programma | ja | nee |
+| Videobewerkingsprogramma's | alle uit hoofdstuk [*F*](#F) | DaVinci Resolve, VEGAS Pro |
+| Productpagina | [Vitascene](https://www.prodad.com/VitaScene-V5-PRO-103685.html) | [Vitascene OFX](https://www.prodad.com/Vitascene-OFX-111089.html) |
+
+Deze handleiding beschrijft Vitascene. De kant-en-klare effecten van Vitascene OFX (ook "Instant-FX" genoemd) horen er niet bij.
 
 
 <div style="page-break-after: always;"></div>
 
-# *p.5* <a name="MainUI"></a> Hoofdinterface
+# *p.8* <a name="MainUI"></a> Hoofdinterface
 
 Vitascene opent vanuit het videobewerkingsprogramma in een eigen venster. De zelfstandige versie heeft dezelfde interface.
 
@@ -508,7 +626,7 @@ Productinformatie: [proDAD voor MAGIX](https://www.prodad.com/Plug-ins-fuer-MAGI
 
 Productinformatie: [proDAD voor DaVinci Resolve](https://www.prodad.com/Plug-ins-fuer-DaVinci-Resolve-115161.html)
 
-In Resolve werkt u met het effect **Vitascene v6**. Via **Edit...** opent het het Vitascene-venster, waarin u de preset kiest en aanpast.
+In Resolve heet het effect van Vitascene **Vitascene v6**. Het is een container: met de knop **Edit...** opent u het Vitascene-venster, waar u de preset kiest en aanpast.
 
 | | Filter | Overgang |
 |---|---|---|
@@ -518,9 +636,9 @@ In Resolve werkt u met het effect **Vitascene v6**. Via **Edit...** opent het he
 
 Tot u een preset kiest, toont Resolve een dambordpatroon. Terug naar Resolve gaat met <kbd>F12</kbd> of door het Vitascene-venster te sluiten en de vraag met **Yes** te beantwoorden.
 
-> :bulb: **Vitascene Instant-FX:** met een tweede setup kunt u Vitascene daarnaast als verzameling kant-en-klare effecten installeren. Dan verschijnt elke preset als eigen item, verdeeld over 51 groepen zoals **Vitascene Film Look FX / Film Look**, met de toevoeging "-- Vitascene". Deze effecten past u toe zoals ze zijn; ze hebben geen knop **Edit...**.
+> :bulb: **Vitascene OFX is een apart product.** Hebt u het ook geïnstalleerd, dan ziet u in **Open FX** 51 extra groepen waarvan de naam met "Vitascene" begint, zoals **Vitascene Film Look FX / Film Look**. Daarin is elke preset een kant-en-klaar effect met de toevoeging "-- Vitascene", zonder Vitascene-venster en zonder **Edit...**. Deze effecten horen niet bij Vitascene Full of LE (zie [Vitascene en Vitascene OFX](#vitascene-ofx)).
 >
-> Zijn beide geïnstalleerd, dan vindt u het aanpasbare Vitascene altijd onder **Open FX** › **proDAD** › **Vitascene v6**. De groepen die met "Vitascene" beginnen, horen bij de Instant-FX. Productinformatie: [Vitascene OFX](https://www.prodad.com/Vitascene-OFX-111089.html)
+> Het aanpasbare Vitascene vindt u altijd onder **Open FX** › **proDAD** › **Vitascene v6**. Productpagina's: [Vitascene](https://www.prodad.com/VitaScene-V5-PRO-103685.html), [Vitascene OFX](https://www.prodad.com/Vitascene-OFX-111089.html), [proDAD voor DaVinci Resolve](https://www.prodad.com/Plug-ins-fuer-DaVinci-Resolve-115161.html)
 
 ## <a name="F.5"></a> *F.5* VEGAS Pro
 
@@ -650,28 +768,3 @@ Vitascene 6 bevat 1.972 presets: 294 filters en 1.678 overgangen in 20 effectpak
 | Misc | 31 | Vormen, radiaal en overig |
 | Classics | 24 | Klassieke overgangen |
 | Stripe | 57 | Strepen, bakstenen, echo, waaier, bladeren, sporen |
-
-
-<div style="page-break-after: always;"></div>
-
-## *X.3* <a name="prodad"></a> Over proDAD
-
-Sinds 1990 ontwikkelt proDAD software voor video-effecten en videobewerking, waaronder Mercalli (stabilisatie), Heroglyph (titels) en Vitascene (licht- en beeldeffecten). De producten werken zelfstandig en als plug-in in veel videobewerkingsprogramma's.
-
-![proDAD Logo](./m/prodad.png "proDAD Logo")
-
-### <a name="contact"></a> Contact
-
-- E-mail: [support@prodad.com](mailto:support@prodad.com)
-- Telefoon: +49 (0)7462 9459 0
-- Post: proDAD GmbH, Gauertstr. 2, 78194 Immendingen, Duitsland
-- Website: [www.proDAD.com](https://www.prodad.com)
-- Contactformulier: [https://www.prodad.com/Contacting-proDAD-29758.html](https://www.prodad.com/Contacting-proDAD-29758.html)
-
-### <a name="copyright"></a> Copyright
-
-Copyright proDAD GmbH. Alle rechten voorbehouden.
-
-Door te installeren gaat u akkoord met de licentieovereenkomst die de setup toont. Alle genoemde producten en merken zijn merken van hun respectieve eigenaars. Deze handleiding is met grote zorg opgesteld; fouten zijn echter niet volledig uit te sluiten. Technische en optische wijzigingen voorbehouden.
-
-proDAD GmbH * Gauertstr. 2 * 78194 Immendingen * Duitsland * HRB 1077

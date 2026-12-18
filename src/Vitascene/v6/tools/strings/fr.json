@@ -134,7 +134,19 @@
       "E": "Projet",
       "F": "Logiciel de montage",
       "G": "Aide"
-    }
+    },
+    "help_menu": [
+      "Manuel ...",
+      "À propos de Vitascene ...",
+      "-",
+      "Activer...",
+      "Chargement du fichier de licence ...",
+      "-",
+      "Mise à jour ...",
+      "Si un problème survient, envoyez-nous un E-mail...",
+      "Ouvrir la page d'accueil Vitascene ..."
+    ],
+    "help_activate": 3
   },
   "generic": {
     "title": "Logiciel de montage",

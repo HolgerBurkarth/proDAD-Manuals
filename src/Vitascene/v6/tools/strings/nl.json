@@ -134,7 +134,19 @@
       "E": "Project",
       "F": "Videobewerking",
       "G": "Help"
-    }
+    },
+    "help_menu": [
+      "Gebruiksaanwijzing ...",
+      "Over Vitascene ...",
+      "-",
+      "Activeer...",
+      "Licentiebestand laden ...",
+      "-",
+      "Service update ...",
+      "Bij problemen een e-mail sturen ...",
+      "Vitascene homepage openen ..."
+    ],
+    "help_activate": 3
   },
   "generic": {
     "title": "Videobewerkingsprogramma",

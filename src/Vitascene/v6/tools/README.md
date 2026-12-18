@@ -7,4 +7,4 @@ Alle Bilder der Anleitung sind synthetisch: schematische Nachbauten von Vitascen
 
 Voraussetzungen: Python 3, Node.js mit Playwright (Chromium) für `render.js` (bei globaler Installation `NODE_PATH=$(npm root -g)` setzen).
 
-Texte im Abschnitt `ui` stammen aus der Vitascene-Oberfläche: Setup 6.0.609.2, `al/<sprache>-default/main.genlag` und `al/epmain-resource.dat` (Polnisch aus dem Projektstand vom 17.12.2026). Türkisch hat keine UI-Übersetzung und nutzt Englisch; Vereinfachtes Chinesisch ist aus Traditionell umgesetzt, wo `epmain-resource.dat` keinen Text hat.
+Texte im Abschnitt `ui` stammen aus der Vitascene-Oberfläche: Setup 6.0.609.2, `al/<sprache>-default/main.genlag` und `al/epmain-resource.dat` (Polnisch aus dem Projektstand vom 17.12.2026). Türkisch aus dem Projektstand vom 18.12.2026 (`turkish-default/main.genlag`), nur „Filter Presets“ bleibt Englisch, weil `epmain-resource.dat` kein Türkisch hat; Vereinfachtes Chinesisch ist aus Traditionell umgesetzt, wo `epmain-resource.dat` keinen Text hat.

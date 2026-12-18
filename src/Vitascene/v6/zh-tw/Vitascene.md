@@ -1,7 +1,7 @@
 <!-- title: Vitascene 6 -->
 <!-- author: Holger Burkarth -->
 <!-- version: 6.0 -->
-<!-- date: 2026-12-17 -->
+<!-- date: 2026-12-18 -->
 
 <!-- 
 Ignore Spelling: proDAD Immendingen Gauertstr Holger Burkarth lightgray kbd Vitascene Keyframe Keyframes Timeline Overscan Bokeh Seamless Glitch Spectral Ripples OFX Resolve Filmora EDIUS NLE CUDA OpenCL Direct3D
@@ -46,23 +46,36 @@ Images: generated synthetically with ../tools (strings/zh-tw.json).
 
 ![](./m/splash.png "proDAD Vitascene 6 啟動畫面")
 
-Vitascene 是一套用於影片剪輯軟體的光效與畫面特效。Vitascene 可以作為 **濾鏡** 應用到片段上，也可以作為 **轉場** 放在兩個片段之間。軟體提供近 2,000 個現成的預設：從電影風格、模糊和光線，到文字與標誌特效，以及數百種轉場。
+Vitascene 是一套光效與影片特效軟體。它可以作為獨立程式執行，也可以作為外掛程式在許多影片剪輯軟體中使用，例如 Adobe Premiere Pro、DaVinci Resolve、EDIUS、MAGIX 和 VEGAS Pro。Vitascene 可以作為 **濾鏡** 應用到片段上，也可以作為 **轉場** 放在兩個片段之間。
 
-使用方法很簡單：選擇預設，按需調整，完成。想要更進一步時，可以用幾個滑桿修改特效，或者用關鍵影格讓特效隨時間變化。
+軟體提供近 2,000 個現成的預設：電影風格、模糊與散景、光線與高光、帶 Alpha 色版的文字與圖形特效，以及數百種轉場，從劃像、縮放和扭曲到 300 多種故障 (Glitch) 特效。亮度、對比和色彩都可以調整，並可用關鍵影格隨時間控制。Vitascene 在顯示卡上運算，即使在最高 8K 的高解析度下也能即時顯示預覽。
 
-> 本文件由 Holger Burkarth 在 AI 的協助下編寫。
+使用方法很簡單：選擇預設，按需調整，完成。
 
-> :bulb: 在此版本中，影片剪輯軟體介面中的名稱以英文給出。
+產品頁面：[https://www.prodad.com/VitaScene-V5-PRO-103685.html](https://www.prodad.com/VitaScene-V5-PRO-103685.html)
+
+<!-- TODO: Vitascene 6 產品頁面上線後更換連結。介紹依據 V5 PRO 頁面 (2026-12-18)。 -->
+
+---
+
+**軟體開發者：** Holger Burkarth<br>
+**手冊作者：** Holger Burkarth。本文件在 AI 的協助下編寫。<br>
+**Holger Burkarth 的網路資訊：** GitHub [https://github.com/HolgerBurkarth](https://github.com/HolgerBurkarth)
+
+<!-- TODO: 加入 Holger 的 LinkedIn 連結。 -->
 
 
 <div style="page-break-after: always;"></div>
 
 ## *p.1* <a name="table-of-content"></a> 目錄
 
-+ [*p.2* Vitascene 6 新功能](#new-features)
-+ [*p.3* 系統要求](#system-requirements)
-+ [*p.4* 安裝與啟用](#activation)
-+ [*p.5* 主介面](#MainUI)
++ [*p.2* 關於 proDAD](#prodad)
++ [*p.3* 聯絡方式與法律資訊](#contact)
++ [*p.4* Vitascene 6 新功能](#new-features)
++ [*p.5* 系統要求](#system-requirements)
++ [*p.6* 安裝](#installation)
++ [*p.7* 啟用與授權](#activation)
++ [*p.8* 主介面](#MainUI)
 + [*W* 實作教學](#workshops)
 + [*A* 導覽](#A)
 + [*B* 調整特效](#B)
@@ -73,12 +86,54 @@ Vitascene 是一套用於影片剪輯軟體的光效與畫面特效。Vitascene 
 + [*G* 說明、資訊、更新](#G)
 + [*X.1* 快捷鍵](#short-cuts)
 + [*X.2* 特效包](#effect-packs)
-+ [*X.3* 關於 proDAD、聯絡方式、版權](#prodad)
 
 
 <div style="page-break-after: always;"></div>
 
-## *p.2* <a name="new-features"></a> Vitascene 6 新功能
+## *p.2* <a name="prodad"></a> 關於 proDAD
+
+![proDAD Logo](./m/prodad.png "proDAD Logo")
+
+proDAD 是一家德國公司，專門開發和銷售高品質的影片與影像編輯軟體。自 1990 年成立以來，proDAD 已成為影片編輯創新解決方案的知名供應商。
+
+proDAD 將數位影像與影片技術的經驗與自有的軟體開發結合。產品提供最佳化、編輯和設計影片與影像的工具：特效、濾鏡、防震等。它們操作簡單、效能出色、品質優異，適合初學者，也適合專業人士。
+
+重點之一是影片防震。proDAD 開發了多項專利技術，能有效減少晃動，帶來穩定、專業的畫面。許多電影、電視和運動領域的專業人士都在使用這項技術。
+
+proDAD 與主要的影片剪輯軟體廠商密切合作。產品可作為獨立程式使用，也能以外掛程式的形式無縫整合到現有的影片剪輯軟體中。全球的影片剪輯師、電影製作人、YouTuber 及其他創作者都用它們製作令人印象深刻的影片。
+
+
+<div style="page-break-after: always;"></div>
+
+## *p.3* <a name="contact"></a> 聯絡方式與法律資訊
+
+### 聯絡資訊
+
+proDAD 樂意回答您關於本程式的所有問題。
+
+- **電子郵件：** [support@prodad.com](mailto:support@prodad.com)
+- **電話：** +49 (0)7462 9459 0
+- **郵寄地址：** proDAD GmbH, Gauertstr. 2, 78194 Immendingen, Germany
+- **網站：** [www.proDAD.com](https://www.prodad.com)
+- **聯絡表單：** [https://www.prodad.com/Contacting-proDAD-29758.html](https://www.prodad.com/Contacting-proDAD-29758.html)
+
+### <a name="copyright"></a> 授權與版權資訊
+
+**Vitascene** 是由 proDAD GmbH 開發和銷售的專有軟體產品。Copyright © 2027 proDAD GmbH. 版權所有。軟體的使用受 proDAD GmbH 授權條款約束。文中提及的所有產品和品牌均為其各自所有者的商標。
+
+### 授權協議
+
+- **安裝：** 安裝本軟體即表示您同意版權條款、授權協議和授權程序。
+- **使用：** proDAD GmbH 授予您在一台電腦上按預期用途使用本產品的權利。
+- **責任：** 任何索賠的責任範圍僅限於更換產品或產品的購買價格。proDAD GmbH 及其授權方對因無法使用本產品而造成的損失不承擔責任。
+- **文件：** 本手冊經過精心編寫；但 proDAD 對不正確的說明或資訊所造成的後果不承擔責任。保留技術和外觀變更的權利。
+
+proDAD GmbH * Gauertstr. 2 * 78194 Immendingen * Germany * HRB 1077
+
+
+<div style="page-break-after: always;"></div>
+
+## *p.4* <a name="new-features"></a> Vitascene 6 新功能
 
 與 Vitascene 5 相比，變化主要在內部：
 
@@ -90,7 +145,7 @@ Vitascene 是一套用於影片剪輯軟體的光效與畫面特效。Vitascene 
 <!-- TODO: Prüfen, ob die neue Oberfläche in 6.0 erscheint. -->
 
 
-## *p.3* <a name="system-requirements"></a> 系統要求
+## *p.5* <a name="system-requirements"></a> 系統要求
 
 - Windows 10 或 11，64 位
 - 支援 Direct3D 11 的顯示卡
@@ -98,22 +153,85 @@ Vitascene 是一套用於影片剪輯軟體的光效與畫面特效。Vitascene 
 
 最新資訊請見產品頁面：[Vitascene](https://www.prodad.com/VitaScene-V5-PRO-103685.html)
 
-<!-- TODO: Link auf die Produktseite von Vitascene 6 umstellen. -->
+## *p.6* <a name="installation"></a> 安裝
 
-
-## *p.4* <a name="activation"></a> 安裝與啟用
-
-安裝程式會安裝 Vitascene，並為找到的所有影片剪輯軟體設定外掛。之後請重新啟動影片剪輯軟體，以便它找到 Vitascene 特效。
+安裝程式會安裝 Vitascene，並為找到的所有影片剪輯軟體設定外掛程式。之後請重新啟動影片剪輯軟體，讓它找到 Vitascene 特效。
 
 - 試用版：[https://www.prodad.com/Demoversion-29812.html](https://www.prodad.com/Demoversion-29812.html)
 - 從舊版本升級：[https://www.prodad.com/Upgrade-30688.html](https://www.prodad.com/Upgrade-30688.html)
 
-沒有許可證時，Vitascene 以試用模式執行：可以試用所有特效，但結果帶有水印。要解鎖，請在 **說明** 選單中選擇 **啟用...** 或 **匯入授權檔 ...**（參見 [*G*](#G)）。
+
+## *p.7* <a name="activation"></a> 啟用與授權
+
+### <a name="activation-steps"></a> 啟用 Vitascene
+
+購買後，您會收到一組啟用碼 (序號)，電子交付時以電子郵件寄送。啟用 Vitascene 的步驟：
+
+> 1. 啟動 Vitascene，可以作為獨立程式，也可以從影片剪輯軟體作為外掛程式啟動。
+
+> 2. 在 **說明** 選單中選擇 **啟用...**。
+
+![含有「啟用」命令的「說明」選單](./m/activate-menu.png)
+
+> 3. 輸入啟用碼，然後按一下 **啟用**。
+
+> :exclamation: 啟用時電腦需要連上網際網路。如果失敗，請檢查啟用碼和安全性設定 (例如防火牆)，然後再試一次。
+
+一組啟用碼適用於獨立程式和所有外掛程式，並在一台電腦上有效。若要將 Vitascene 移到另一台電腦，請在您的客戶帳戶中重設啟用 (見下文)，然後在新電腦上用同一組啟用碼啟用 Vitascene。
+
+### <a name="account"></a> prodad.com 客戶帳戶
+
+請在 [www.prodad.com](https://www.prodad.com) 使用購買時的電子郵件地址建立客戶帳戶，並透過確認郵件中的連結確認帳戶。之後您可以在右上角的 **我的帳戶** › **購買紀錄** 中找到：
+
+- 所有已購買的產品及其啟用碼，
+- 每組啟用碼旁的 **重設啟用** 按鈕。這樣啟用碼就會再次可用，例如用於新電腦或重新安裝的電腦。
+
+- 建立並確認帳戶：[https://www.prodad.com/FAQ-115368.html](https://www.prodad.com/FAQ-115368.html)
+- 自行重設啟用：[https://www.prodad.com/FAQ-115367.html](https://www.prodad.com/FAQ-115367.html)
+- 遺失啟用碼：[https://www.prodad.com/FAQ-115196.html](https://www.prodad.com/FAQ-115196.html)
+
+如果您從技術支援收到授權檔，請透過 **說明** › **匯入授權檔 ...** 載入。
+
+<!-- TODO: 檢查 6.0 的啟用對話方塊。 -->
+
+### <a name="demo-mode"></a> 如何辨識試用版
+
+未啟用時，Vitascene 以試用版執行。可以試用所有特效，但影片剪輯軟體中的結果帶有浮水印。您可以透過以下幾點辨識試用版：
+
+- **標題列：** 程式名稱後面顯示 **[ 未註冊 ]**。
+- **資訊視窗：** 在 **說明** › **關於 Vitascene...** 中，授權人姓名的位置顯示 **尚未註冊程式 !**。
+- 預覽和匯出的影片中有 **浮水印**。
+
+啟用後，這些提示會消失。
+
+### <a name="licenses"></a> 授權：Full 與 LE
+
+| | Full | LE |
+|---|---|---|
+| 預設 | 全部 1,972 個 (294 個濾鏡，1,678 個轉場) | 部分 (Vitascene 5：超過 320 個) |
+| 獨立程式與外掛程式 | 是 | 是 |
+| DaVinci Resolve：具有獨立視窗的 Vitascene，預設可調整 | 是 | 否 |
+
+價格和確切內容請見 [產品頁面](https://www.prodad.com/VitaScene-V5-PRO-103685.html)。您購買的授權和啟用碼可在 [客戶帳戶](#account) 中查看。
+
+### <a name="vitascene-ofx"></a> Vitascene 與 Vitascene OFX
+
+除了 Vitascene (Full 和 LE)，還有一個適用於 DaVinci Resolve 和 VEGAS Pro 的獨立產品 **Vitascene OFX**。它需要另外購買和安裝。
+
+| | Vitascene (Full, LE) | Vitascene OFX |
+|---|---|---|
+| 內容 | 一個開啟 Vitascene 視窗的特效，在視窗中選擇並調整預設 | 每個預設都是影片剪輯軟體中獨立的現成特效 (Resolve 中有 51 個群組) |
+| 調整 | 預設可自由調整，支援關鍵影格 | 只有影片剪輯軟體的設定，沒有 Vitascene 視窗 |
+| 獨立程式 | 是 | 否 |
+| 影片剪輯軟體 | [*F*](#F) 章中的全部 | DaVinci Resolve、VEGAS Pro |
+| 產品頁面 | [Vitascene](https://www.prodad.com/VitaScene-V5-PRO-103685.html) | [Vitascene OFX](https://www.prodad.com/Vitascene-OFX-111089.html) |
+
+本手冊介紹的是 Vitascene。Vitascene OFX 的現成特效 (也稱為「Instant-FX」) 不在本手冊範圍內。
 
 
 <div style="page-break-after: always;"></div>
 
-# *p.5* <a name="MainUI"></a> 主介面
+# *p.8* <a name="MainUI"></a> 主介面
 
 Vitascene 從影片剪輯軟體中以獨立視窗開啟。獨立版具有相同的介面。
 
@@ -508,7 +626,7 @@ Vitascene 從影片剪輯軟體中以獨立視窗開啟。獨立版具有相同�
 
 產品資訊：[proDAD for DaVinci Resolve](https://www.prodad.com/Plug-ins-fuer-DaVinci-Resolve-115161.html)
 
-在 Resolve 中使用特效 **Vitascene v6**。按一下 **Edit...** 開啟 Vitascene 視窗，在其中選擇並調整預設。
+在 Resolve 中，Vitascene 的特效名稱是 **Vitascene v6**。它是一個容器：按 **Edit...** 按鈕開啟 Vitascene 視窗，在其中選擇並調整預設。
 
 | | 濾鏡 | 轉場 |
 |---|---|---|
@@ -518,9 +636,9 @@ Vitascene 從影片剪輯軟體中以獨立視窗開啟。獨立版具有相同�
 
 在選擇預設之前，Resolve 會顯示棋盤格圖案。按 <kbd>F12</kbd>，或關閉 Vitascene 視窗並在詢問時選擇 **Yes**，即可返回 Resolve。
 
-> :bulb: **Vitascene Instant-FX:** 通過另一個安裝程式，可以將 Vitascene 另外安裝為現成特效合集。此時每個預設都顯示為單獨的條目，分佈在 51 個分組中，例如 **Vitascene Film Look FX / Film Look**，並帶有後綴「-- Vitascene」。這些特效按原樣應用，沒有 **Edit...** 按鈕。
+> :bulb: **Vitascene OFX 是獨立產品。** 如果您也安裝了它，會在 **Open FX** 中看到另外 51 個名稱以「Vitascene」開頭的群組，例如 **Vitascene Film Look FX / Film Look**。其中每個預設都是帶有「-- Vitascene」字尾的現成特效，沒有 Vitascene 視窗，也沒有 **Edit...**。這些特效不屬於 Vitascene Full 或 LE (參見 [Vitascene 與 Vitascene OFX](#vitascene-ofx))。
 >
-> 如果兩者都已安裝，可調整的 Vitascene 始終位於 **Open FX** › **proDAD** › **Vitascene v6**。以「Vitascene」開頭的分組屬於 Instant-FX。產品資訊：[Vitascene OFX](https://www.prodad.com/Vitascene-OFX-111089.html)
+> 可調整的 Vitascene 一律位於 **Open FX** › **proDAD** › **Vitascene v6**。產品頁面：[Vitascene](https://www.prodad.com/VitaScene-V5-PRO-103685.html)、[Vitascene OFX](https://www.prodad.com/Vitascene-OFX-111089.html)、[proDAD for DaVinci Resolve](https://www.prodad.com/Plug-ins-fuer-DaVinci-Resolve-115161.html)
 
 ## <a name="F.5"></a> *F.5* VEGAS Pro
 
@@ -650,28 +768,3 @@ Vitascene 6 包含 20 個特效包，共 1,972 個預設：294 個濾鏡和 1,67
 | Misc | 31 | 形狀、徑向及其他 |
 | Classics | 24 | 經典轉場 |
 | Stripe | 57 | 條紋、磚塊、回聲、扇形、翻頁、軌跡 |
-
-
-<div style="page-break-after: always;"></div>
-
-## *X.3* <a name="prodad"></a> 關於 proDAD
-
-proDAD 自 1990 年起開發影片特效和影片剪輯軟體，產品包括 Mercalli（防抖）、Heroglyph（字幕）和 Vitascene（光效與畫面特效）。這些產品既可獨立執行，也可作為外掛在眾多影片剪輯軟體中使用。
-
-![proDAD Logo](./m/prodad.png "proDAD Logo")
-
-### <a name="contact"></a> 聯絡方式
-
-- 電子郵件：[support@prodad.com](mailto:support@prodad.com)
-- 電話：+49 (0)7462 9459 0
-- 地址：proDAD GmbH, Gauertstr. 2, 78194 Immendingen, Germany
-- 網站：[www.proDAD.com](https://www.prodad.com)
-- 聯絡表單：[https://www.prodad.com/Contacting-proDAD-29758.html](https://www.prodad.com/Contacting-proDAD-29758.html)
-
-### <a name="copyright"></a> 版權
-
-Copyright proDAD GmbH. 保留所有權利。
-
-安裝即表示您接受安裝程式顯示的許可協議。文中提及的所有產品和品牌均為其各自所有者的商標。本手冊經過精心編寫，但無法完全排除錯誤。保留技術和外觀變更的權利。
-
-proDAD GmbH * Gauertstr. 2 * 78194 Immendingen * Germany * HRB 1077

@@ -134,7 +134,19 @@
       "E": "Progetto",
       "F": "Programma di montaggio",
       "G": "Aiuto"
-    }
+    },
+    "help_menu": [
+      "Guida ...",
+      "A proposito di Vitascene ...",
+      "-",
+      "Attiva...",
+      "Carica file di licenza ...",
+      "-",
+      "Servizio di aggiornamento ...",
+      "Supporto tecnico via email ...",
+      "Apri la homepage di Vitascene ..."
+    ],
+    "help_activate": 3
   },
   "generic": {
     "title": "Programma di montaggio",
