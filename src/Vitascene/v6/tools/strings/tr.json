@@ -1,5 +1,5 @@
 {
-  "_comment": "Texte für die synthetischen Bilder (tr). Vitascene-Oberfläche: Englisch (lokalisierte UI-Texte noch nicht vorhanden).",
+  "_comment": "Texte für die synthetischen Bilder (tr). Vitascene-Oberfläche: Türkisch aus turkish-default/main.genlag (Projekt, 2026-12-18); Filter Presets englisch (epmain-resource ohne Türkisch).",
   "common": {
     "clipA": "Clip A.mp4",
     "clipB": "Clip B.mp4",
@@ -13,33 +13,33 @@
   "ui": {
     "title": "Vitascene",
     "menu": [
-      "File",
-      "Edit",
-      "Effects",
-      "Display",
-      "Extras",
-      "Help"
+      "Dosya",
+      "Düzenle",
+      "Efektler",
+      "Görünüm",
+      "Ekstralar",
+      "Yardım"
     ],
-    "suspend": "Suspend Effect",
-    "back": "back to the editing program",
+    "suspend": "Efekti askıya al",
+    "back": "Kurgu programına dön",
     "zoom": "50%",
     "nav": [
       "Vitascene",
       "Filter Presets",
       "Video A",
-      "Filter",
-      "Color Adjustment",
-      "Preview",
-      "Export",
-      "Settings",
-      "Recently opened projects"
+      "Filtre",
+      "Renk düzeltme",
+      "Önizleme",
+      "Dışa aktar",
+      "Ayarlar",
+      "Son açılan projeler"
     ],
     "nav_tabs": [
-      "Navigation bar",
-      "Tree view"
+      "Yapı",
+      "Ağaç görünümü"
     ],
-    "presets": "Presets",
-    "search": "Search",
+    "presets": "Şablonlar",
+    "search": "Ara",
     "filter_group": "Film Look",
     "filter_presets": [
       "Ingrid #379",
@@ -67,24 +67,24 @@
       "Rays #471",
       "Rays #475"
     ],
-    "specialisation": "Specialisation",
+    "specialisation": "Özelleştirme",
     "sliders": [
       [
-        "Gamma",
+        "Gama",
         "-100%",
         "0%",
         "100%",
         "-11 %"
       ],
       [
-        "Contrast",
+        "Kontrast",
         "-100%",
         "0%",
         "100%",
         "10 %"
       ],
       [
-        "Warm/Cool",
+        "Sıcak/Soğuk",
         "-100%",
         "0%",
         "100%",
@@ -93,21 +93,21 @@
     ],
     "rays_sliders": [
       [
-        "Intensity",
+        "Yoğunluk",
         "0%",
         "50%",
         "100%",
         "20 %"
       ],
       [
-        "Length",
+        "Uzanım",
         "0%",
         "50%",
         "100%",
         "35 %"
       ],
       [
-        "Gamma",
+        "Gama",
         "-100%",
         "0%",
         "100%",
@@ -124,7 +124,7 @@
     "status": "PLAY   1,46 s",
     "preset_label": "Ön ayar: \"{}\"",
     "playline": "Play: 1,43 (46 fps) 0,0 - 2,0",
-    "keyframes": "Keyframes",
+    "keyframes": "Anahtar kareler",
     "splash_sub": "Video düzenleme programınız için ışık ve görüntü efektleri",
     "letters": {
       "A": "Gezinme",
@@ -134,7 +134,19 @@
       "E": "Proje",
       "F": "Düzenleme programı",
       "G": "Yardım"
-    }
+    },
+    "help_menu": [
+      "Kılavuz ...",
+      "Hakkında ...",
+      "-",
+      "Etkinleştir...",
+      "Lisans dosyası yükle ...",
+      "-",
+      "Servis güncellemesi ...",
+      "Sorun olursa e-posta gönder ...",
+      "Vitascene ana sayfasını aç ..."
+    ],
+    "help_activate": 3
   },
   "generic": {
     "title": "Video düzenleme programı",
@@ -166,6 +178,60 @@
       ],
       "buttons": [
         "Düzenle ..."
+      ]
+    }
+  },
+  "premiere_presets": {
+    "panel": "Effects",
+    "favorites": "Favorites",
+    "presets": "Presets",
+    "filter_folder": "Filters",
+    "transition_folder": "Transitions",
+    "lumetri": "Lumetri Presets",
+    "video_effects": "Video Effects",
+    "video_transitions": "Video Transitions",
+    "filter": {
+      "groups": [
+        "Film Look",
+        "Film Look - Extrem",
+        "Film Look - Tint",
+        "Old Film",
+        "Defocus + Bokeh",
+        "Blur",
+        "Rays"
+      ],
+      "selected": "Film Look",
+      "items": [
+        "Ingrid #379",
+        "Basic #324",
+        "Visage #171",
+        "Cool #170",
+        "Warm #232",
+        "Floor #120",
+        "Pink #235",
+        "Bleach #175"
+      ]
+    },
+    "transition": {
+      "groups": [
+        "Shape Wipes",
+        "Classic Effects",
+        "Seamless Transitions",
+        "Glitch Transitions",
+        "Spectral Wipes",
+        "Ripples",
+        "Glow Wipes"
+      ],
+      "selected": "Glow Wipes",
+      "items": [
+        "Glow Star Wipe #02",
+        "Glow Wipe #01",
+        "Glow Center Sweep #04",
+        "Glow High Star #38",
+        "Glow Ripple Wipe #07",
+        "Glow Cloud Wipe #10",
+        "Glow Stretch Dissolve #11",
+        "Glow Blinds Wipe #15"
       ]
     }
   }

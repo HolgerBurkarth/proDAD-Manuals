@@ -134,7 +134,19 @@
       "E": "Projet",
       "F": "Logiciel de montage",
       "G": "Aide"
-    }
+    },
+    "help_menu": [
+      "Manuel ...",
+      "À propos de Vitascene ...",
+      "-",
+      "Activer...",
+      "Chargement du fichier de licence ...",
+      "-",
+      "Mise à jour ...",
+      "Si un problème survient, envoyez-nous un E-mail...",
+      "Ouvrir la page d'accueil Vitascene ..."
+    ],
+    "help_activate": 3
   },
   "generic": {
     "title": "Logiciel de montage",
@@ -166,6 +178,60 @@
       ],
       "buttons": [
         "Modifier ..."
+      ]
+    }
+  },
+  "premiere_presets": {
+    "panel": "Effets",
+    "favorites": "Favoris",
+    "presets": "Préconfigurations",
+    "filter_folder": "Filtres",
+    "transition_folder": "Transitions",
+    "lumetri": "Préconfigurations Lumetri",
+    "video_effects": "Effets vidéo",
+    "video_transitions": "Transitions vidéo",
+    "filter": {
+      "groups": [
+        "Rendu cinématographique",
+        "Rendu cinématographique - extrême",
+        "Couleur/Teinte",
+        "Film ancien",
+        "Défocalisation + Bokeh",
+        "Flou",
+        "Radiance"
+      ],
+      "selected": "Rendu cinématographique",
+      "items": [
+        "Ingrid #379",
+        "Basic #324",
+        "Visage #171",
+        "Cool #170",
+        "Warm #232",
+        "Floor #120",
+        "Pink #235",
+        "Bleach #175"
+      ]
+    },
+    "transition": {
+      "groups": [
+        "Shape Wipes",
+        "Effets classiques",
+        "Transitions en douceur",
+        "Glitch Transitions",
+        "Spectral Wipes",
+        "Ripples",
+        "Glow Wipes"
+      ],
+      "selected": "Glow Wipes",
+      "items": [
+        "Glow Star Wipe #02",
+        "Glow Wipe #01",
+        "Glow Center Sweep #04",
+        "Glow High Star #38",
+        "Glow Ripple Wipe #07",
+        "Glow Cloud Wipe #10",
+        "Glow Stretch Dissolve #11",
+        "Glow Blinds Wipe #15"
       ]
     }
   }

@@ -1,7 +1,7 @@
 <!-- title: Vitascene 6 -->
 <!-- author: Holger Burkarth -->
 <!-- version: 6.0 -->
-<!-- date: 2026-12-17 -->
+<!-- date: 2026-12-18 -->
 
 <!-- 
 Ignore Spelling: proDAD Immendingen Gauertstr Holger Burkarth lightgray kbd Vitascene Keyframe Keyframes Timeline Overscan Bokeh Seamless Glitch Spectral Ripples OFX Resolve Filmora EDIUS NLE CUDA OpenCL Direct3D
@@ -46,23 +46,36 @@ Images: generated synthetically with ../tools (strings/ja.json).
 
 ![](./m/splash.png "proDAD Vitascene 6 のスタート画面")
 
-Vitascene は、ビデオ編集ソフト用の光と映像のエフェクト集です。Vitascene はクリップに **フィルター** として、または 2 つのクリップの間に **トランジション** として適用します。約 2,000 種類のプリセットが用意されています。フィルムルック、ぼかし、光線から、テキストやロゴ用のエフェクト、数百種類のトランジションまで揃っています。
+Vitascene は、光と映像のエフェクトのためのソフトウェアです。単体のプログラムとして、また Adobe Premiere Pro、DaVinci Resolve、EDIUS、MAGIX、VEGAS Pro など多くのビデオ編集ソフトのプラグインとして動作します。Vitascene はクリップに **フィルター** として、または 2 つのクリップの間に **トランジション** として適用します。
 
-使い方は簡単です。プリセットを選び、必要に応じて調整すれば完成です。さらに凝りたい場合は、いくつかのスライダーでエフェクトを変更したり、キーフレームで時間とともに変化させたりできます。
+約 2,000 種類のプリセットが用意されています。フィルムルック、ぼかしとボケ、光線とハイライト、アルファチャンネル付きのテキストやグラフィック用のエフェクト、そしてワイプ、ズーム、ディストーションから 300 種類以上のグリッチエフェクトまで、数百種類のトランジションがあります。明るさ、コントラスト、色を調整し、キーフレームで時間とともに変化させることができます。Vitascene はグラフィックカードで処理し、最大 8K の高解像度でもプレビューをリアルタイムで表示します。
 
-> このドキュメントは Holger Burkarth が AI を活用して作成しました。
+使い方は簡単です。プリセットを選び、必要に応じて調整すれば完成です。
 
-> :bulb: このバージョンでは、ビデオ編集ソフトの画面上の名称を英語で記載しています。
+製品ページ: [https://www.prodad.com/VitaScene-V5-PRO-103685.html](https://www.prodad.com/VitaScene-V5-PRO-103685.html)
+
+<!-- TODO: Vitascene 6 の製品ページができたらリンクを変更する。導入文は V5 PRO ページに基づく (2026-12-18 時点)。 -->
+
+---
+
+**ソフトウェア開発者:** Holger Burkarth<br>
+**マニュアル著者:** Holger Burkarth。このドキュメントは AI を活用して作成しました。<br>
+**Holger Burkarth のオンライン情報:** GitHub [https://github.com/HolgerBurkarth](https://github.com/HolgerBurkarth)
+
+<!-- TODO: Holger の LinkedIn リンクを追加する。 -->
 
 
 <div style="page-break-after: always;"></div>
 
 ## *p.1* <a name="table-of-content"></a> 目次
 
-+ [*p.2* Vitascene 6 の新機能](#new-features)
-+ [*p.3* 動作環境](#system-requirements)
-+ [*p.4* インストールとアクティベーション](#activation)
-+ [*p.5* メイン画面](#MainUI)
++ [*p.2* proDAD について](#prodad)
++ [*p.3* お問い合わせと法的情報](#contact)
++ [*p.4* Vitascene 6 の新機能](#new-features)
++ [*p.5* 動作環境](#system-requirements)
++ [*p.6* インストール](#installation)
++ [*p.7* アクティベーションとライセンス](#activation)
++ [*p.8* メイン画面](#MainUI)
 + [*W* ワークショップ](#workshops)
 + [*A* ナビゲーション](#A)
 + [*B* エフェクトの調整](#B)
@@ -73,24 +86,67 @@ Vitascene は、ビデオ編集ソフト用の光と映像のエフェクト集�
 + [*G* ヘルプ、情報、アップデート](#G)
 + [*X.1* ショートカットキー](#short-cuts)
 + [*X.2* エフェクトパック](#effect-packs)
-+ [*X.3* proDAD について、お問い合わせ、著作権](#prodad)
 
 
 <div style="page-break-after: always;"></div>
 
-## *p.2* <a name="new-features"></a> Vitascene 6 の新機能
+## *p.2* <a name="prodad"></a> proDAD について
+
+![proDAD Logo](./m/prodad.png "proDAD Logo")
+
+proDAD は、高品質なビデオおよび画像編集ソフトウェアの開発・販売を専門とするドイツの企業です。1990 年の創業以来、ビデオ編集向けの革新的なソリューションを提供する企業としての地位を確立しています。
+
+proDAD は、デジタル画像・ビデオ技術の経験と自社のソフトウェア開発を組み合わせています。製品は、ビデオや画像を最適化、編集、デザインするためのツールを提供します。エフェクト、フィルター、手ぶれ補正などです。操作が簡単で、高いパフォーマンスと優れた品質を備え、初心者からプロまで幅広く利用できます。
+
+重点分野のひとつはビデオの手ぶれ補正です。proDAD は、揺れを効果的に抑え、安定したプロ品質の映像を実現する複数の特許技術を開発しました。この技術は、映画、テレビ、スポーツの分野で多くのプロに使われています。
+
+proDAD は主要なビデオ編集ソフトメーカーと緊密に協力しています。製品は単体のプログラムとして提供されるほか、既存のビデオ編集ソフトにプラグインとしてシームレスに組み込むこともできます。世界中のビデオエディター、映像制作者、YouTuber などのクリエイターが、印象的なビデオを制作するために使用しています。
+
+
+<div style="page-break-after: always;"></div>
+
+## *p.3* <a name="contact"></a> お問い合わせと法的情報
+
+### お問い合わせ情報
+
+proDAD では、プログラムに関するご質問にお答えします。
+
+- **メール:** [support@prodad.com](mailto:support@prodad.com)
+- **電話:** +49 (0)7462 9459 0
+- **郵送先:** proDAD GmbH, Gauertstr. 2, 78194 Immendingen, Germany
+- **ホームページ:** [www.proDAD.com](https://www.prodad.com)
+- **お問い合わせフォーム:** [https://www.prodad.com/Contacting-proDAD-29758.html](https://www.prodad.com/Contacting-proDAD-29758.html)
+
+### <a name="copyright"></a> ライセンスおよび著作権情報
+
+**Vitascene** は、proDAD GmbH が開発・販売するプロプライエタリソフトウェア製品です。Copyright © 2027 proDAD GmbH. All rights reserved. ソフトウェアの使用は proDAD GmbH のライセンス条件に従います。記載されているすべての製品名およびブランドは、それぞれの所有者の商標です。
+
+### ライセンス契約
+
+- **インストール:** ソフトウェアをインストールすることにより、著作権条項、ライセンス契約、およびライセンス手続きに同意したものとみなされます。
+- **使用:** proDAD GmbH は、本製品をその意図された目的で 1 台のコンピューター上で使用する権利を付与します。
+- **責任:** いかなる請求に対する責任の範囲も、製品の交換または購入価格に限定されます。proDAD GmbH およびそのライセンサーは、本製品を使用できないことから生じる損害について責任を負いません。
+- **ドキュメント:** マニュアルは細心の注意を払って作成されていますが、proDAD は誤った記述や情報の結果について責任を負いません。技術的および外観上の変更を行う場合があります。
+
+proDAD GmbH * Gauertstr. 2 * 78194 Immendingen * Germany * HRB 1077
+
+
+<div style="page-break-after: always;"></div>
+
+## *p.4* <a name="new-features"></a> Vitascene 6 の新機能
 
 Vitascene 5 からの変更点は、主に内部の仕組みにあります。
 
 - **グラフィックカードでより高速に:** Vitascene は Direct3D 11 で演算するようになりました。ビデオ編集ソフトが対応している場合、映像をグラフィックカード上で直接受け渡します (例: Adobe Premiere Pro の CUDA、DaVinci Resolve の OpenCL または CUDA)。これによりプレビューと書き出しが大幅に速くなります。
 - **より高い色深度:** Premiere Pro、DaVinci Resolve、VEGAS Pro では、32 ビット浮動小数点でも映像を処理します。
 - **新しいビデオ編集ソフト:** Wondershare Filmora と、主要ソフトの最新バージョンにも対応しました ([*F* ビデオ編集ソフトでの Vitascene](#F) を参照)。
+- **Premiere Pro で直接使えるプリセット:** 1,972 種類すべてのプリセットが、Premiere Pro の エフェクト パネルの **プリセット** › **Vitascene** に、それぞれプレビュー画像付きで用意されています ([*F.1.1*](#F.1.1) を参照)。
 - **新しい画面:** 落ち着いたダークデザイン、新しいアイコン、プリセット検索。
 
 <!-- TODO: Prüfen, ob die neue Oberfläche in 6.0 erscheint. -->
 
 
-## *p.3* <a name="system-requirements"></a> 動作環境
+## *p.5* <a name="system-requirements"></a> 動作環境
 
 - Windows 10 または 11 (64 ビット)
 - Direct3D 11 対応グラフィックカード
@@ -98,22 +154,85 @@ Vitascene 5 からの変更点は、主に内部の仕組みにあります。
 
 最新情報は製品ページをご覧ください: [Vitascene](https://www.prodad.com/VitaScene-V5-PRO-103685.html)
 
-<!-- TODO: Link auf die Produktseite von Vitascene 6 umstellen. -->
+## *p.6* <a name="installation"></a> インストール
 
+セットアップは Vitascene をインストールし、見つかったすべてのビデオ編集ソフトにプラグインを設定します。その後、ビデオ編集ソフトを再起動すると、Vitascene のエフェクトが認識されます。
 
-## *p.4* <a name="activation"></a> インストールとアクティベーション
-
-セットアップは Vitascene をインストールし、検出されたすべてのビデオ編集ソフトにプラグインを設定します。その後、ビデオ編集ソフトを再起動すると Vitascene のエフェクトが表示されます。
-
-- 体験版: [https://www.prodad.com/Demoversion-29812.html](https://www.prodad.com/Demoversion-29812.html)
+- デモ版: [https://www.prodad.com/Demoversion-29812.html](https://www.prodad.com/Demoversion-29812.html)
 - 旧バージョンからのアップグレード: [https://www.prodad.com/Upgrade-30688.html](https://www.prodad.com/Upgrade-30688.html)
 
-ライセンスがない場合、Vitascene は体験モードで動作します。すべてのエフェクトを試せますが、結果にはウォーターマークが入ります。ロックを解除するには、**ヘルプ** メニューの **アクティベート...** または **ライセンス ファイルをインポート** を選びます ([*G*](#G) を参照)。
+
+## *p.7* <a name="activation"></a> アクティベーションとライセンス
+
+### <a name="activation-steps"></a> Vitascene のアクティベーション
+
+購入後、アクティベーションコード (シリアル番号) が届きます。電子配送の場合はメールで届きます。Vitascene のロックを解除する手順:
+
+> 1. Vitascene を、単体のプログラムとして、またはビデオ編集ソフトからプラグインとして起動します。
+
+> 2. **ヘルプ** メニューで **アクティベート...** を選びます。
+
+![アクティベート コマンドのあるヘルプ メニュー](./m/activate-menu.png)
+
+> 3. アクティベーションコードを入力し、**アクティベート** をクリックします。
+
+> :exclamation: アクティベーションにはインターネット接続が必要です。失敗した場合は、コードとセキュリティ設定 (ファイアウォールなど) を確認して、もう一度試してください。
+
+1 つのアクティベーションコードで、単体のプログラムとすべてのプラグインが使えます。コードは 1 台のコンピューターで有効です。Vitascene を別のコンピューターに移す場合は、カスタマーアカウントでアクティベーションをリセットし (下記参照)、新しいコンピューターで同じコードを使ってアクティベートします。
+
+### <a name="account"></a> prodad.com のカスタマーアカウント
+
+[www.prodad.com](https://www.prodad.com) で、購入時と同じメールアドレスを使ってカスタマーアカウントを作成します。確認メールのリンクからアカウントを確認してください。その後、右上の **マイアカウント** › **購入履歴** に次の項目が表示されます。
+
+- 購入したすべての製品とそのアクティベーションコード
+- 各コードの横にある **アクティベーションをリセット** ボタン。これでコードが再び使えるようになります。新しいコンピューターや再セットアップしたコンピューターに使います。
+
+- アカウントの作成と確認: [https://www.prodad.com/FAQ-115368.html](https://www.prodad.com/FAQ-115368.html)
+- アクティベーションを自分でリセット: [https://www.prodad.com/FAQ-115367.html](https://www.prodad.com/FAQ-115367.html)
+- コードを紛失した場合: [https://www.prodad.com/FAQ-115196.html](https://www.prodad.com/FAQ-115196.html)
+
+サポートからライセンスファイルを受け取った場合は、**ヘルプ** › **ライセンス ファイルをインポート** で読み込みます。
+
+<!-- TODO: 6.0 のアクティベーション画面を確認する。 -->
+
+### <a name="demo-mode"></a> デモ版の見分け方
+
+アクティベーションしていない場合、Vitascene はデモ版として動作します。すべてのエフェクトを試せますが、ビデオ編集ソフトでの結果にはウォーターマークが入ります。デモ版は次の点で見分けられます。
+
+- **タイトルバー:** プログラム名の後に **[ 未登録 ]** と表示されます。
+- **情報ウィンドウ:** **ヘルプ** › **バージョン情報** に、ライセンス所有者の名前の代わりに **プログラムがまだ登録されていません!** と表示されます。
+- プレビューと書き出したビデオに **ウォーターマーク** が入ります。
+
+アクティベーション後、これらの表示は消えます。
+
+### <a name="licenses"></a> ライセンス: Full と LE
+
+| | Full | LE |
+|---|---|---|
+| プリセット | 全 1,972 種類 (フィルター 294、トランジション 1,678) | 一部 (Vitascene 5: 320 種類以上) |
+| 単体のプログラムとプラグイン | あり | あり |
+| DaVinci Resolve: 専用ウィンドウ付きの Vitascene、プリセットを調整可能 | あり | なし |
+
+価格と正確な内容は [製品ページ](https://www.prodad.com/VitaScene-V5-PRO-103685.html) をご覧ください。購入したライセンスとコードは [カスタマーアカウント](#account) で確認できます。
+
+### <a name="vitascene-ofx"></a> Vitascene と Vitascene OFX
+
+Vitascene (Full と LE) とは別に、DaVinci Resolve と VEGAS Pro 向けの独立した製品 **Vitascene OFX** があります。別途購入してインストールします。
+
+| | Vitascene (Full, LE) | Vitascene OFX |
+|---|---|---|
+| 内容 | Vitascene ウィンドウを開く 1 つのエフェクト。そこでプリセットを選んで調整します | すべてのプリセットが、ビデオ編集ソフト内の個別の完成エフェクト (Resolve では 51 グループ) |
+| 調整 | プリセットを自由に調整可能、キーフレーム対応 | ビデオ編集ソフトの設定のみ、Vitascene ウィンドウなし |
+| 単体のプログラム | あり | なし |
+| ビデオ編集ソフト | [*F*](#F) 章のすべて | DaVinci Resolve、VEGAS Pro |
+| 製品ページ | [Vitascene](https://www.prodad.com/VitaScene-V5-PRO-103685.html) | [Vitascene OFX](https://www.prodad.com/Vitascene-OFX-111089.html) |
+
+このマニュアルは Vitascene について説明しています。Vitascene OFX の完成エフェクト (「Instant-FX」とも呼ばれます) は含まれません。
 
 
 <div style="page-break-after: always;"></div>
 
-# *p.5* <a name="MainUI"></a> メイン画面
+# *p.8* <a name="MainUI"></a> メイン画面
 
 Vitascene はビデオ編集ソフトから専用のウィンドウで開きます。スタンドアロン版も同じ画面です。
 
@@ -143,6 +262,8 @@ Vitascene はビデオ編集ソフトから専用のウィンドウで開きま�
 クリップに Vitascene フィルターを適用する手順です。例として Adobe Premiere Pro を使います。ほかのソフトでは、[*F*](#F) 章に記載の場所に項目があります。
 
 > :exclamation: ワークショップでは Vitascene のウィンドウを使います。DaVinci Resolve ではエフェクト **Vitascene v6** を使ってください ([*F.4*](#F.4) を参照)。Wondershare Filmora ではプリセットをソフト上で直接選び、それ以上の調整はしません ([*F.6*](#F.6) を参照)。
+
+> :bulb: Premiere Pro ではさらに早く使えます。**プリセット** › **Vitascene** からプリセットを直接クリップにドラッグしてください ([*F.1.1*](#F.1.1) を参照)。
 
 > 1. ビデオエフェクト (**proDAD** フォルダー) からエフェクト **Vitascene** をタイムライン上のクリップにドラッグします。
 
@@ -435,6 +556,7 @@ Vitascene はどのビデオ編集ソフトでも同じ流れで使います。
 以下の各節で、それぞれの項目の場所を説明します。
 
 + [*F.1* Adobe Premiere Pro](#F.1)
+  + [*F.1.1* エフェクト パネルのプリセット](#F.1.1)
 + [*F.2* Grass Valley EDIUS](#F.2)
 + [*F.3* MAGIX Video Pro X と Video deluxe](#F.3)
 + [*F.4* DaVinci Resolve](#F.4)
@@ -468,15 +590,45 @@ Vitascene はどのビデオ編集ソフトでも同じ流れで使います。
 <!-- TODO: Menünamen der Hosts in der jeweiligen Sprache prüfen (derzeit Englisch). -->
 
 
+<div style="page-break-after: always;"></div>
+
 ## <a name="F.1"></a> *F.1* Adobe Premiere Pro
 
 製品情報: [Adobe 用 proDAD](https://www.prodad.com/Plug-ins-fuer-Adobe-115160.html)
 
+### <a name="F.1.1"></a> *F.1.1* エフェクト パネルのプリセット
+
+Premiere Pro では、すべての Vitascene プリセットが **エフェクト** パネルの **プリセット** › **Vitascene** に、それぞれプレビュー画像付きで表示されます。プリセットの効果をすぐに確認でき、ドラッグ 1 回でクリップに適用できます。Vitascene ウィンドウを開く必要はありません。
+
+**フィルタープリセット**
+
+![](./m/f-premiere-presets-filter.png "Premiere Pro のフィルタープリセット")
+
+1. **エフェクト** パネルで **プリセット** › **Vitascene** フォルダーを開きます。
+2. **フィルター** の下のグループを開きます (例: **フィルム ルック**)。
+3. プリセットをクリップにドラッグします。
+
+<div style="page-break-after: always;"></div>
+
+**トランジションプリセット**
+
+![](./m/f-premiere-presets-transition.png "Premiere Pro のトランジションプリセット")
+
+1. **エフェクト** パネルで **プリセット** › **Vitascene** フォルダーを開きます。
+2. **トランジション** の下のグループを開きます (例: **グロー ワイプ**)。
+3. プリセットを 2 つのクリップの間の編集点にドラッグします。
+
+フォルダーは Vitascene ウィンドウのグループに対応しています。フィルタープリセットはエフェクト **Vitascene** を、トランジションプリセットはトランジション **Vitascene Transition** を追加します。トランジションでは、グループとプリセットを **エフェクトコントロール** で直接切り替えることもできます。その後 Vitascene ウィンドウを開くと ([*F.1.2*](#F.1.2) を参照)、選んだプリセットがすでに選択された状態になっていて、そのまま調整できます。
+
+> :bulb: **エフェクト** パネル上部の検索フィールドで、プリセットを名前から探すこともできます (例: 「Glow Wipe」)。
+
+### <a name="F.1.2"></a> *F.1.2* Vitascene エフェクトの適用と表示
+
 | | フィルター | トランジション |
 |---|---|---|
-| 場所 | **Effects** › **Video Effects** › **proDAD** | **Effects** › **Video Transitions** › **proDAD** |
+| 場所 | **エフェクト** › **ビデオエフェクト** › **proDAD** | **エフェクト** › **ビデオトランジション** › **proDAD** |
 | 適用 | クリップにドラッグ | 2 つのクリップの間にドラッグ |
-| 開く | **Effect Controls** › Vitascene › **Setup** | トランジションをクリック › **Effect Controls** › **Custom** |
+| 開く | **エフェクトコントロール** › Vitascene › **設定** | トランジションをクリック › **エフェクトコントロール** › **カスタム** |
 
 
 ## <a name="F.2"></a> *F.2* Grass Valley EDIUS
@@ -508,7 +660,7 @@ Vitascene での変更は、EDIUS のプレビューにもすぐ反映されま�
 
 製品情報: [DaVinci Resolve 用 proDAD](https://www.prodad.com/Plug-ins-fuer-DaVinci-Resolve-115161.html)
 
-Resolve ではエフェクト **Vitascene v6** を使います。**Edit...** で Vitascene のウィンドウが開き、そこでプリセットを選んで調整します。
+Resolve では、Vitascene のエフェクトの名前は **Vitascene v6** です。これはコンテナーです。**Edit...** ボタンで Vitascene ウィンドウを開き、そこでプリセットを選んで調整します。
 
 | | フィルター | トランジション |
 |---|---|---|
@@ -518,9 +670,9 @@ Resolve ではエフェクト **Vitascene v6** を使います。**Edit...** で
 
 プリセットを選ぶまで、Resolve にはチェッカー模様が表示されます。Resolve に戻るには、<kbd>F12</kbd> を押すか、Vitascene のウィンドウを閉じて確認メッセージに **Yes** と答えます。
 
-> :bulb: **Vitascene Instant-FX:** 別のセットアップで、Vitascene を既製エフェクト集として追加インストールできます。その場合、各プリセットは **Vitascene Film Look FX / Film Look** のような 51 のグループに分かれ、「-- Vitascene」の付いた個別の項目として表示されます。これらのエフェクトはそのまま適用するもので、**Edit...** ボタンはありません。
+> :bulb: **Vitascene OFX は独立した製品です。** これもインストールしている場合、**Open FX** に名前が「Vitascene」で始まるグループが 51 個追加されます (例: **Vitascene Film Look FX / Film Look**)。その中では、各プリセットが「-- Vitascene」の付いた完成エフェクトで、Vitascene ウィンドウも **Edit...** もありません。これらのエフェクトは Vitascene Full や LE には含まれません ([Vitascene と Vitascene OFX](#vitascene-ofx) を参照)。
 >
-> 両方をインストールしている場合も、調整可能な Vitascene は常に **Open FX** › **proDAD** › **Vitascene v6** にあります。「Vitascene」で始まるグループは Instant-FX のものです。製品情報: [Vitascene OFX](https://www.prodad.com/Vitascene-OFX-111089.html)
+> 調整可能な Vitascene は、常に **Open FX** › **proDAD** › **Vitascene v6** にあります。製品ページ: [Vitascene](https://www.prodad.com/VitaScene-V5-PRO-103685.html)、[Vitascene OFX](https://www.prodad.com/Vitascene-OFX-111089.html)、[DaVinci Resolve 用 proDAD](https://www.prodad.com/Plug-ins-fuer-DaVinci-Resolve-115161.html)
 
 ## <a name="F.5"></a> *F.5* VEGAS Pro
 
@@ -650,28 +802,3 @@ Vitascene 6 には、20 のエフェクトパックに 1,972 のプリセット 
 | Misc | 31 | 図形、放射状、その他 |
 | Classics | 24 | 定番のトランジション |
 | Stripe | 57 | ストライプ、レンガ、エコー、扇、ページめくり、軌跡 |
-
-
-<div style="page-break-after: always;"></div>
-
-## *X.3* <a name="prodad"></a> proDAD について
-
-proDAD は 1990 年から、映像エフェクトとビデオ編集のソフトウェアを開発しています。主な製品は Mercalli (手ぶれ補正)、Heroglyph (タイトル)、Vitascene (光と映像のエフェクト) です。製品はスタンドアロンでも、多くのビデオ編集ソフトのプラグインとしても動作します。
-
-![proDAD Logo](./m/prodad.png "proDAD Logo")
-
-### <a name="contact"></a> お問い合わせ
-
-- メール: [support@prodad.com](mailto:support@prodad.com)
-- 電話: +49 (0)7462 9459 0
-- 住所: proDAD GmbH, Gauertstr. 2, 78194 Immendingen, Germany
-- Web サイト: [www.proDAD.com](https://www.prodad.com)
-- お問い合わせフォーム: [https://www.prodad.com/Contacting-proDAD-29758.html](https://www.prodad.com/Contacting-proDAD-29758.html)
-
-### <a name="copyright"></a> 著作権
-
-Copyright proDAD GmbH. All rights reserved.
-
-インストールすることにより、セットアップで表示される使用許諾契約に同意したものとみなされます。記載されているすべての製品名およびブランド名は、各所有者の商標です。本マニュアルは細心の注意を払って作成していますが、誤りが完全にないことを保証するものではありません。技術的および外観上の変更を予告なく行う場合があります。
-
-proDAD GmbH * Gauertstr. 2 * 78194 Immendingen * Germany * HRB 1077

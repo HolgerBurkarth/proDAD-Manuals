@@ -134,7 +134,19 @@
       "E": "プロジェクト",
       "F": "編集ソフト",
       "G": "ヘルプ"
-    }
+    },
+    "help_menu": [
+      "マニュアル ...",
+      "バージョン情報",
+      "-",
+      "アクティベート...",
+      "ライセンス ファイルをインポート",
+      "-",
+      "サービスのアップデート",
+      "問題が発生した場合は、電子メールでお問い合わせください ...",
+      "Vitascene ホームページを開く..."
+    ],
+    "help_activate": 3
   },
   "generic": {
     "title": "編集ソフト",
@@ -166,6 +178,60 @@
       ],
       "buttons": [
         "編集 ..."
+      ]
+    }
+  },
+  "premiere_presets": {
+    "panel": "エフェクト",
+    "favorites": "お気に入り",
+    "presets": "プリセット",
+    "filter_folder": "フィルター",
+    "transition_folder": "トランジション",
+    "lumetri": "Lumetri プリセット",
+    "video_effects": "ビデオエフェクト",
+    "video_transitions": "ビデオトランジション",
+    "filter": {
+      "groups": [
+        "フィルム ルック",
+        "フィルム ルック – エクストリーム",
+        "フィルム ルック – ティント",
+        "古いフィルム",
+        "ピンボケ + ボケ",
+        "ぼかし",
+        "光線"
+      ],
+      "selected": "フィルム ルック",
+      "items": [
+        "Ingrid #379",
+        "Basic #324",
+        "Visage #171",
+        "Cool #170",
+        "Warm #232",
+        "Floor #120",
+        "Pink #235",
+        "Bleach #175"
+      ]
+    },
+    "transition": {
+      "groups": [
+        "形状ワイプ",
+        "クラシック効果",
+        "シームレスなトランジション",
+        "Glitch Transitions",
+        "Spectral Wipes",
+        "波紋",
+        "グロー ワイプ"
+      ],
+      "selected": "グロー ワイプ",
+      "items": [
+        "Glow Star Wipe #02",
+        "Glow Wipe #01",
+        "Glow Center Sweep #04",
+        "Glow High Star #38",
+        "Glow Ripple Wipe #07",
+        "Glow Cloud Wipe #10",
+        "Glow Stretch Dissolve #11",
+        "Glow Blinds Wipe #15"
       ]
     }
   }

@@ -1,7 +1,7 @@
 <!-- title: Vitascene 6 -->
 <!-- author: Holger Burkarth -->
 <!-- version: 6.0 -->
-<!-- date: 2026-12-17 -->
+<!-- date: 2026-12-18 -->
 
 <!-- 
 Ignore Spelling: proDAD Immendingen Gauertstr Holger Burkarth lightgray kbd Vitascene Keyframe Keyframes Timeline Overscan Bokeh Seamless Glitch Spectral Ripples OFX Resolve Filmora EDIUS NLE CUDA OpenCL Direct3D
@@ -46,23 +46,36 @@ Images: generated synthetically with ../tools (strings/es.json).
 
 ![](./m/splash.png "Pantalla de inicio de proDAD Vitascene 6")
 
-Vitascene es una colección de efectos de luz e imagen para su programa de edición. Vitascene se aplica como **filtro** a un clip o como **transición** entre dos clips. Hay casi 2.000 presets listos para usar: desde looks de cine, desenfoque y rayos de luz hasta efectos para textos y logotipos y cientos de transiciones.
+Vitascene es un software de efectos de luz y de vídeo. Funciona como programa independiente y como plugin en muchos programas de edición, por ejemplo Adobe Premiere Pro, DaVinci Resolve, EDIUS, MAGIX y VEGAS Pro. Vitascene se aplica como **filtro** a un clip o como **transición** entre dos clips.
 
-El manejo es sencillo: elegir un preset, ajustarlo si hace falta y listo. Si quiere ir más allá, modifique los efectos con unos pocos controles o anímelos en el tiempo con fotogramas clave.
+Hay casi 2.000 presets listos para usar: looks de cine, desenfoque y bokeh, rayos de luz y destellos, efectos para textos y gráficos con canal alfa y cientos de transiciones, desde cortinillas, zooms y distorsiones hasta más de 300 efectos glitch. El brillo, el contraste y el color se pueden ajustar y controlar en el tiempo con fotogramas clave. Vitascene calcula en la tarjeta gráfica y muestra la vista previa en tiempo real, incluso en altas resoluciones de hasta 8K.
 
-> Esta documentación ha sido escrita por Holger Burkarth con ayuda de IA.
+El manejo es sencillo: elegir un preset, ajustarlo si hace falta y listo.
 
-> :bulb: En esta versión, los nombres de la interfaz de los programas de edición aparecen en inglés.
+Página del producto: [https://www.prodad.com/VitaScene-V5-PRO-103685.html](https://www.prodad.com/VitaScene-V5-PRO-103685.html)
+
+<!-- TODO: Cambiar el enlace a la página de Vitascene 6 cuando exista. Introducción basada en la página V5 PRO (estado 18/12/2026). -->
+
+---
+
+**Desarrollador del software:** Holger Burkarth<br>
+**Autor del manual:** Holger Burkarth. Esta documentación se ha escrito con ayuda de IA.<br>
+**Holger Burkarth en la red:** GitHub [https://github.com/HolgerBurkarth](https://github.com/HolgerBurkarth)
+
+<!-- TODO: Añadir el enlace de LinkedIn de Holger. -->
 
 
 <div style="page-break-after: always;"></div>
 
 ## *p.1* <a name="table-of-content"></a> Índice
 
-+ [*p.2* Novedades de Vitascene 6](#new-features)
-+ [*p.3* Requisitos del sistema](#system-requirements)
-+ [*p.4* Instalación y activación](#activation)
-+ [*p.5* Interfaz principal](#MainUI)
++ [*p.2* Acerca de proDAD](#prodad)
++ [*p.3* Contacto y aviso legal](#contact)
++ [*p.4* Novedades de Vitascene 6](#new-features)
++ [*p.5* Requisitos del sistema](#system-requirements)
++ [*p.6* Instalación](#installation)
++ [*p.7* Activación y licencias](#activation)
++ [*p.8* Interfaz principal](#MainUI)
 + [*W* Talleres](#workshops)
 + [*A* Navegación](#A)
 + [*B* Ajustar el efecto](#B)
@@ -73,24 +86,67 @@ El manejo es sencillo: elegir un preset, ajustarlo si hace falta y listo. Si qui
 + [*G* Ayuda, información, actualizaciones](#G)
 + [*X.1* Atajos de teclado](#short-cuts)
 + [*X.2* Paquetes de efectos](#effect-packs)
-+ [*X.3* Acerca de proDAD, contacto, copyright](#prodad)
 
 
 <div style="page-break-after: always;"></div>
 
-## *p.2* <a name="new-features"></a> Novedades de Vitascene 6
+## *p.2* <a name="prodad"></a> Acerca de proDAD
+
+![proDAD Logo](./m/prodad.png "proDAD Logo")
+
+proDAD es una empresa alemana especializada en el desarrollo y la distribución de software de alta calidad para la edición de vídeo e imagen. Desde su fundación en 1990, proDAD se ha consolidado como proveedor de soluciones innovadoras para la edición de vídeo.
+
+proDAD combina su experiencia en tecnología digital de imagen y vídeo con un desarrollo de software propio. Sus productos ofrecen herramientas para optimizar, editar y diseñar vídeos e imágenes: efectos, filtros, estabilización y mucho más. Destacan por su manejo sencillo, su alto rendimiento y su excelente calidad, y son adecuados tanto para principiantes como para profesionales.
+
+Uno de sus puntos fuertes es la estabilización de vídeo. proDAD ha desarrollado varios procedimientos patentados que reducen eficazmente las vibraciones y ofrecen una imagen estable y profesional. Muchos profesionales del cine, la televisión y el deporte utilizan esta tecnología.
+
+proDAD colabora estrechamente con los principales fabricantes de programas de edición. Los productos están disponibles como programas independientes, pero también se integran perfectamente como plugins en los programas de edición existentes. Editores de vídeo, cineastas, youtubers y otros creativos de todo el mundo los utilizan para crear vídeos impresionantes.
+
+
+<div style="page-break-after: always;"></div>
+
+## *p.3* <a name="contact"></a> Contacto y aviso legal
+
+### Datos de contacto
+
+En proDAD respondemos con gusto a todas sus preguntas sobre nuestro programa.
+
+- **Correo electrónico:** [support@prodad.com](mailto:support@prodad.com)
+- **Teléfono:** +49 (0)7462 9459 0
+- **Dirección postal:** proDAD GmbH, Gauertstr. 2, 78194 Immendingen, Alemania
+- **Sitio web:** [www.proDAD.com](https://www.prodad.com)
+- **Formulario de contacto:** [https://www.prodad.com/Contacting-proDAD-29758.html](https://www.prodad.com/Contacting-proDAD-29758.html)
+
+### <a name="copyright"></a> Licencia y copyright
+
+**Vitascene** es un producto de software propietario desarrollado y distribuido por proDAD GmbH. Copyright © 2027 proDAD GmbH. Todos los derechos reservados. El uso del software está sujeto a las condiciones de licencia de proDAD GmbH. Todos los productos y marcas mencionados son marcas de sus respectivos propietarios.
+
+### Contrato de licencia
+
+- **Instalación:** al instalar el software, acepta las condiciones de copyright, el contrato de licencia y el procedimiento de licencia.
+- **Uso:** proDAD GmbH le concede el derecho a utilizar este producto para el fin previsto en un ordenador.
+- **Responsabilidad:** el alcance de la responsabilidad por cualquier reclamación se limita a la sustitución o al precio de compra del producto. proDAD GmbH y sus licenciantes no se hacen responsables de los daños derivados de la imposibilidad de utilizar este producto.
+- **Documentación:** el manual se ha elaborado con el máximo cuidado; sin embargo, proDAD no asume ninguna responsabilidad por las consecuencias de indicaciones o informaciones incorrectas. Sujeto a cambios técnicos y visuales.
+
+proDAD GmbH * Gauertstr. 2 * 78194 Immendingen * Alemania * HRB 1077
+
+
+<div style="page-break-after: always;"></div>
+
+## *p.4* <a name="new-features"></a> Novedades de Vitascene 6
 
 Frente a Vitascene 5, la mayoría de los cambios están en el interior:
 
 - **Más rápido gracias a la tarjeta gráfica:** Vitascene calcula ahora con Direct3D 11. Cuando el programa de edición lo permite, Vitascene intercambia las imágenes directamente en la tarjeta gráfica (p. ej. CUDA en Adobe Premiere Pro, OpenCL o CUDA en DaVinci Resolve). La vista previa y la exportación son mucho más rápidas.
 - **Mayor profundidad de color:** en Premiere Pro, DaVinci Resolve y VEGAS Pro, Vitascene procesa también imágenes en coma flotante de 32 bits.
 - **Nuevos programas de edición:** Vitascene funciona ahora también en Wondershare Filmora y en las versiones actuales de los programas de edición conocidos (vea [*F* Vitascene en el programa de edición](#F)).
+- **Presets directamente en Premiere Pro:** los 1.972 presets están disponibles en el panel Efectos de Premiere Pro, en **Ajustes preestablecidos** › **Vitascene**, cada uno con una imagen de vista previa (vea [*F.1.1*](#F.1.1)).
 - **Interfaz renovada:** diseño oscuro y más tranquilo, iconos nuevos y búsqueda en los presets.
 
 <!-- TODO: Prüfen, ob die neue Oberfläche in 6.0 erscheint. -->
 
 
-## *p.3* <a name="system-requirements"></a> Requisitos del sistema
+## *p.5* <a name="system-requirements"></a> Requisitos del sistema
 
 - Windows 10 u 11, 64 bits
 - Tarjeta gráfica con Direct3D 11
@@ -98,22 +154,85 @@ Frente a Vitascene 5, la mayoría de los cambios están en el interior:
 
 Información actual en la página del producto: [Vitascene](https://www.prodad.com/VitaScene-V5-PRO-103685.html)
 
-<!-- TODO: Link auf die Produktseite von Vitascene 6 umstellen. -->
+## *p.6* <a name="installation"></a> Instalación
 
+El programa de instalación instala Vitascene y configura los plugins para todos los programas de edición que encuentra. Después, reinicie el programa de edición para que encuentre los efectos de Vitascene.
 
-## *p.4* <a name="activation"></a> Instalación y activación
-
-El instalador instala Vitascene y configura los plugins para todos los programas de edición que encuentra. Reinicie después el programa de edición para que encuentre los efectos de Vitascene.
-
-- Versión de prueba: [https://www.prodad.com/Demoversion-29812.html](https://www.prodad.com/Demoversion-29812.html)
+- Versión de demostración: [https://www.prodad.com/Demoversion-29812.html](https://www.prodad.com/Demoversion-29812.html)
 - Actualización desde una versión anterior: [https://www.prodad.com/Upgrade-30688.html](https://www.prodad.com/Upgrade-30688.html)
 
-Sin licencia, Vitascene funciona en modo de prueba: puede probar todos los efectos, pero el resultado lleva una marca de agua. Para desbloquearlo, elija **Activar...** o **Cargar archivo de licencia ...** en el menú **Ayuda** (vea [*G*](#G)).
+
+## *p.7* <a name="activation"></a> Activación y licencias
+
+### <a name="activation-steps"></a> Activar Vitascene
+
+Tras la compra recibe un código de activación (número de serie), por correo electrónico en caso de entrega electrónica. Para desbloquear Vitascene:
+
+> 1. Inicie Vitascene, como programa independiente o como plugin desde el programa de edición.
+
+> 2. En el menú **Ayuda**, elija **Activar...**.
+
+![Menú Ayuda con el comando Activar](./m/activate-menu.png)
+
+> 3. Introduzca el código de activación y haga clic en **Activar**.
+
+> :exclamation: Para la activación, el ordenador necesita conexión a Internet. Si falla, compruebe el código y la configuración de seguridad (p. ej. cortafuegos) e inténtelo de nuevo.
+
+Un código de activación sirve para el programa independiente y para todos los plugins. Está activo en un ordenador. Si quiere pasar Vitascene a otro ordenador, restablezca la activación en su cuenta de cliente (vea abajo) y active Vitascene en el nuevo ordenador con el mismo código.
+
+### <a name="account"></a> Cuenta de cliente en prodad.com
+
+Cree una cuenta de cliente en [www.prodad.com](https://www.prodad.com) con la misma dirección de correo electrónico que usó en la compra. Confirme la cuenta mediante el enlace del correo de confirmación. Después encontrará arriba a la derecha, en **Mi cuenta** › **Mis compras**:
+
+- todos los productos comprados con sus códigos de activación,
+- junto a cada código, el botón **Restablecer activación**. Así el código vuelve a quedar libre, por ejemplo para un ordenador nuevo o reinstalado.
+
+- Crear y confirmar una cuenta: [https://www.prodad.com/FAQ-115368.html](https://www.prodad.com/FAQ-115368.html)
+- Restablecer usted mismo la activación: [https://www.prodad.com/FAQ-115367.html](https://www.prodad.com/FAQ-115367.html)
+- Código perdido: [https://www.prodad.com/FAQ-115196.html](https://www.prodad.com/FAQ-115196.html)
+
+Si el soporte le ha enviado un archivo de licencia, cárguelo con **Ayuda** › **Cargar archivo de licencia ...**.
+
+<!-- TODO: Comprobar el diálogo de activación de la 6.0. -->
+
+### <a name="demo-mode"></a> Reconocer la versión de demostración
+
+Sin activación, Vitascene funciona como versión de demostración. Puede probar todos los efectos, pero el resultado en el programa de edición lleva una marca de agua. La versión de demostración se reconoce por:
+
+- **Barra de título:** detrás del nombre del programa aparece **[no está registrado]**.
+- **Ventana de información:** en **Ayuda** › **Acerca de Vitascene ...** aparece **El programa no ha sido registrado aún.** en lugar de su nombre como titular de la licencia.
+- **Marca de agua** en la vista previa y en el vídeo exportado.
+
+Tras la activación, estas indicaciones desaparecen.
+
+### <a name="licenses"></a> Licencias: Full y LE
+
+| | Full | LE |
+|---|---|---|
+| Presets | los 1.972 (294 filtros, 1.678 transiciones) | una selección (Vitascene 5: más de 320) |
+| Programa independiente y plugins | sí | sí |
+| DaVinci Resolve: Vitascene con ventana propia, presets ajustables | sí | no |
+
+Los precios y el contenido exacto están en la [página del producto](https://www.prodad.com/VitaScene-V5-PRO-103685.html). Sus licencias y códigos comprados los ve en su [cuenta de cliente](#account).
+
+### <a name="vitascene-ofx"></a> Vitascene y Vitascene OFX
+
+Además de Vitascene (Full y LE) existe el producto independiente **Vitascene OFX** para DaVinci Resolve y VEGAS Pro. Se compra y se instala por separado.
+
+| | Vitascene (Full, LE) | Vitascene OFX |
+|---|---|---|
+| Qué obtiene | un efecto que abre la ventana de Vitascene; allí elige y ajusta el preset | cada preset como efecto listo para usar en el programa de edición (51 grupos en Resolve) |
+| Ajustes | preset ajustable libremente, con fotogramas clave | solo los ajustes del programa de edición, sin ventana de Vitascene |
+| Programa independiente | sí | no |
+| Programas de edición | todos los del capítulo [*F*](#F) | DaVinci Resolve, VEGAS Pro |
+| Página del producto | [Vitascene](https://www.prodad.com/VitaScene-V5-PRO-103685.html) | [Vitascene OFX](https://www.prodad.com/Vitascene-OFX-111089.html) |
+
+Este manual describe Vitascene. Los efectos listos para usar de Vitascene OFX (también llamados «Instant-FX») no forman parte de él.
 
 
 <div style="page-break-after: always;"></div>
 
-# *p.5* <a name="MainUI"></a> Interfaz principal
+# *p.8* <a name="MainUI"></a> Interfaz principal
 
 Vitascene se abre desde el programa de edición en una ventana propia. La versión independiente tiene la misma interfaz.
 
@@ -143,6 +262,8 @@ Vitascene se abre desde el programa de edición en una ventana propia. La versi�
 Así se aplica un filtro de Vitascene a un clip. El ejemplo es Adobe Premiere Pro; en otros programas de edición, encontrará las entradas en el lugar indicado en el capítulo [*F*](#F).
 
 > :exclamation: Los talleres usan la ventana de Vitascene. En DaVinci Resolve, use para ello el efecto **Vitascene v6** (vea [*F.4*](#F.4)). En Wondershare Filmora, elija los presets directamente en el programa de edición y no los ajuste más (vea [*F.6*](#F.6)).
+
+> :bulb: En Premiere Pro es aún más rápido: arrastre un preset directamente desde **Ajustes preestablecidos** › **Vitascene** al clip (vea [*F.1.1*](#F.1.1)).
 
 > 1. Arrastre el efecto **Vitascene** desde los efectos de vídeo (carpeta **proDAD**) a un clip de la línea de tiempo.
 
@@ -435,6 +556,7 @@ Vitascene funciona igual en todos los programas de edición:
 Las siguientes secciones muestran dónde están las entradas.
 
 + [*F.1* Adobe Premiere Pro](#F.1)
+  + [*F.1.1* Presets en el panel Efectos](#F.1.1)
 + [*F.2* Grass Valley EDIUS](#F.2)
 + [*F.3* MAGIX Video Pro X y Video deluxe](#F.3)
 + [*F.4* DaVinci Resolve](#F.4)
@@ -468,15 +590,45 @@ El procedimiento es el mismo en todos los programas. Solo cambian los nombres de
 <!-- TODO: Menünamen der Hosts in der jeweiligen Sprache prüfen (derzeit Englisch). -->
 
 
+<div style="page-break-after: always;"></div>
+
 ## <a name="F.1"></a> *F.1* Adobe Premiere Pro
 
 Información del producto: [proDAD para Adobe](https://www.prodad.com/Plug-ins-fuer-Adobe-115160.html)
 
+### <a name="F.1.1"></a> *F.1.1* Presets en el panel Efectos
+
+En Premiere Pro encontrará todos los presets de Vitascene directamente en el panel **Efectos**, en **Ajustes preestablecidos** › **Vitascene**, cada uno con una imagen de vista previa. Así ve enseguida cómo queda un preset y lo aplica al clip con un solo arrastre. Para ello no necesita la ventana de Vitascene.
+
+**Presets de filtro**
+
+![](./m/f-premiere-presets-filter.png "Presets de filtro en Premiere Pro")
+
+1. En el panel **Efectos**, abra la carpeta **Ajustes preestablecidos** › **Vitascene**.
+2. En **Filtros**, abra un grupo, p. ej. **Look película**.
+3. Arrastre el preset al clip.
+
+<div style="page-break-after: always;"></div>
+
+**Presets de transición**
+
+![](./m/f-premiere-presets-transition.png "Presets de transición en Premiere Pro")
+
+1. En el panel **Efectos**, abra la carpeta **Ajustes preestablecidos** › **Vitascene**.
+2. En **Transiciones**, abra un grupo, p. ej. **Cortinillas de resplandor**.
+3. Arrastre el preset al corte entre dos clips.
+
+Las carpetas corresponden a los grupos de la ventana de Vitascene. Un preset de filtro añade el efecto **Vitascene**; un preset de transición, la transición **Vitascene Transition**. En una transición también puede cambiar el grupo y el preset directamente en los **Controles de efectos**. Si después abre la ventana de Vitascene (vea [*F.1.2*](#F.1.2)), el preset elegido ya está seleccionado y puede ajustarlo.
+
+> :bulb: Con el campo de búsqueda de la parte superior del panel **Efectos** también encuentra un preset por su nombre, p. ej. «Glow Wipe».
+
+### <a name="F.1.2"></a> *F.1.2* Insertar y abrir el efecto Vitascene
+
 | | Filtro | Transición |
 |---|---|---|
-| Ubicación | **Effects** › **Video Effects** › **proDAD** | **Effects** › **Video Transitions** › **proDAD** |
+| Ubicación | **Efectos** › **Efectos de vídeo** › **proDAD** | **Efectos** › **Transiciones de vídeo** › **proDAD** |
 | Insertar | Arrastrar al clip | Arrastrar entre dos clips |
-| Abrir | **Effect Controls** › Vitascene › **Setup** | Hacer clic en la transición › **Effect Controls** › **Custom** |
+| Abrir | **Controles de efectos** › Vitascene › **Configurar** | Hacer clic en la transición › **Controles de efectos** › **Personalizar** |
 
 
 ## <a name="F.2"></a> *F.2* Grass Valley EDIUS
@@ -508,7 +660,7 @@ Información del producto: [proDAD para MAGIX](https://www.prodad.com/Plug-ins-f
 
 Información del producto: [proDAD para DaVinci Resolve](https://www.prodad.com/Plug-ins-fuer-DaVinci-Resolve-115161.html)
 
-En Resolve trabaja con el efecto **Vitascene v6**. Su botón **Edit...** abre la ventana de Vitascene, donde elige y ajusta el preset.
+En Resolve, el efecto de Vitascene se llama **Vitascene v6**. Es un contenedor: su botón **Edit...** abre la ventana de Vitascene, donde elige y ajusta el preset.
 
 | | Filtro | Transición |
 |---|---|---|
@@ -518,9 +670,9 @@ En Resolve trabaja con el efecto **Vitascene v6**. Su botón **Edit...** abre la
 
 Hasta que elija un preset, Resolve muestra un patrón de tablero de ajedrez. Para volver a Resolve, pulse <kbd>F12</kbd> o cierre la ventana de Vitascene y responda **Yes** a la pregunta.
 
-> :bulb: **Vitascene Instant-FX:** con un segundo instalador puede instalar además Vitascene como colección de efectos listos para usar. Entonces cada preset aparece como entrada propia, repartida en 51 grupos como **Vitascene Film Look FX / Film Look**, con el sufijo «-- Vitascene». Estos efectos se aplican tal cual; no tienen botón **Edit...**.
+> :bulb: **Vitascene OFX es un producto independiente.** Si también lo ha instalado, en **Open FX** verá 51 grupos más cuyo nombre empieza por «Vitascene», por ejemplo **Vitascene Film Look FX / Film Look**. En ellos cada preset es un efecto listo para usar con el sufijo «-- Vitascene», sin ventana de Vitascene y sin **Edit...**. Estos efectos no forman parte de Vitascene Full ni LE (vea [Vitascene y Vitascene OFX](#vitascene-ofx)).
 >
-> Si ambos están instalados, encontrará siempre el Vitascene ajustable en **Open FX** › **proDAD** › **Vitascene v6**. Los grupos que empiezan por «Vitascene» pertenecen a los Instant-FX. Información del producto: [Vitascene OFX](https://www.prodad.com/Vitascene-OFX-111089.html)
+> El Vitascene ajustable se encuentra siempre en **Open FX** › **proDAD** › **Vitascene v6**. Páginas del producto: [Vitascene](https://www.prodad.com/VitaScene-V5-PRO-103685.html), [Vitascene OFX](https://www.prodad.com/Vitascene-OFX-111089.html), [proDAD para DaVinci Resolve](https://www.prodad.com/Plug-ins-fuer-DaVinci-Resolve-115161.html)
 
 ## <a name="F.5"></a> *F.5* VEGAS Pro
 
@@ -650,28 +802,3 @@ Vitascene 6 contiene 1.972 presets: 294 filtros y 1.678 transiciones en 20 paque
 | Misc | 31 | Formas, radial y varios |
 | Classics | 24 | Cortinillas clásicas |
 | Stripe | 57 | Franjas, ladrillos, eco, abanico, hojas, estelas |
-
-
-<div style="page-break-after: always;"></div>
-
-## *X.3* <a name="prodad"></a> Acerca de proDAD
-
-Desde 1990, proDAD desarrolla software para efectos de vídeo y edición, entre otros Mercalli (estabilización), Heroglyph (títulos) y Vitascene (efectos de luz e imagen). Los productos funcionan de forma independiente y como plugins en muchos programas de edición.
-
-![proDAD Logo](./m/prodad.png "proDAD Logo")
-
-### <a name="contact"></a> Contacto
-
-- Correo electrónico: [support@prodad.com](mailto:support@prodad.com)
-- Teléfono: +49 (0)7462 9459 0
-- Correo postal: proDAD GmbH, Gauertstr. 2, 78194 Immendingen, Alemania
-- Página web: [www.proDAD.com](https://www.prodad.com)
-- Formulario de contacto: [https://www.prodad.com/Contacting-proDAD-29758.html](https://www.prodad.com/Contacting-proDAD-29758.html)
-
-### <a name="copyright"></a> Copyright
-
-Copyright proDAD GmbH. Todos los derechos reservados.
-
-Al instalar el software, acepta el contrato de licencia que muestra el instalador. Todos los productos y marcas mencionados son marcas de sus respectivos propietarios. Este manual se ha elaborado con gran cuidado; aun así, no pueden descartarse errores por completo. Sujeto a cambios técnicos y de diseño.
-
-proDAD GmbH * Gauertstr. 2 * 78194 Immendingen * Alemania * HRB 1077

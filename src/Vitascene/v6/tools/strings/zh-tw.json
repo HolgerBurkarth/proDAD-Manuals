@@ -134,7 +134,19 @@
       "E": "專案",
       "F": "剪輯軟體",
       "G": "說明"
-    }
+    },
+    "help_menu": [
+      "使用手冊 ...",
+      "關於 Vitascene...",
+      "-",
+      "啟用...",
+      "匯入授權檔 ...",
+      "-",
+      "服務更新 ...",
+      "如有問題，請傳送電子郵件給我們 ...",
+      "開啟 Vitascene 首頁 ..."
+    ],
+    "help_activate": 3
   },
   "generic": {
     "title": "影片剪輯軟體",
@@ -166,6 +178,60 @@
       ],
       "buttons": [
         "編輯 ..."
+      ]
+    }
+  },
+  "premiere_presets": {
+    "panel": "Effects",
+    "favorites": "Favorites",
+    "presets": "Presets",
+    "filter_folder": "Filters",
+    "transition_folder": "Transitions",
+    "lumetri": "Lumetri Presets",
+    "video_effects": "Video Effects",
+    "video_transitions": "Video Transitions",
+    "filter": {
+      "groups": [
+        "Film Look",
+        "Film Look - Extrem",
+        "Film Look - Tint",
+        "Old Film",
+        "Defocus + Bokeh",
+        "Blur",
+        "Rays"
+      ],
+      "selected": "Film Look",
+      "items": [
+        "Ingrid #379",
+        "Basic #324",
+        "Visage #171",
+        "Cool #170",
+        "Warm #232",
+        "Floor #120",
+        "Pink #235",
+        "Bleach #175"
+      ]
+    },
+    "transition": {
+      "groups": [
+        "Shape Wipes",
+        "Classic Effects",
+        "Seamless Transitions",
+        "Glitch Transitions",
+        "Spectral Wipes",
+        "Ripples",
+        "Glow Wipes"
+      ],
+      "selected": "Glow Wipes",
+      "items": [
+        "Glow Star Wipe #02",
+        "Glow Wipe #01",
+        "Glow Center Sweep #04",
+        "Glow High Star #38",
+        "Glow Ripple Wipe #07",
+        "Glow Cloud Wipe #10",
+        "Glow Stretch Dissolve #11",
+        "Glow Blinds Wipe #15"
       ]
     }
   }

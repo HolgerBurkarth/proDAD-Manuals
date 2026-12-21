@@ -134,7 +134,19 @@
       "E": "项目",
       "F": "编辑软件",
       "G": "帮助"
-    }
+    },
+    "help_menu": [
+      "使用手册 ...",
+      "关于 Vitascene...",
+      "-",
+      "启用...",
+      "汇入授权档 ...",
+      "-",
+      "服务更新 ...",
+      "如有问题，请传送电子邮件给我们 ...",
+      "开启 Vitascene 首页 ..."
+    ],
+    "help_activate": 3
   },
   "generic": {
     "title": "视频编辑软件",
@@ -166,6 +178,60 @@
       ],
       "buttons": [
         "编辑 ..."
+      ]
+    }
+  },
+  "premiere_presets": {
+    "panel": "效果",
+    "favorites": "收藏夹",
+    "presets": "预设",
+    "filter_folder": "滤镜",
+    "transition_folder": "转场",
+    "lumetri": "Lumetri 预设",
+    "video_effects": "视频效果",
+    "video_transitions": "视频过渡",
+    "filter": {
+      "groups": [
+        "电影感",
+        "电影感 - 极限",
+        "电影感 - 浓淡",
+        "旧底片",
+        "散焦 + 散景",
+        "模糊",
+        "扫光"
+      ],
+      "selected": "电影感",
+      "items": [
+        "Ingrid #379",
+        "Basic #324",
+        "Visage #171",
+        "Cool #170",
+        "Warm #232",
+        "Floor #120",
+        "Pink #235",
+        "Bleach #175"
+      ]
+    },
+    "transition": {
+      "groups": [
+        "形状擦拭",
+        "传统特效",
+        "无缝转场",
+        "Glitch Transitions",
+        "Spectral Wipes",
+        "涟漪",
+        "光晕式擦拭"
+      ],
+      "selected": "光晕式擦拭",
+      "items": [
+        "Glow Star Wipe #02",
+        "Glow Wipe #01",
+        "Glow Center Sweep #04",
+        "Glow High Star #38",
+        "Glow Ripple Wipe #07",
+        "Glow Cloud Wipe #10",
+        "Glow Stretch Dissolve #11",
+        "Glow Blinds Wipe #15"
       ]
     }
   }

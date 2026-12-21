@@ -134,7 +134,19 @@
       "E": "Proyecto",
       "F": "Programa de edición",
       "G": "Ayuda"
-    }
+    },
+    "help_menu": [
+      "Manual ...",
+      "Acerca de Vitascene ...",
+      "-",
+      "Activar...",
+      "Cargar archivo de licencia ...",
+      "-",
+      "Servicio de actualización ...",
+      "Envíe un e-mail al servicio de asistencia ...",
+      "Abrir el sitio Web de Vitascene ..."
+    ],
+    "help_activate": 3
   },
   "generic": {
     "title": "Programa de edición",
@@ -166,6 +178,60 @@
       ],
       "buttons": [
         "Editar ..."
+      ]
+    }
+  },
+  "premiere_presets": {
+    "panel": "Efectos",
+    "favorites": "Favoritos",
+    "presets": "Ajustes preestablecidos",
+    "filter_folder": "Filtros",
+    "transition_folder": "Transiciones",
+    "lumetri": "Ajustes preestablecidos de Lumetri",
+    "video_effects": "Efectos de vídeo",
+    "video_transitions": "Transiciones de vídeo",
+    "filter": {
+      "groups": [
+        "Look película",
+        "Look película extremo",
+        "Look película - tintado",
+        "Película antigua",
+        "Desenfocado + Bokeh",
+        "Difuminado",
+        "Rayos"
+      ],
+      "selected": "Look película",
+      "items": [
+        "Ingrid #379",
+        "Basic #324",
+        "Visage #171",
+        "Cool #170",
+        "Warm #232",
+        "Floor #120",
+        "Pink #235",
+        "Bleach #175"
+      ]
+    },
+    "transition": {
+      "groups": [
+        "Cortinillas de forma",
+        "Efectos clásicos",
+        "Transiciones fluidas",
+        "Glitch Transitions",
+        "Spectral Wipes",
+        "Ondas",
+        "Cortinillas de resplandor"
+      ],
+      "selected": "Cortinillas de resplandor",
+      "items": [
+        "Glow Star Wipe #02",
+        "Glow Wipe #01",
+        "Glow Center Sweep #04",
+        "Glow High Star #38",
+        "Glow Ripple Wipe #07",
+        "Glow Cloud Wipe #10",
+        "Glow Stretch Dissolve #11",
+        "Glow Blinds Wipe #15"
       ]
     }
   }

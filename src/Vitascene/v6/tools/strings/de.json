@@ -338,7 +338,19 @@
       "E": "Projekt",
       "F": "Schnittprogramm",
       "G": "Hilfe"
-    }
+    },
+    "help_menu": [
+      "Anleitung ...",
+      "Über Vitascene ...",
+      "-",
+      "Aktivieren...",
+      "Lizenzdatei laden ...",
+      "-",
+      "Service Update ...",
+      "Bei Problem Email schreiben ...",
+      "Vitascene Homepage öffnen ..."
+    ],
+    "help_activate": 3
   },
   "generic": {
     "title": "Schnittprogramm",
@@ -370,6 +382,60 @@
       ],
       "buttons": [
         "Bearbeiten ..."
+      ]
+    }
+  },
+  "premiere_presets": {
+    "panel": "Effekte",
+    "favorites": "Favoriten",
+    "presets": "Vorgaben",
+    "filter_folder": "Filter",
+    "transition_folder": "Übergänge",
+    "lumetri": "Lumetri-Vorgaben",
+    "video_effects": "Videoeffekte",
+    "video_transitions": "Videoüberblendungen",
+    "filter": {
+      "groups": [
+        "Film Look",
+        "Film Look - Extrem",
+        "Film Look - Tint",
+        "Old Film",
+        "Defokus + Bokeh",
+        "Blur",
+        "Ray"
+      ],
+      "selected": "Film Look",
+      "items": [
+        "Ingrid #379",
+        "Basic #324",
+        "Visage #171",
+        "Cool #170",
+        "Warm #232",
+        "Floor #120",
+        "Pink #235",
+        "Bleach #175"
+      ]
+    },
+    "transition": {
+      "groups": [
+        "Shape Wipes",
+        "Classic Effects",
+        "Nahtlose Übergänge",
+        "Glitch Transitions",
+        "Spectral Wipes",
+        "Ripples",
+        "Glow Wipes"
+      ],
+      "selected": "Glow Wipes",
+      "items": [
+        "Glow Star Wipe #02",
+        "Glow Wipe #01",
+        "Glow Center Sweep #04",
+        "Glow High Star #38",
+        "Glow Ripple Wipe #07",
+        "Glow Cloud Wipe #10",
+        "Glow Stretch Dissolve #11",
+        "Glow Blinds Wipe #15"
       ]
     }
   }
