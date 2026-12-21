@@ -141,6 +141,7 @@ Gegenüber Vitascene 5 hat sich vor allem unter der Haube viel getan:
 - **Schneller durch die Grafikkarte:** Vitascene rechnet jetzt mit Direct3D 11. Wo das Schnittprogramm es erlaubt, tauscht Vitascene die Bilder direkt auf der Grafikkarte aus (z. B. CUDA in Adobe Premiere Pro, OpenCL oder CUDA in DaVinci Resolve). Die Vorschau und der Export werden dadurch deutlich schneller.
 - **Höhere Farbtiefe:** In Premiere Pro, DaVinci Resolve und VEGAS Pro verarbeitet Vitascene Bilder auch mit 32 Bit Fließkomma.
 - **Neue Schnittprogramme:** Vitascene läuft jetzt auch in Wondershare Filmora und in aktuellen Versionen der bekannten Schnittprogramme (siehe [*F* Vitascene im Schnittprogramm](#F)).
+- **Vorlagen direkt in Premiere Pro:** Alle 1.972 Vorlagen stehen im Effektfenster von Premiere Pro unter **Vorgaben** › **Vitascene** bereit, jede mit Vorschaubild (siehe [*F.1.1*](#F.1.1)).
 - **Überarbeitete Oberfläche:** dunkles, ruhigeres Design, neue Symbole und eine Suche in den Vorlagen.
 
 <!-- TODO: Prüfen, ob die neue Oberfläche (intui-Stil, Vorlagensuche) in 6.0 erscheint oder erst später. -->
@@ -267,6 +268,8 @@ Vitascene öffnet sich aus dem Schnittprogramm in einem eigenen Fenster. Die Sta
 So legen Sie einen Vitascene-Filter auf einen Clip. Als Beispiel dient Adobe Premiere Pro; in anderen Schnittprogrammen finden Sie die Einträge an der Stelle, die in Kapitel [*F*](#F) steht.
 
 > :exclamation: Die Workshops nutzen das Vitascene-Fenster. In DaVinci Resolve nutzen Sie dafür den Effekt **Vitascene v6** (siehe [*F.4*](#F.4)). In Wondershare Filmora wählen Sie die Vorlagen direkt im Schnittprogramm aus und passen sie nicht weiter an (siehe [*F.6*](#F.6)).
+
+> :bulb: In Premiere Pro geht es noch schneller: Ziehen Sie eine Vorlage direkt aus **Vorgaben** › **Vitascene** auf den Clip (siehe [*F.1.1*](#F.1.1)).
 
 > 1. Ziehen Sie den Effekt **Vitascene** aus den Videoeffekten (Ordner **proDAD**) auf einen Clip in der Zeitleiste.
 
@@ -566,6 +569,7 @@ Vitascene arbeitet in allen Schnittprogrammen gleich:
 Wo Sie die Einträge finden, zeigen die folgenden Abschnitte.
 
 + [*F.1* Adobe Premiere Pro](#F.1)
+  + [*F.1.1* Vorlagen im Effektfenster](#F.1.1)
 + [*F.2* Grass Valley EDIUS](#F.2)
 + [*F.3* MAGIX Video Pro X und Video deluxe](#F.3)
 + [*F.4* DaVinci Resolve](#F.4)
@@ -599,9 +603,41 @@ Der Ablauf ist in allen Schnittprogrammen gleich. Nur die Namen der Fenster und 
 <!-- TODO: Anzeigenamen der Einträge in jedem Host mit 6.0 prüfen. -->
 
 
+<div style="page-break-after: always;"></div>
+
 ## <a name="F.1"></a> *F.1* Adobe Premiere Pro
 
 Produktinfos: [proDAD für Adobe](https://www.prodad.com/Plug-ins-fuer-Adobe-115160.html)
+
+### <a name="F.1.1"></a> *F.1.1* Vorlagen im Effektfenster
+
+In Premiere Pro finden Sie alle Vitascene-Vorlagen direkt im Fenster **Effekte** unter **Vorgaben** › **Vitascene**, jede mit Vorschaubild. So sehen Sie gleich, wie eine Vorlage wirkt, und legen sie mit einem Zug auf den Clip. Das Vitascene-Fenster brauchen Sie dafür nicht.
+
+**Filter-Vorlagen**
+
+![](./m/f-premiere-presets-filter.png "Filter-Vorlagen in Premiere Pro")
+
+1. Im Fenster **Effekte** den Ordner **Vorgaben** › **Vitascene** öffnen.
+2. Unter **Filter** eine Gruppe öffnen, z. B. **Film Look**.
+3. Die Vorlage auf den Clip ziehen.
+
+<div style="page-break-after: always;"></div>
+
+**Übergangs-Vorlagen**
+
+![](./m/f-premiere-presets-transition.png "Übergangs-Vorlagen in Premiere Pro")
+
+1. Im Fenster **Effekte** den Ordner **Vorgaben** › **Vitascene** öffnen.
+2. Unter **Übergänge** eine Gruppe öffnen, z. B. **Glow Wipes**.
+3. Die Vorlage auf den Schnitt zwischen zwei Clips ziehen.
+
+Die Ordner entsprechen den Gruppen im Vitascene-Fenster. Eine Filter-Vorlage legt den Effekt **Vitascene** an, eine Übergangs-Vorlage den Übergang **Vitascene Transition**. Beim Übergang wechseln Sie Gruppe und Vorlage auch direkt in den **Effekteinstellungen**. Öffnen Sie danach das Vitascene-Fenster (siehe [*F.1.2*](#F.1.2)), ist die gewählte Vorlage dort schon markiert und Sie passen sie an.
+
+> :bulb: Über das Suchfeld oben im Fenster **Effekte** finden Sie eine Vorlage auch nach ihrem Namen, z. B. „Glow Wipe“.
+
+<!-- TODO: Beschriftung der Schaltfläche zum Öffnen beim Übergang "Vitascene Transition" mit dem Setup prüfen. -->
+
+### <a name="F.1.2"></a> *F.1.2* Vitascene-Effekt einfügen und öffnen
 
 | | Filter | Übergang |
 |---|---|---|
