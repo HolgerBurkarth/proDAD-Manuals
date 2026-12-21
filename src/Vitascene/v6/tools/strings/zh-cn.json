@@ -182,25 +182,25 @@
     }
   },
   "premiere_presets": {
-    "panel": "Effects",
-    "favorites": "Favorites",
-    "presets": "Presets",
-    "filter_folder": "Filters",
-    "transition_folder": "Transitions",
-    "lumetri": "Lumetri Presets",
-    "video_effects": "Video Effects",
-    "video_transitions": "Video Transitions",
+    "panel": "效果",
+    "favorites": "收藏夹",
+    "presets": "预设",
+    "filter_folder": "滤镜",
+    "transition_folder": "转场",
+    "lumetri": "Lumetri 预设",
+    "video_effects": "视频效果",
+    "video_transitions": "视频过渡",
     "filter": {
       "groups": [
-        "Film Look",
-        "Film Look - Extrem",
-        "Film Look - Tint",
-        "Old Film",
-        "Defocus + Bokeh",
-        "Blur",
-        "Rays"
+        "电影感",
+        "电影感 - 极限",
+        "电影感 - 浓淡",
+        "旧底片",
+        "散焦 + 散景",
+        "模糊",
+        "扫光"
       ],
-      "selected": "Film Look",
+      "selected": "电影感",
       "items": [
         "Ingrid #379",
         "Basic #324",
@@ -214,15 +214,15 @@
     },
     "transition": {
       "groups": [
-        "Shape Wipes",
-        "Classic Effects",
-        "Seamless Transitions",
+        "形状擦拭",
+        "传统特效",
+        "无缝转场",
         "Glitch Transitions",
         "Spectral Wipes",
-        "Ripples",
-        "Glow Wipes"
+        "涟漪",
+        "光晕式擦拭"
       ],
-      "selected": "Glow Wipes",
+      "selected": "光晕式擦拭",
       "items": [
         "Glow Star Wipe #02",
         "Glow Wipe #01",

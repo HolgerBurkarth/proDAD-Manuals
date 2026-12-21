@@ -140,7 +140,7 @@ Par rapport à Vitascene 5, la plupart des changements se trouvent sous le capot
 - **Plus rapide grâce à la carte graphique :** Vitascene calcule désormais avec Direct3D 11. Lorsque le logiciel de montage le permet, Vitascene échange les images directement sur la carte graphique (par ex. CUDA dans Adobe Premiere Pro, OpenCL ou CUDA dans DaVinci Resolve). L'aperçu et l'export sont nettement plus rapides.
 - **Profondeur de couleur plus élevée :** dans Premiere Pro, DaVinci Resolve et VEGAS Pro, Vitascene traite aussi les images en virgule flottante 32 bits.
 - **Nouveaux logiciels de montage :** Vitascene fonctionne aussi dans Wondershare Filmora et dans les versions actuelles des logiciels de montage connus (voir [*F* Vitascene dans le logiciel de montage](#F)).
-- **Presets directement dans Premiere Pro :** les 1 972 presets sont disponibles dans le panneau Effects de Premiere Pro sous **Presets** › **Vitascene**, chacun avec une image d'aperçu (voir [*F.1.1*](#F.1.1)).
+- **Presets directement dans Premiere Pro :** les 1 972 presets sont disponibles dans le panneau Effets de Premiere Pro sous **Préconfigurations** › **Vitascene**, chacun avec une image d'aperçu (voir [*F.1.1*](#F.1.1)).
 - **Interface revue :** un design sombre et plus calme, de nouvelles icônes et une recherche dans les presets.
 
 <!-- TODO: Prüfen, ob die neue Oberfläche in 6.0 erscheint. -->
@@ -263,7 +263,7 @@ Voici comment appliquer un filtre Vitascene à un clip. L'exemple est Adobe Prem
 
 > :exclamation: Les ateliers utilisent la fenêtre Vitascene. Dans DaVinci Resolve, utilisez pour cela l'effet **Vitascene v6** (voir [*F.4*](#F.4)). Dans Wondershare Filmora, vous choisissez les presets directement dans le logiciel de montage et ne les ajustez pas davantage (voir [*F.6*](#F.6)).
 
-> :bulb: Dans Premiere Pro, c'est encore plus rapide : faites glisser un preset directement depuis **Presets** › **Vitascene** sur le clip (voir [*F.1.1*](#F.1.1)).
+> :bulb: Dans Premiere Pro, c'est encore plus rapide : faites glisser un preset directement depuis **Préconfigurations** › **Vitascene** sur le clip (voir [*F.1.1*](#F.1.1)).
 
 > 1. Faites glisser l'effet **Vitascene** depuis les effets vidéo (dossier **proDAD**) sur un clip de la timeline.
 
@@ -560,7 +560,7 @@ Vitascene fonctionne de la même façon dans tous les logiciels de montage :
 Les sections suivantes indiquent où trouver les entrées.
 
 + [*F.1* Adobe Premiere Pro](#F.1)
-  + [*F.1.1* Presets dans le panneau Effects](#F.1.1)
+  + [*F.1.1* Presets dans le panneau Effets](#F.1.1)
 + [*F.2* Grass Valley EDIUS](#F.2)
 + [*F.3* MAGIX Video Pro X et Video deluxe](#F.3)
 + [*F.4* DaVinci Resolve](#F.4)
@@ -600,16 +600,16 @@ Le déroulement est le même partout. Seuls les noms des fenêtres et des menus 
 
 Infos produit : [proDAD pour Adobe](https://www.prodad.com/Plug-ins-fuer-Adobe-115160.html)
 
-### <a name="F.1.1"></a> *F.1.1* Presets dans le panneau Effects
+### <a name="F.1.1"></a> *F.1.1* Presets dans le panneau Effets
 
-Dans Premiere Pro, vous trouvez tous les presets Vitascene directement dans le panneau **Effects** sous **Presets** › **Vitascene**, chacun avec une image d'aperçu. Vous voyez tout de suite l'effet d'un preset et l'appliquez au clip d'un simple glisser. La fenêtre Vitascene n'est pas nécessaire pour cela.
+Dans Premiere Pro, vous trouvez tous les presets Vitascene directement dans le panneau **Effets** sous **Préconfigurations** › **Vitascene**, chacun avec une image d'aperçu. Vous voyez tout de suite l'effet d'un preset et l'appliquez au clip d'un simple glisser. La fenêtre Vitascene n'est pas nécessaire pour cela.
 
 **Presets de filtre**
 
 ![](./m/f-premiere-presets-filter.png "Presets de filtre dans Premiere Pro")
 
-1. Dans le panneau **Effects**, ouvrez le dossier **Presets** › **Vitascene**.
-2. Sous **Filters**, ouvrez un groupe, par ex. **Film Look**.
+1. Dans le panneau **Effets**, ouvrez le dossier **Préconfigurations** › **Vitascene**.
+2. Sous **Filtres**, ouvrez un groupe, par ex. **Rendu cinématographique**.
 3. Faites glisser le preset sur le clip.
 
 <div style="page-break-after: always;"></div>
@@ -618,21 +618,21 @@ Dans Premiere Pro, vous trouvez tous les presets Vitascene directement dans le p
 
 ![](./m/f-premiere-presets-transition.png "Presets de transition dans Premiere Pro")
 
-1. Dans le panneau **Effects**, ouvrez le dossier **Presets** › **Vitascene**.
+1. Dans le panneau **Effets**, ouvrez le dossier **Préconfigurations** › **Vitascene**.
 2. Sous **Transitions**, ouvrez un groupe, par ex. **Glow Wipes**.
 3. Faites glisser le preset sur la coupe entre deux clips.
 
-Les dossiers correspondent aux groupes de la fenêtre Vitascene. Un preset de filtre ajoute l'effet **Vitascene**, un preset de transition ajoute la transition **Vitascene Transition**. Pour une transition, vous pouvez aussi changer de groupe et de preset directement dans les **Effect Controls**. Si vous ouvrez ensuite la fenêtre Vitascene (voir [*F.1.2*](#F.1.2)), le preset choisi y est déjà sélectionné et vous pouvez l'ajuster.
+Les dossiers correspondent aux groupes de la fenêtre Vitascene. Un preset de filtre ajoute l'effet **Vitascene**, un preset de transition ajoute la transition **Vitascene Transition**. Pour une transition, vous pouvez aussi changer de groupe et de preset directement dans les **Options d'effet**. Si vous ouvrez ensuite la fenêtre Vitascene (voir [*F.1.2*](#F.1.2)), le preset choisi y est déjà sélectionné et vous pouvez l'ajuster.
 
-> :bulb: Le champ de recherche en haut du panneau **Effects** trouve aussi un preset par son nom, par ex. « Glow Wipe ».
+> :bulb: Le champ de recherche en haut du panneau **Effets** trouve aussi un preset par son nom, par ex. « Glow Wipe ».
 
 ### <a name="F.1.2"></a> *F.1.2* Insérer et ouvrir l'effet Vitascene
 
 | | Filtre | Transition |
 |---|---|---|
-| Emplacement | **Effects** › **Video Effects** › **proDAD** | **Effects** › **Video Transitions** › **proDAD** |
+| Emplacement | **Effets** › **Effets vidéo** › **proDAD** | **Effets** › **Transitions vidéo** › **proDAD** |
 | Insérer | Faire glisser sur le clip | Faire glisser entre deux clips |
-| Ouvrir | **Effect Controls** › Vitascene › **Setup** | Cliquer sur la transition › **Effect Controls** › **Custom** |
+| Ouvrir | **Options d'effet** › Vitascene › **Configurer** | Cliquer sur la transition › **Options d'effet** › **Personnalisé** |
 
 
 ## <a name="F.2"></a> *F.2* Grass Valley EDIUS

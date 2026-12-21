@@ -643,7 +643,7 @@ Die Ordner entsprechen den Gruppen im Vitascene-Fenster. Eine Filter-Vorlage leg
 |---|---|---|
 | Ort | **Effekte** › **Videoeffekte** › **proDAD** | **Effekte** › **Videoüberblendungen** › **proDAD** |
 | Einfügen | Auf den Clip ziehen | Zwischen zwei Clips ziehen |
-| Öffnen | **Effekteinstellungen** › Vitascene › **Setup** | Übergang anklicken › **Effekteinstellungen** › **Benutzerdefiniert** |
+| Öffnen | **Effekteinstellungen** › Vitascene › **Einrichten** | Übergang anklicken › **Effekteinstellungen** › **Benutzerdefiniert** |
 
 
 ## <a name="F.2"></a> *F.2* Grass Valley EDIUS

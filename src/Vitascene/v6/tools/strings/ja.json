@@ -182,25 +182,25 @@
     }
   },
   "premiere_presets": {
-    "panel": "Effects",
-    "favorites": "Favorites",
-    "presets": "Presets",
-    "filter_folder": "Filters",
-    "transition_folder": "Transitions",
-    "lumetri": "Lumetri Presets",
-    "video_effects": "Video Effects",
-    "video_transitions": "Video Transitions",
+    "panel": "エフェクト",
+    "favorites": "お気に入り",
+    "presets": "プリセット",
+    "filter_folder": "フィルター",
+    "transition_folder": "トランジション",
+    "lumetri": "Lumetri プリセット",
+    "video_effects": "ビデオエフェクト",
+    "video_transitions": "ビデオトランジション",
     "filter": {
       "groups": [
-        "Film Look",
-        "Film Look - Extrem",
-        "Film Look - Tint",
-        "Old Film",
-        "Defocus + Bokeh",
-        "Blur",
-        "Rays"
+        "フィルム ルック",
+        "フィルム ルック – エクストリーム",
+        "フィルム ルック – ティント",
+        "古いフィルム",
+        "ピンボケ + ボケ",
+        "ぼかし",
+        "光線"
       ],
-      "selected": "Film Look",
+      "selected": "フィルム ルック",
       "items": [
         "Ingrid #379",
         "Basic #324",
@@ -214,15 +214,15 @@
     },
     "transition": {
       "groups": [
-        "Shape Wipes",
-        "Classic Effects",
-        "Seamless Transitions",
+        "形状ワイプ",
+        "クラシック効果",
+        "シームレスなトランジション",
         "Glitch Transitions",
         "Spectral Wipes",
-        "Ripples",
-        "Glow Wipes"
+        "波紋",
+        "グロー ワイプ"
       ],
-      "selected": "Glow Wipes",
+      "selected": "グロー ワイプ",
       "items": [
         "Glow Star Wipe #02",
         "Glow Wipe #01",

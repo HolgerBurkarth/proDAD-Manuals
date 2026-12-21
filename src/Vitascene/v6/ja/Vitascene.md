@@ -140,7 +140,7 @@ Vitascene 5 からの変更点は、主に内部の仕組みにあります。
 - **グラフィックカードでより高速に:** Vitascene は Direct3D 11 で演算するようになりました。ビデオ編集ソフトが対応している場合、映像をグラフィックカード上で直接受け渡します (例: Adobe Premiere Pro の CUDA、DaVinci Resolve の OpenCL または CUDA)。これによりプレビューと書き出しが大幅に速くなります。
 - **より高い色深度:** Premiere Pro、DaVinci Resolve、VEGAS Pro では、32 ビット浮動小数点でも映像を処理します。
 - **新しいビデオ編集ソフト:** Wondershare Filmora と、主要ソフトの最新バージョンにも対応しました ([*F* ビデオ編集ソフトでの Vitascene](#F) を参照)。
-- **Premiere Pro で直接使えるプリセット:** 1,972 種類すべてのプリセットが、Premiere Pro の Effects パネルの **Presets** › **Vitascene** に、それぞれプレビュー画像付きで用意されています ([*F.1.1*](#F.1.1) を参照)。
+- **Premiere Pro で直接使えるプリセット:** 1,972 種類すべてのプリセットが、Premiere Pro の エフェクト パネルの **プリセット** › **Vitascene** に、それぞれプレビュー画像付きで用意されています ([*F.1.1*](#F.1.1) を参照)。
 - **新しい画面:** 落ち着いたダークデザイン、新しいアイコン、プリセット検索。
 
 <!-- TODO: Prüfen, ob die neue Oberfläche in 6.0 erscheint. -->
@@ -263,7 +263,7 @@ Vitascene はビデオ編集ソフトから専用のウィンドウで開きま�
 
 > :exclamation: ワークショップでは Vitascene のウィンドウを使います。DaVinci Resolve ではエフェクト **Vitascene v6** を使ってください ([*F.4*](#F.4) を参照)。Wondershare Filmora ではプリセットをソフト上で直接選び、それ以上の調整はしません ([*F.6*](#F.6) を参照)。
 
-> :bulb: Premiere Pro ではさらに早く使えます。**Presets** › **Vitascene** からプリセットを直接クリップにドラッグしてください ([*F.1.1*](#F.1.1) を参照)。
+> :bulb: Premiere Pro ではさらに早く使えます。**プリセット** › **Vitascene** からプリセットを直接クリップにドラッグしてください ([*F.1.1*](#F.1.1) を参照)。
 
 > 1. ビデオエフェクト (**proDAD** フォルダー) からエフェクト **Vitascene** をタイムライン上のクリップにドラッグします。
 
@@ -556,7 +556,7 @@ Vitascene はどのビデオ編集ソフトでも同じ流れで使います。
 以下の各節で、それぞれの項目の場所を説明します。
 
 + [*F.1* Adobe Premiere Pro](#F.1)
-  + [*F.1.1* Effects パネルのプリセット](#F.1.1)
+  + [*F.1.1* エフェクト パネルのプリセット](#F.1.1)
 + [*F.2* Grass Valley EDIUS](#F.2)
 + [*F.3* MAGIX Video Pro X と Video deluxe](#F.3)
 + [*F.4* DaVinci Resolve](#F.4)
@@ -596,16 +596,16 @@ Vitascene はどのビデオ編集ソフトでも同じ流れで使います。
 
 製品情報: [Adobe 用 proDAD](https://www.prodad.com/Plug-ins-fuer-Adobe-115160.html)
 
-### <a name="F.1.1"></a> *F.1.1* Effects パネルのプリセット
+### <a name="F.1.1"></a> *F.1.1* エフェクト パネルのプリセット
 
-Premiere Pro では、すべての Vitascene プリセットが **Effects** パネルの **Presets** › **Vitascene** に、それぞれプレビュー画像付きで表示されます。プリセットの効果をすぐに確認でき、ドラッグ 1 回でクリップに適用できます。Vitascene ウィンドウを開く必要はありません。
+Premiere Pro では、すべての Vitascene プリセットが **エフェクト** パネルの **プリセット** › **Vitascene** に、それぞれプレビュー画像付きで表示されます。プリセットの効果をすぐに確認でき、ドラッグ 1 回でクリップに適用できます。Vitascene ウィンドウを開く必要はありません。
 
 **フィルタープリセット**
 
 ![](./m/f-premiere-presets-filter.png "Premiere Pro のフィルタープリセット")
 
-1. **Effects** パネルで **Presets** › **Vitascene** フォルダーを開きます。
-2. **Filters** の下のグループを開きます (例: **Film Look**)。
+1. **エフェクト** パネルで **プリセット** › **Vitascene** フォルダーを開きます。
+2. **フィルター** の下のグループを開きます (例: **フィルム ルック**)。
 3. プリセットをクリップにドラッグします。
 
 <div style="page-break-after: always;"></div>
@@ -614,21 +614,21 @@ Premiere Pro では、すべての Vitascene プリセットが **Effects** パ�
 
 ![](./m/f-premiere-presets-transition.png "Premiere Pro のトランジションプリセット")
 
-1. **Effects** パネルで **Presets** › **Vitascene** フォルダーを開きます。
-2. **Transitions** の下のグループを開きます (例: **Glow Wipes**)。
+1. **エフェクト** パネルで **プリセット** › **Vitascene** フォルダーを開きます。
+2. **トランジション** の下のグループを開きます (例: **グロー ワイプ**)。
 3. プリセットを 2 つのクリップの間の編集点にドラッグします。
 
-フォルダーは Vitascene ウィンドウのグループに対応しています。フィルタープリセットはエフェクト **Vitascene** を、トランジションプリセットはトランジション **Vitascene Transition** を追加します。トランジションでは、グループとプリセットを **Effect Controls** で直接切り替えることもできます。その後 Vitascene ウィンドウを開くと ([*F.1.2*](#F.1.2) を参照)、選んだプリセットがすでに選択された状態になっていて、そのまま調整できます。
+フォルダーは Vitascene ウィンドウのグループに対応しています。フィルタープリセットはエフェクト **Vitascene** を、トランジションプリセットはトランジション **Vitascene Transition** を追加します。トランジションでは、グループとプリセットを **エフェクトコントロール** で直接切り替えることもできます。その後 Vitascene ウィンドウを開くと ([*F.1.2*](#F.1.2) を参照)、選んだプリセットがすでに選択された状態になっていて、そのまま調整できます。
 
-> :bulb: **Effects** パネル上部の検索フィールドで、プリセットを名前から探すこともできます (例: 「Glow Wipe」)。
+> :bulb: **エフェクト** パネル上部の検索フィールドで、プリセットを名前から探すこともできます (例: 「Glow Wipe」)。
 
 ### <a name="F.1.2"></a> *F.1.2* Vitascene エフェクトの適用と表示
 
 | | フィルター | トランジション |
 |---|---|---|
-| 場所 | **Effects** › **Video Effects** › **proDAD** | **Effects** › **Video Transitions** › **proDAD** |
+| 場所 | **エフェクト** › **ビデオエフェクト** › **proDAD** | **エフェクト** › **ビデオトランジション** › **proDAD** |
 | 適用 | クリップにドラッグ | 2 つのクリップの間にドラッグ |
-| 開く | **Effect Controls** › Vitascene › **Setup** | トランジションをクリック › **Effect Controls** › **Custom** |
+| 開く | **エフェクトコントロール** › Vitascene › **設定** | トランジションをクリック › **エフェクトコントロール** › **カスタム** |
 
 
 ## <a name="F.2"></a> *F.2* Grass Valley EDIUS

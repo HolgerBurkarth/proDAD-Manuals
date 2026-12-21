@@ -182,25 +182,25 @@
     }
   },
   "premiere_presets": {
-    "panel": "Effects",
-    "favorites": "Favorites",
-    "presets": "Presets",
-    "filter_folder": "Filters",
-    "transition_folder": "Transitions",
-    "lumetri": "Lumetri Presets",
-    "video_effects": "Video Effects",
-    "video_transitions": "Video Transitions",
+    "panel": "Efectos",
+    "favorites": "Favoritos",
+    "presets": "Ajustes preestablecidos",
+    "filter_folder": "Filtros",
+    "transition_folder": "Transiciones",
+    "lumetri": "Ajustes preestablecidos de Lumetri",
+    "video_effects": "Efectos de vídeo",
+    "video_transitions": "Transiciones de vídeo",
     "filter": {
       "groups": [
-        "Film Look",
-        "Film Look - Extrem",
-        "Film Look - Tint",
-        "Old Film",
-        "Defocus + Bokeh",
-        "Blur",
-        "Rays"
+        "Look película",
+        "Look película extremo",
+        "Look película - tintado",
+        "Película antigua",
+        "Desenfocado + Bokeh",
+        "Difuminado",
+        "Rayos"
       ],
-      "selected": "Film Look",
+      "selected": "Look película",
       "items": [
         "Ingrid #379",
         "Basic #324",
@@ -214,15 +214,15 @@
     },
     "transition": {
       "groups": [
-        "Shape Wipes",
-        "Classic Effects",
-        "Seamless Transitions",
+        "Cortinillas de forma",
+        "Efectos clásicos",
+        "Transiciones fluidas",
         "Glitch Transitions",
         "Spectral Wipes",
-        "Ripples",
-        "Glow Wipes"
+        "Ondas",
+        "Cortinillas de resplandor"
       ],
-      "selected": "Glow Wipes",
+      "selected": "Cortinillas de resplandor",
       "items": [
         "Glow Star Wipe #02",
         "Glow Wipe #01",

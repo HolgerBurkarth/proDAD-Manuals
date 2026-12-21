@@ -182,25 +182,25 @@
     }
   },
   "premiere_presets": {
-    "panel": "Effects",
-    "favorites": "Favorites",
-    "presets": "Presets",
-    "filter_folder": "Filters",
-    "transition_folder": "Transitions",
-    "lumetri": "Lumetri Presets",
-    "video_effects": "Video Effects",
-    "video_transitions": "Video Transitions",
+    "panel": "Effetti",
+    "favorites": "Preferiti",
+    "presets": "Predefiniti",
+    "filter_folder": "Filtri",
+    "transition_folder": "Transizioni",
+    "lumetri": "Predefiniti Lumetri",
+    "video_effects": "Effetti video",
+    "video_transitions": "Transizioni video",
     "filter": {
       "groups": [
-        "Film Look",
-        "Film Look - Extrem",
-        "Film Look - Tint",
-        "Old Film",
-        "Defocus + Bokeh",
-        "Blur",
-        "Rays"
+        "Film look",
+        "Film look - Estremo",
+        "Film look - Colori",
+        "Old film",
+        "Defokus + Bokeh",
+        "Sfocatura",
+        "Raggio"
       ],
-      "selected": "Film Look",
+      "selected": "Film look",
       "items": [
         "Ingrid #379",
         "Basic #324",
@@ -215,8 +215,8 @@
     "transition": {
       "groups": [
         "Shape Wipes",
-        "Classic Effects",
-        "Seamless Transitions",
+        "Classic effects",
+        "Transizioni senza interruzioni",
         "Glitch Transitions",
         "Spectral Wipes",
         "Ripples",

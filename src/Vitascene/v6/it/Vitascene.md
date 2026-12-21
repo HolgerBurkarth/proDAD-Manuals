@@ -140,7 +140,7 @@ Rispetto a Vitascene 5, la maggior parte delle novità riguarda il motore intern
 - **Più veloce grazie alla scheda grafica:** Vitascene ora calcola con Direct3D 11. Dove il programma di montaggio lo consente, Vitascene scambia le immagini direttamente sulla scheda grafica (ad es. CUDA in Adobe Premiere Pro, OpenCL o CUDA in DaVinci Resolve). Anteprima ed esportazione diventano molto più veloci.
 - **Maggiore profondità di colore:** in Premiere Pro, DaVinci Resolve e VEGAS Pro, Vitascene elabora le immagini anche in virgola mobile a 32 bit.
 - **Nuovi programmi di montaggio:** Vitascene funziona ora anche in Wondershare Filmora e nelle versioni attuali dei programmi di montaggio più diffusi (vedi [*F* Vitascene nel programma di montaggio](#F)).
-- **Preset direttamente in Premiere Pro:** tutti i 1.972 preset sono disponibili nel pannello Effects di Premiere Pro in **Presets** › **Vitascene**, ognuno con un'immagine di anteprima (vedi [*F.1.1*](#F.1.1)).
+- **Preset direttamente in Premiere Pro:** tutti i 1.972 preset sono disponibili nel pannello Effetti di Premiere Pro in **Predefiniti** › **Vitascene**, ognuno con un'immagine di anteprima (vedi [*F.1.1*](#F.1.1)).
 - **Interfaccia rinnovata:** design scuro e più tranquillo, nuove icone e una ricerca nei preset.
 
 <!-- TODO: Prüfen, ob die neue Oberfläche in 6.0 erscheint. -->
@@ -263,7 +263,7 @@ Ecco come applicare un filtro Vitascene a una clip. L'esempio usa Adobe Premiere
 
 > :exclamation: I workshop usano la finestra di Vitascene. In DaVinci Resolve usa a questo scopo l'effetto **Vitascene v6** (vedi [*F.4*](#F.4)). In Wondershare Filmora scegli i preset direttamente nel programma di montaggio e non li regoli ulteriormente (vedi [*F.6*](#F.6)).
 
-> :bulb: In Premiere Pro è ancora più rapido: trascina un preset direttamente da **Presets** › **Vitascene** sulla clip (vedi [*F.1.1*](#F.1.1)).
+> :bulb: In Premiere Pro è ancora più rapido: trascina un preset direttamente da **Predefiniti** › **Vitascene** sulla clip (vedi [*F.1.1*](#F.1.1)).
 
 > 1. Trascina l'effetto **Vitascene** dagli effetti video (cartella **proDAD**) su una clip nella timeline.
 
@@ -556,7 +556,7 @@ Vitascene funziona allo stesso modo in tutti i programmi di montaggio:
 Le sezioni seguenti mostrano dove si trovano le voci.
 
 + [*F.1* Adobe Premiere Pro](#F.1)
-  + [*F.1.1* Preset nel pannello Effects](#F.1.1)
+  + [*F.1.1* Preset nel pannello Effetti](#F.1.1)
 + [*F.2* Grass Valley EDIUS](#F.2)
 + [*F.3* MAGIX Video Pro X e Video deluxe](#F.3)
 + [*F.4* DaVinci Resolve](#F.4)
@@ -596,16 +596,16 @@ La procedura è la stessa ovunque. Cambiano solo i nomi delle finestre e dei men
 
 Informazioni sul prodotto: [proDAD per Adobe](https://www.prodad.com/Plug-ins-fuer-Adobe-115160.html)
 
-### <a name="F.1.1"></a> *F.1.1* Preset nel pannello Effects
+### <a name="F.1.1"></a> *F.1.1* Preset nel pannello Effetti
 
-In Premiere Pro trovi tutti i preset di Vitascene direttamente nel pannello **Effects** in **Presets** › **Vitascene**, ognuno con un'immagine di anteprima. Vedi subito l'effetto di un preset e lo applichi alla clip con un solo trascinamento. La finestra di Vitascene non serve.
+In Premiere Pro trovi tutti i preset di Vitascene direttamente nel pannello **Effetti** in **Predefiniti** › **Vitascene**, ognuno con un'immagine di anteprima. Vedi subito l'effetto di un preset e lo applichi alla clip con un solo trascinamento. La finestra di Vitascene non serve.
 
 **Preset di filtro**
 
 ![](./m/f-premiere-presets-filter.png "Preset di filtro in Premiere Pro")
 
-1. Nel pannello **Effects** apri la cartella **Presets** › **Vitascene**.
-2. In **Filters** apri un gruppo, ad es. **Film Look**.
+1. Nel pannello **Effetti** apri la cartella **Predefiniti** › **Vitascene**.
+2. In **Filtri** apri un gruppo, ad es. **Film look**.
 3. Trascina il preset sulla clip.
 
 <div style="page-break-after: always;"></div>
@@ -614,21 +614,21 @@ In Premiere Pro trovi tutti i preset di Vitascene direttamente nel pannello **Ef
 
 ![](./m/f-premiere-presets-transition.png "Preset di transizione in Premiere Pro")
 
-1. Nel pannello **Effects** apri la cartella **Presets** › **Vitascene**.
-2. In **Transitions** apri un gruppo, ad es. **Glow Wipes**.
+1. Nel pannello **Effetti** apri la cartella **Predefiniti** › **Vitascene**.
+2. In **Transizioni** apri un gruppo, ad es. **Glow Wipes**.
 3. Trascina il preset sul taglio tra due clip.
 
-Le cartelle corrispondono ai gruppi della finestra di Vitascene. Un preset di filtro aggiunge l'effetto **Vitascene**, un preset di transizione la transizione **Vitascene Transition**. Per una transizione puoi cambiare gruppo e preset anche direttamente negli **Effect Controls**. Se poi apri la finestra di Vitascene (vedi [*F.1.2*](#F.1.2)), il preset scelto è già selezionato e puoi regolarlo.
+Le cartelle corrispondono ai gruppi della finestra di Vitascene. Un preset di filtro aggiunge l'effetto **Vitascene**, un preset di transizione la transizione **Vitascene Transition**. Per una transizione puoi cambiare gruppo e preset anche direttamente negli **Controllo effetti**. Se poi apri la finestra di Vitascene (vedi [*F.1.2*](#F.1.2)), il preset scelto è già selezionato e puoi regolarlo.
 
-> :bulb: Con il campo di ricerca in alto nel pannello **Effects** trovi un preset anche per nome, ad es. «Glow Wipe».
+> :bulb: Con il campo di ricerca in alto nel pannello **Effetti** trovi un preset anche per nome, ad es. «Glow Wipe».
 
 ### <a name="F.1.2"></a> *F.1.2* Inserire e aprire l'effetto Vitascene
 
 | | Filtro | Transizione |
 |---|---|---|
-| Posizione | **Effects** › **Video Effects** › **proDAD** | **Effects** › **Video Transitions** › **proDAD** |
+| Posizione | **Effetti** › **Effetti video** › **proDAD** | **Effetti** › **Transizioni video** › **proDAD** |
 | Inserire | Trascinare sulla clip | Trascinare tra due clip |
-| Aprire | **Effect Controls** › Vitascene › **Setup** | Fare clic sulla transizione › **Effect Controls** › **Custom** |
+| Aprire | **Controllo effetti** › Vitascene › **Imposta** | Fare clic sulla transizione › **Controllo effetti** › **Personalizzato** |
 
 
 ## <a name="F.2"></a> *F.2* Grass Valley EDIUS
