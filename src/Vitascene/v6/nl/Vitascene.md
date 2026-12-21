@@ -140,6 +140,7 @@ Ten opzichte van Vitascene 5 is er vooral onder de motorkap veel veranderd:
 - **Sneller dankzij de videokaart:** Vitascene rekent nu met Direct3D 11. Waar het videobewerkingsprogramma dat toestaat, wisselt Vitascene de beelden rechtstreeks op de videokaart uit (bijv. CUDA in Adobe Premiere Pro, OpenCL of CUDA in DaVinci Resolve). Voorbeeld en export worden daardoor duidelijk sneller.
 - **Grotere kleurdiepte:** in Premiere Pro, DaVinci Resolve en VEGAS Pro verwerkt Vitascene beelden ook in 32-bits drijvende komma.
 - **Nieuwe videobewerkingsprogramma's:** Vitascene werkt nu ook in Wondershare Filmora en in actuele versies van de bekende programma's (zie [*F* Vitascene in het videobewerkingsprogramma](#F)).
+- **Presets direct in Premiere Pro:** alle 1.972 presets staan in het Effects-paneel van Premiere Pro onder **Presets** › **Vitascene**, elk met een voorbeeldafbeelding (zie [*F.1.1*](#F.1.1)).
 - **Vernieuwde interface:** donker, rustiger ontwerp, nieuwe pictogrammen en een zoekfunctie in de presets.
 
 <!-- TODO: Prüfen, ob die neue Oberfläche in 6.0 erscheint. -->
@@ -261,6 +262,8 @@ Vitascene opent vanuit het videobewerkingsprogramma in een eigen venster. De zel
 Zo plaatst u een Vitascene-filter op een clip. Adobe Premiere Pro dient als voorbeeld; in andere programma's vindt u de items op de plek die in hoofdstuk [*F*](#F) staat.
 
 > :exclamation: De workshops gebruiken het Vitascene-venster. Gebruik in DaVinci Resolve hiervoor het effect **Vitascene v6** (zie [*F.4*](#F.4)). In Wondershare Filmora kiest u de presets rechtstreeks in het programma en past u ze niet verder aan (zie [*F.6*](#F.6)).
+
+> :bulb: In Premiere Pro gaat het nog sneller: sleep een preset direct uit **Presets** › **Vitascene** naar de clip (zie [*F.1.1*](#F.1.1)).
 
 > 1. Sleep het effect **Vitascene** uit de video-effecten (map **proDAD**) naar een clip in de tijdlijn.
 
@@ -553,6 +556,7 @@ Vitascene werkt in alle videobewerkingsprogramma's op dezelfde manier:
 De volgende paragrafen laten zien waar u de items vindt.
 
 + [*F.1* Adobe Premiere Pro](#F.1)
+  + [*F.1.1* Presets in het Effects-paneel](#F.1.1)
 + [*F.2* Grass Valley EDIUS](#F.2)
 + [*F.3* MAGIX Video Pro X en Video deluxe](#F.3)
 + [*F.4* DaVinci Resolve](#F.4)
@@ -586,9 +590,39 @@ De werkwijze is overal gelijk. Alleen de namen van vensters en menu's verschille
 <!-- TODO: Menünamen der Hosts in der jeweiligen Sprache prüfen (derzeit Englisch). -->
 
 
+<div style="page-break-after: always;"></div>
+
 ## <a name="F.1"></a> *F.1* Adobe Premiere Pro
 
 Productinformatie: [proDAD voor Adobe](https://www.prodad.com/Plug-ins-fuer-Adobe-115160.html)
+
+### <a name="F.1.1"></a> *F.1.1* Presets in het Effects-paneel
+
+In Premiere Pro vindt u alle Vitascene-presets direct in het paneel **Effects** onder **Presets** › **Vitascene**, elk met een voorbeeldafbeelding. U ziet meteen hoe een preset werkt en past hem met één keer slepen toe op de clip. Het Vitascene-venster hebt u daarvoor niet nodig.
+
+**Filterpresets**
+
+![](./m/f-premiere-presets-filter.png "Filterpresets in Premiere Pro")
+
+1. Open in het paneel **Effects** de map **Presets** › **Vitascene**.
+2. Open onder **Filters** een groep, bijv. **Film Look**.
+3. Sleep de preset naar de clip.
+
+<div style="page-break-after: always;"></div>
+
+**Overgangspresets**
+
+![](./m/f-premiere-presets-transition.png "Overgangspresets in Premiere Pro")
+
+1. Open in het paneel **Effects** de map **Presets** › **Vitascene**.
+2. Open onder **Transitions** een groep, bijv. **Glow Wipes**.
+3. Sleep de preset naar de las tussen twee clips.
+
+De mappen komen overeen met de groepen in het Vitascene-venster. Een filterpreset voegt het effect **Vitascene** toe, een overgangspreset de overgang **Vitascene Transition**. Bij een overgang wisselt u groep en preset ook direct in de **Effect Controls**. Opent u daarna het Vitascene-venster (zie [*F.1.2*](#F.1.2)), dan is de gekozen preset daar al gemarkeerd en past u hem aan.
+
+> :bulb: Met het zoekveld boven in het paneel **Effects** vindt u een preset ook op naam, bijv. "Glow Wipe".
+
+### <a name="F.1.2"></a> *F.1.2* Vitascene-effect invoegen en openen
 
 | | Filter | Overgang |
 |---|---|---|

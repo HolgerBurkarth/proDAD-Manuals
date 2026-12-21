@@ -141,6 +141,7 @@ Compared with Vitascene 5, most of the changes are under the hood:
 - **Faster thanks to the graphics card:** Vitascene now renders with Direct3D 11. Where the editing program allows it, Vitascene exchanges images directly on the graphics card (e.g. CUDA in Adobe Premiere Pro, OpenCL or CUDA in DaVinci Resolve). Preview and export become much faster.
 - **Higher color depth:** In Premiere Pro, DaVinci Resolve and VEGAS Pro, Vitascene also processes images in 32-bit floating point.
 - **New editing programs:** Vitascene now also runs in Wondershare Filmora and in current versions of the well-known editing programs (see [*F* Vitascene in the editing program](#F)).
+- **Presets right in Premiere Pro:** All 1,972 presets are available in the Premiere Pro Effects panel under **Presets** › **Vitascene**, each with a preview image (see [*F.1.1*](#F.1.1)).
 - **Revised interface:** a dark, calmer design, new icons and a search in the presets.
 
 <!-- TODO: Check whether the new interface (intui style, preset search) ships with 6.0 or later. -->
@@ -267,6 +268,8 @@ Vitascene opens from the editing program in its own window. The stand-alone vers
 This is how you put a Vitascene filter on a clip. Adobe Premiere Pro serves as the example; in other editing programs you find the entries where chapter [*F*](#F) says.
 
 > :exclamation: The workshops use the Vitascene window. In DaVinci Resolve, use the **Vitascene v6** effect for this (see [*F.4*](#F.4)). In Wondershare Filmora, you choose the presets directly in the editing program and do not adjust them further (see [*F.6*](#F.6)).
+
+> :bulb: In Premiere Pro it is even faster: drag a preset straight from **Presets** › **Vitascene** onto the clip (see [*F.1.1*](#F.1.1)).
 
 > 1. Drag the **Vitascene** effect from the video effects (folder **proDAD**) onto a clip in the timeline.
 
@@ -564,6 +567,7 @@ Vitascene works the same way in all editing programs:
 The following sections show where to find the entries.
 
 + [*F.1* Adobe Premiere Pro](#F.1)
+  + [*F.1.1* Presets in the Effects panel](#F.1.1)
 + [*F.2* Grass Valley EDIUS](#F.2)
 + [*F.3* MAGIX Video Pro X and Video deluxe](#F.3)
 + [*F.4* DaVinci Resolve](#F.4)
@@ -597,9 +601,39 @@ The workflow is the same in all editing programs. Only the names of the windows 
 <!-- TODO: Check the display names of the entries in each host with 6.0. -->
 
 
+<div style="page-break-after: always;"></div>
+
 ## <a name="F.1"></a> *F.1* Adobe Premiere Pro
 
 Product information: [proDAD for Adobe](https://www.prodad.com/Plug-ins-fuer-Adobe-115160.html)
+
+### <a name="F.1.1"></a> *F.1.1* Presets in the Effects panel
+
+In Premiere Pro you find all Vitascene presets directly in the **Effects** panel under **Presets** › **Vitascene**, each with a preview image. You see at once what a preset looks like and apply it to the clip in one drag. You do not need the Vitascene window for this.
+
+**Filter presets**
+
+![](./m/f-premiere-presets-filter.png "Filter presets in Premiere Pro")
+
+1. In the **Effects** panel, open the **Presets** › **Vitascene** folder.
+2. Under **Filters**, open a group, e.g. **Film Look**.
+3. Drag the preset onto the clip.
+
+<div style="page-break-after: always;"></div>
+
+**Transition presets**
+
+![](./m/f-premiere-presets-transition.png "Transition presets in Premiere Pro")
+
+1. In the **Effects** panel, open the **Presets** › **Vitascene** folder.
+2. Under **Transitions**, open a group, e.g. **Glow Wipes**.
+3. Drag the preset onto the cut between two clips.
+
+The folders correspond to the groups in the Vitascene window. A filter preset adds the **Vitascene** effect, a transition preset adds the **Vitascene Transition** transition. For a transition you can also change group and preset directly in the **Effect Controls**. If you then open the Vitascene window (see [*F.1.2*](#F.1.2)), the chosen preset is already selected there and you can adjust it.
+
+> :bulb: You can also find a preset by name with the search field at the top of the **Effects** panel, e.g. "Glow Wipe".
+
+### <a name="F.1.2"></a> *F.1.2* Inserting and opening the Vitascene effect
 
 | | Filter | Transition |
 |---|---|---|

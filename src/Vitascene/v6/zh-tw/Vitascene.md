@@ -140,6 +140,7 @@ proDAD GmbH * Gauertstr. 2 * 78194 Immendingen * Germany * HRB 1077
 - **藉助顯示卡更快:** Vitascene 現在使用 Direct3D 11 進行計算。只要影片剪輯軟體支援，畫面就直接在顯示卡上交換（例如 Adobe Premiere Pro 中的 CUDA，DaVinci Resolve 中的 OpenCL 或 CUDA）。預覽和匯出因此明顯加快。
 - **更高的色彩深度:** 在 Premiere Pro、DaVinci Resolve 和 VEGAS Pro 中，Vitascene 也能以 32 位浮點處理畫面。
 - **新增影片剪輯軟體:** Vitascene 現在也支援 Wondershare Filmora 以及常用軟體的最新版本（參見 [*F* 在影片剪輯軟體中使用 Vitascene](#F)）。
+- **直接在 Premiere Pro 中使用預設：** 全部 1,972 個預設都在 Premiere Pro 的 Effects 面板中的 **Presets** › **Vitascene** 下，每個都附有預覽圖 (參見 [*F.1.1*](#F.1.1))。
 - **全新介面:** 深色、更簡潔的設計，新圖示，以及預設搜尋。
 
 <!-- TODO: Prüfen, ob die neue Oberfläche in 6.0 erscheint. -->
@@ -261,6 +262,8 @@ Vitascene 從影片剪輯軟體中以獨立視窗開啟。獨立版具有相同�
 下面介紹如何將 Vitascene 濾鏡應用到片段上。以 Adobe Premiere Pro 為例；在其他軟體中，相關項目位於第 [*F*](#F) 章所述的位置。
 
 > :exclamation: 實作教學使用 Vitascene 視窗。在 DaVinci Resolve 中請使用特效 **Vitascene v6**（參見 [*F.4*](#F.4)）。在 Wondershare Filmora 中，預設直接在軟體中選擇，不再進一步調整（參見 [*F.6*](#F.6)）。
+
+> :bulb: 在 Premiere Pro 中更快：直接從 **Presets** › **Vitascene** 將預設拖曳到片段上 (參見 [*F.1.1*](#F.1.1))。
 
 > 1. 將特效 **Vitascene** 從影片特效（**proDAD** 資料夾）拖曳到時間軸上的片段上。
 
@@ -553,6 +556,7 @@ Vitascene 從影片剪輯軟體中以獨立視窗開啟。獨立版具有相同�
 以下各節說明各項目的位置。
 
 + [*F.1* Adobe Premiere Pro](#F.1)
+  + [*F.1.1* Effects 面板中的預設](#F.1.1)
 + [*F.2* Grass Valley EDIUS](#F.2)
 + [*F.3* MAGIX Video Pro X 和 Video deluxe](#F.3)
 + [*F.4* DaVinci Resolve](#F.4)
@@ -586,9 +590,39 @@ Vitascene 從影片剪輯軟體中以獨立視窗開啟。獨立版具有相同�
 <!-- TODO: Menünamen der Hosts in der jeweiligen Sprache prüfen (derzeit Englisch). -->
 
 
+<div style="page-break-after: always;"></div>
+
 ## <a name="F.1"></a> *F.1* Adobe Premiere Pro
 
 產品資訊：[proDAD for Adobe](https://www.prodad.com/Plug-ins-fuer-Adobe-115160.html)
+
+### <a name="F.1.1"></a> *F.1.1* Effects 面板中的預設
+
+在 Premiere Pro 中，您可以直接在 **Effects** 面板的 **Presets** › **Vitascene** 下找到所有 Vitascene 預設，每個都附有預覽圖。您可以馬上看到預設的效果，只要拖曳一次就能套用到片段上，不需要開啟 Vitascene 視窗。
+
+**濾鏡預設**
+
+![](./m/f-premiere-presets-filter.png "Premiere Pro 中的濾鏡預設")
+
+1. 在 **Effects** 面板中開啟 **Presets** › **Vitascene** 資料夾。
+2. 在 **Filters** 下開啟一個群組，例如 **Film Look**。
+3. 將預設拖曳到片段上。
+
+<div style="page-break-after: always;"></div>
+
+**轉場預設**
+
+![](./m/f-premiere-presets-transition.png "Premiere Pro 中的轉場預設")
+
+1. 在 **Effects** 面板中開啟 **Presets** › **Vitascene** 資料夾。
+2. 在 **Transitions** 下開啟一個群組，例如 **Glow Wipes**。
+3. 將預設拖曳到兩個片段之間的剪接點上。
+
+這些資料夾對應 Vitascene 視窗中的群組。濾鏡預設會加入特效 **Vitascene**，轉場預設會加入轉場 **Vitascene Transition**。對於轉場，您也可以直接在 **Effect Controls** 中切換群組和預設。之後開啟 Vitascene 視窗時 (參見 [*F.1.2*](#F.1.2))，所選的預設已經標示出來，您可以接著調整。
+
+> :bulb: 使用 **Effects** 面板上方的搜尋欄位，也可以依名稱找到預設，例如「Glow Wipe」。
+
+### <a name="F.1.2"></a> *F.1.2* 插入並開啟 Vitascene 特效
 
 | | 濾鏡 | 轉場 |
 |---|---|---|

@@ -140,6 +140,7 @@ proDAD GmbH * Gauertstr. 2 * 78194 Immendingen * Germany * HRB 1077
 - **借助显卡更快:** Vitascene 现在使用 Direct3D 11 进行计算。只要视频编辑软件支持，画面就直接在显卡上交换（例如 Adobe Premiere Pro 中的 CUDA，DaVinci Resolve 中的 OpenCL 或 CUDA）。预览和导出因此明显加快。
 - **更高的色彩深度:** 在 Premiere Pro、DaVinci Resolve 和 VEGAS Pro 中，Vitascene 也能以 32 位浮点处理画面。
 - **新增视频编辑软件:** Vitascene 现在也支持 Wondershare Filmora 以及常用软件的最新版本（参见 [*F* 在视频编辑软件中使用 Vitascene](#F)）。
+- **直接在 Premiere Pro 中使用预设：** 全部 1,972 个预设都在 Premiere Pro 的 Effects 面板中的 **Presets** › **Vitascene** 下，每个都附有预览图 (参见 [*F.1.1*](#F.1.1))。
 - **全新界面:** 深色、更简洁的设计，新图标，以及预设搜索。
 
 <!-- TODO: Prüfen, ob die neue Oberfläche in 6.0 erscheint. -->
@@ -261,6 +262,8 @@ Vitascene 从视频编辑软件中以独立窗口打开。独立版具有相同�
 下面介绍如何将 Vitascene 滤镜应用到片段上。以 Adobe Premiere Pro 为例；在其他软件中，相关项目位于第 [*F*](#F) 章所述的位置。
 
 > :exclamation: 实例教程使用 Vitascene 窗口。在 DaVinci Resolve 中请使用特效 **Vitascene v6**（参见 [*F.4*](#F.4)）。在 Wondershare Filmora 中，预设直接在软件中选择，不再进一步调整（参见 [*F.6*](#F.6)）。
+
+> :bulb: 在 Premiere Pro 中更快：直接从 **Presets** › **Vitascene** 将预设拖动到片段上 (参见 [*F.1.1*](#F.1.1))。
 
 > 1. 将特效 **Vitascene** 从视频特效（**proDAD** 文件夹）拖到时间线上的片段上。
 
@@ -553,6 +556,7 @@ Vitascene 从视频编辑软件中以独立窗口打开。独立版具有相同�
 以下各节说明各项目的位置。
 
 + [*F.1* Adobe Premiere Pro](#F.1)
+  + [*F.1.1* Effects 面板中的预设](#F.1.1)
 + [*F.2* Grass Valley EDIUS](#F.2)
 + [*F.3* MAGIX Video Pro X 和 Video deluxe](#F.3)
 + [*F.4* DaVinci Resolve](#F.4)
@@ -586,9 +590,39 @@ Vitascene 从视频编辑软件中以独立窗口打开。独立版具有相同�
 <!-- TODO: Menünamen der Hosts in der jeweiligen Sprache prüfen (derzeit Englisch). -->
 
 
+<div style="page-break-after: always;"></div>
+
 ## <a name="F.1"></a> *F.1* Adobe Premiere Pro
 
 产品信息：[proDAD for Adobe](https://www.prodad.com/Plug-ins-fuer-Adobe-115160.html)
+
+### <a name="F.1.1"></a> *F.1.1* Effects 面板中的预设
+
+在 Premiere Pro 中，您可以直接在 **Effects** 面板的 **Presets** › **Vitascene** 下找到所有 Vitascene 预设，每个都附有预览图。您可以马上看到预设的效果，只需拖动一次就能应用到片段上，不需要打开 Vitascene 窗口。
+
+**滤镜预设**
+
+![](./m/f-premiere-presets-filter.png "Premiere Pro 中的滤镜预设")
+
+1. 在 **Effects** 面板中打开 **Presets** › **Vitascene** 文件夹。
+2. 在 **Filters** 下打开一个组，例如 **Film Look**。
+3. 将预设拖动到片段上。
+
+<div style="page-break-after: always;"></div>
+
+**转场预设**
+
+![](./m/f-premiere-presets-transition.png "Premiere Pro 中的转场预设")
+
+1. 在 **Effects** 面板中打开 **Presets** › **Vitascene** 文件夹。
+2. 在 **Transitions** 下打开一个组，例如 **Glow Wipes**。
+3. 将预设拖动到两个片段之间的剪辑点上。
+
+这些文件夹对应 Vitascene 窗口中的组。滤镜预设会添加特效 **Vitascene**，转场预设会添加转场 **Vitascene Transition**。对于转场，您也可以直接在 **Effect Controls** 中切换组和预设。之后打开 Vitascene 窗口时 (参见 [*F.1.2*](#F.1.2))，所选的预设已经被选中，您可以接着调整。
+
+> :bulb: 使用 **Effects** 面板上方的搜索框，也可以按名称找到预设，例如“Glow Wipe”。
+
+### <a name="F.1.2"></a> *F.1.2* 插入并打开 Vitascene 特效
 
 | | 滤镜 | 转场 |
 |---|---|---|

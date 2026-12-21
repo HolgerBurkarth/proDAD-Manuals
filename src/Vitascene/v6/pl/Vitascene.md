@@ -140,6 +140,7 @@ W porównaniu z Vitascene 5 najwięcej zmieniło się „pod maską”:
 - **Szybciej dzięki karcie graficznej:** Vitascene liczy teraz z użyciem Direct3D 11. Jeśli program do montażu na to pozwala, Vitascene wymienia obrazy bezpośrednio na karcie graficznej (np. CUDA w Adobe Premiere Pro, OpenCL lub CUDA w DaVinci Resolve). Podgląd i eksport są dzięki temu wyraźnie szybsze.
 - **Większa głębia kolorów:** w Premiere Pro, DaVinci Resolve i VEGAS Pro Vitascene przetwarza obrazy także w 32-bitowej precyzji zmiennoprzecinkowej.
 - **Nowe programy do montażu:** Vitascene działa teraz także w Wondershare Filmora oraz w aktualnych wersjach znanych programów (zob. [*F* Vitascene w programie do montażu](#F)).
+- **Szablony bezpośrednio w Premiere Pro:** wszystkie 1972 szablony są dostępne w panelu Effects programu Premiere Pro w **Presets** › **Vitascene**, każdy z obrazem podglądu (zob. [*F.1.1*](#F.1.1)).
 - **Odnowiony interfejs:** ciemny, spokojniejszy wygląd, nowe ikony i wyszukiwanie w szablonach.
 
 <!-- TODO: Prüfen, ob die neue Oberfläche in 6.0 erscheint. -->
@@ -261,6 +262,8 @@ Vitascene otwiera się z programu do montażu we własnym oknie. Wersja samodzie
 Tak nałożysz filtr Vitascene na klip. Przykładem jest Adobe Premiere Pro; w innych programach elementy znajdziesz w miejscu podanym w rozdziale [*F*](#F).
 
 > :exclamation: Warsztaty korzystają z okna Vitascene. W DaVinci Resolve użyj do tego efektu **Vitascene v6** (zob. [*F.4*](#F.4)). W Wondershare Filmora szablony wybiera się bezpośrednio w programie i nie dostosowuje się ich dalej (zob. [*F.6*](#F.6)).
+
+> :bulb: W Premiere Pro jest jeszcze szybciej: przeciągnij szablon bezpośrednio z **Presets** › **Vitascene** na klip (zob. [*F.1.1*](#F.1.1)).
 
 > 1. Przeciągnij efekt **Vitascene** z efektów wideo (folder **proDAD**) na klip na osi czasu.
 
@@ -551,6 +554,7 @@ Vitascene działa we wszystkich programach do montażu tak samo:
 Kolejne podrozdziały pokazują, gdzie znajdziesz poszczególne elementy.
 
 + [*F.1* Adobe Premiere Pro](#F.1)
+  + [*F.1.1* Szablony w panelu Effects](#F.1.1)
 + [*F.2* Grass Valley EDIUS](#F.2)
 + [*F.3* MAGIX Video Pro X i Video deluxe](#F.3)
 + [*F.4* DaVinci Resolve](#F.4)
@@ -584,9 +588,39 @@ Sposób postępowania jest wszędzie taki sam. Różnią się tylko nazwy okien 
 <!-- TODO: Menünamen der Hosts in der jeweiligen Sprache prüfen (derzeit Englisch). -->
 
 
+<div style="page-break-after: always;"></div>
+
 ## <a name="F.1"></a> *F.1* Adobe Premiere Pro
 
 Informacje o produkcie: [proDAD dla Adobe](https://www.prodad.com/Plug-ins-fuer-Adobe-115160.html)
+
+### <a name="F.1.1"></a> *F.1.1* Szablony w panelu Effects
+
+W Premiere Pro wszystkie szablony Vitascene znajdziesz bezpośrednio w panelu **Effects** w **Presets** › **Vitascene**, każdy z obrazem podglądu. Od razu widzisz, jak działa szablon, i jednym przeciągnięciem nakładasz go na klip. Okno Vitascene nie jest do tego potrzebne.
+
+**Szablony filtrów**
+
+![](./m/f-premiere-presets-filter.png "Szablony filtrów w Premiere Pro")
+
+1. W panelu **Effects** otwórz folder **Presets** › **Vitascene**.
+2. W **Filters** otwórz grupę, np. **Film Look**.
+3. Przeciągnij szablon na klip.
+
+<div style="page-break-after: always;"></div>
+
+**Szablony przejść**
+
+![](./m/f-premiere-presets-transition.png "Szablony przejść w Premiere Pro")
+
+1. W panelu **Effects** otwórz folder **Presets** › **Vitascene**.
+2. W **Transitions** otwórz grupę, np. **Glow Wipes**.
+3. Przeciągnij szablon na cięcie między dwoma klipami.
+
+Foldery odpowiadają grupom w oknie Vitascene. Szablon filtra dodaje efekt **Vitascene**, szablon przejścia dodaje przejście **Vitascene Transition**. W przypadku przejścia grupę i szablon możesz zmienić też bezpośrednio w **Effect Controls**. Jeśli potem otworzysz okno Vitascene (zob. [*F.1.2*](#F.1.2)), wybrany szablon jest tam już zaznaczony i możesz go dostosować.
+
+> :bulb: Polem wyszukiwania u góry panelu **Effects** znajdziesz szablon także po nazwie, np. „Glow Wipe”.
+
+### <a name="F.1.2"></a> *F.1.2* Wstawianie i otwieranie efektu Vitascene
 
 | | Filtr | Przejście |
 |---|---|---|

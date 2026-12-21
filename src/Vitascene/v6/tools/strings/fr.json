@@ -180,5 +180,59 @@
         "Modifier ..."
       ]
     }
+  },
+  "premiere_presets": {
+    "panel": "Effects",
+    "favorites": "Favorites",
+    "presets": "Presets",
+    "filter_folder": "Filters",
+    "transition_folder": "Transitions",
+    "lumetri": "Lumetri Presets",
+    "video_effects": "Video Effects",
+    "video_transitions": "Video Transitions",
+    "filter": {
+      "groups": [
+        "Film Look",
+        "Film Look - Extrem",
+        "Film Look - Tint",
+        "Old Film",
+        "Defocus + Bokeh",
+        "Blur",
+        "Rays"
+      ],
+      "selected": "Film Look",
+      "items": [
+        "Ingrid #379",
+        "Basic #324",
+        "Visage #171",
+        "Cool #170",
+        "Warm #232",
+        "Floor #120",
+        "Pink #235",
+        "Bleach #175"
+      ]
+    },
+    "transition": {
+      "groups": [
+        "Shape Wipes",
+        "Classic Effects",
+        "Seamless Transitions",
+        "Glitch Transitions",
+        "Spectral Wipes",
+        "Ripples",
+        "Glow Wipes"
+      ],
+      "selected": "Glow Wipes",
+      "items": [
+        "Glow Star Wipe #02",
+        "Glow Wipe #01",
+        "Glow Center Sweep #04",
+        "Glow High Star #38",
+        "Glow Ripple Wipe #07",
+        "Glow Cloud Wipe #10",
+        "Glow Stretch Dissolve #11",
+        "Glow Blinds Wipe #15"
+      ]
+    }
   }
 }

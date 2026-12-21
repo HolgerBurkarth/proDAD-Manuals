@@ -140,6 +140,7 @@ Vitascene 5'e göre değişikliklerin çoğu arka planda gerçekleşti:
 - **Ekran kartı sayesinde daha hızlı:** Vitascene artık Direct3D 11 ile hesaplar. Video düzenleme programı izin verdiğinde görüntüler doğrudan ekran kartı üzerinde aktarılır (ör. Adobe Premiere Pro'da CUDA, DaVinci Resolve'da OpenCL veya CUDA). Önizleme ve dışa aktarma böylece belirgin şekilde hızlanır.
 - **Daha yüksek renk derinliği:** Premiere Pro, DaVinci Resolve ve VEGAS Pro'da Vitascene görüntüleri 32 bit kayan noktalı olarak da işler.
 - **Yeni video düzenleme programları:** Vitascene artık Wondershare Filmora'da ve bilinen programların güncel sürümlerinde de çalışır (bkz. [*F* Video düzenleme programında Vitascene](#F)).
+- **Şablonlar doğrudan Premiere Pro'da:** 1.972 şablonun tümü Premiere Pro'nun Effects panelinde **Presets** › **Vitascene** altında, her biri önizleme resmiyle hazırdır (bkz. [*F.1.1*](#F.1.1)).
 - **Yenilenmiş arayüz:** koyu ve daha sade tasarım, yeni simgeler ve şablonlarda arama.
 
 <!-- TODO: Prüfen, ob die neue Oberfläche in 6.0 erscheint. -->
@@ -261,6 +262,8 @@ Vitascene, video düzenleme programından kendi penceresinde açılır. Bağıms
 Bir klibe Vitascene filtresini şöyle uygularsınız. Örnek olarak Adobe Premiere Pro kullanılmıştır; diğer programlarda öğeleri [*F*](#F) bölümünde belirtilen yerde bulursunuz.
 
 > :exclamation: Atölyeler Vitascene penceresini kullanır. DaVinci Resolve'da bunun için **Vitascene v6** efektini kullanın (bkz. [*F.4*](#F.4)). Wondershare Filmora'da şablonlar doğrudan programda seçilir ve ayrıca ayarlanmaz (bkz. [*F.6*](#F.6)).
+
+> :bulb: Premiere Pro'da daha da hızlıdır: Bir şablonu doğrudan **Presets** › **Vitascene** içinden klibe sürükleyin (bkz. [*F.1.1*](#F.1.1)).
 
 > 1. **Vitascene** efektini video efektlerinden (**proDAD** klasörü) zaman çizelgesindeki bir klibe sürükleyin.
 
@@ -553,6 +556,7 @@ Vitascene tüm video düzenleme programlarında aynı şekilde çalışır:
 Aşağıdaki bölümler öğeleri nerede bulacağınızı gösterir.
 
 + [*F.1* Adobe Premiere Pro](#F.1)
+  + [*F.1.1* Effects panelindeki şablonlar](#F.1.1)
 + [*F.2* Grass Valley EDIUS](#F.2)
 + [*F.3* MAGIX Video Pro X ve Video deluxe](#F.3)
 + [*F.4* DaVinci Resolve](#F.4)
@@ -586,9 +590,39 @@ Aşağıdaki bölümler öğeleri nerede bulacağınızı gösterir.
 <!-- TODO: Menünamen der Hosts in der jeweiligen Sprache prüfen (derzeit Englisch). -->
 
 
+<div style="page-break-after: always;"></div>
+
 ## <a name="F.1"></a> *F.1* Adobe Premiere Pro
 
 Ürün bilgisi: [Adobe için proDAD](https://www.prodad.com/Plug-ins-fuer-Adobe-115160.html)
+
+### <a name="F.1.1"></a> *F.1.1* Effects panelindeki şablonlar
+
+Premiere Pro'da tüm Vitascene şablonlarını doğrudan **Effects** panelinde **Presets** › **Vitascene** altında, her biri önizleme resmiyle bulursunuz. Bir şablonun nasıl göründüğünü hemen görür ve tek bir sürüklemeyle klibe uygularsınız. Bunun için Vitascene penceresine gerek yoktur.
+
+**Filtre şablonları**
+
+![](./m/f-premiere-presets-filter.png "Premiere Pro'da filtre şablonları")
+
+1. **Effects** panelinde **Presets** › **Vitascene** klasörünü açın.
+2. **Filters** altında bir grup açın, ör. **Film Look**.
+3. Şablonu klibe sürükleyin.
+
+<div style="page-break-after: always;"></div>
+
+**Geçiş şablonları**
+
+![](./m/f-premiere-presets-transition.png "Premiere Pro'da geçiş şablonları")
+
+1. **Effects** panelinde **Presets** › **Vitascene** klasörünü açın.
+2. **Transitions** altında bir grup açın, ör. **Glow Wipes**.
+3. Şablonu iki klip arasındaki kesme noktasına sürükleyin.
+
+Klasörler Vitascene penceresindeki gruplara karşılık gelir. Bir filtre şablonu **Vitascene** efektini, bir geçiş şablonu **Vitascene Transition** geçişini ekler. Geçişte grubu ve şablonu doğrudan **Effect Controls** içinde de değiştirebilirsiniz. Ardından Vitascene penceresini açarsanız (bkz. [*F.1.2*](#F.1.2)), seçilen şablon orada zaten işaretlidir ve onu ayarlayabilirsiniz.
+
+> :bulb: **Effects** panelinin üstündeki arama alanıyla bir şablonu adıyla da bulursunuz, ör. "Glow Wipe".
+
+### <a name="F.1.2"></a> *F.1.2* Vitascene efektini ekleme ve açma
 
 | | Filtre | Geçiş |
 |---|---|---|
