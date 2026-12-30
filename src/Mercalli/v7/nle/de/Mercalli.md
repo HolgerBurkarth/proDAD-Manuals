@@ -203,16 +203,16 @@ proDAD GmbH * Gauertstr. 2 * 78194 Immendingen * Deutschland * HRB 1077
 
 | Schnittprogramm | Mercalli Pro berechnet das Bild auf ... |
 |---|---|
-| Premiere Pro, Media Encoder | der **Grafikkarte** ab Version 2027 (27.0) mit NVIDIA-Karte, wenn als Renderer CUDA eingestellt ist. Der Prozessor rechnet Halbbilder (interlaced), Zeitlupe, Zeitraffer, Rückwärtslauf, nicht quadratische Pixel, Clips ohne fertige Analyse und Clips, die kleiner als die Sequenz sind (z. B. 720p in HD). |
+| Premiere Pro, Media Encoder | der **Grafikkarte** ab Version 2027 (27.0) mit NVIDIA-Karte, wenn als Renderer CUDA eingestellt ist. Der Prozessor rechnet Halbbilder, Zeitlupe, Zeitraffer, Rückwärtslauf, Sequenzen mit nicht quadratischen Pixeln, Clips ohne fertige Analyse und Clips, die kleiner als die Sequenz sind (z. B. 720p in HD). |
 | MAGIX | der **Grafikkarte** (DirectX 11, alle Hersteller) bei Projekten mit ganzer Bildrate, zum Beispiel 25, 30, 50 oder 60 Bildern pro Sekunde. Bei 23,976, 29,97 und 59,94 rechnet der Prozessor. |
 | OFX: DaVinci Resolve | der **Grafikkarte** (NVIDIA, über CUDA oder OpenCL). Mit anderen Grafikkarten rechnet der Prozessor. |
 | Alle anderen | dem Prozessor: After Effects, VEGAS Pro, Wondershare Filmora, EDIUS, Corel VideoStudio |
 
-Das Ergebnis sieht auf beiden Wegen praktisch gleich aus. Die Videoanalyse läuft immer auf dem Prozessor.
+Das Ergebnis ist praktisch gleich. Die Videoanalyse läuft immer auf dem Prozessor.
 
 **CMOS Fixr Pro** nutzt für seine genauen Methoden überall die Grafikkarte, auch in Premiere Pro. **Mercalli RT**, **Picture Enhanzr** und **Denoisr** rechnen auf dem Prozessor.
 
-<!-- TODO: Holger: GPU-Tabelle bestätigen (Stand Quelltext 2026-12-30; Resolve mit CUDA/Studio und 4K noch nicht geprüft; Premiere 2027 nur mit NVIDIA geprüft). -->
+<!-- TODO: Holger: GPU-Tabelle bestätigen (Stand Quelltext 2026-12-30; Resolve mit CUDA/Studio und 4K noch nicht geprüft; Premiere 2027 nur mit NVIDIA geprüft; H.264 mit nicht quadratischen Pixeln im Media Encoder nicht geprüft). -->
 
 
 <div style="page-break-after: always;"></div>
@@ -1119,6 +1119,7 @@ In allen Fällen hilft ein Klick auf **Analysieren**.
 | Mercalli RT beruhigt das Bild nicht genug | [Mercalli Pro](#pro-rt-sal) verwenden |
 | Mercalli Pro beruhigt eine schwierige Szene nicht genug | Methode **AI** oder **AI+3D** wählen und neu analysieren. Reicht das nicht, hilft [Mercalli SAL](#pro-rt-sal). |
 | Der Export endet mit Fehlercode 512 | Die automatische Analyse wurde [abgebrochen](#auto-analysis-cancel). Clip analysieren und neu exportieren. |
+| Premiere Pro zeigt einen H.264-Clip mit nicht quadratischen Pixeln (z. B. 1440 x 1080) nicht an | Nach der Analyse den Abspielkopf bewegen. Diese Clips brauchen die [Grafikkarte](#gpu): Rückwärts, mit geändertem Tempo oder ohne NVIDIA-Karte bleiben sie ohne Bild. Wandeln Sie den Clip dann vorher in quadratische Pixel um. |
 
 
 # ⌨️ <a name="short-cuts"></a> *X.3* Tastatur und Maus
