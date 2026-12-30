@@ -245,6 +245,21 @@ def enhanzr_dialog(s):
                button(100, 344, 108, s["reset"]), button(222, 344, 108, s["undo"], "off"), button(450, 344, 108, s["close"], "gold")])
 
 
+def denoisr_dialog(s):
+    d = s["dn"]
+    o = window(700, 400, "proDAD Denoisr 7.0  -- Reducing noise in video", "DENOISR")
+    o = [part for part in o if ">?</text>" not in part]  # Denoisr has no help button in its title bar
+    o += [label(362, 56, s["presets"]), card(360, 64, 314, 40)]
+    o += [button(376 + i * 74, 71, 62, n, "active" if i == 1 else "normal") for i, n in enumerate(["I", "II", "III", "IV"])]
+    for x, title, rows in [(26, d["luma"], [(d["luma_image"], .22, "40.0"), (d["luma_motion"], .17, "30.0")]),
+                           (360, d["chroma"], [(d["chroma_image"], .27, "50.0"), (d["chroma_motion"], .22, "40.0")])]:
+        o += [label(x + 2, 140, title), card(x, 148, 314, 190)]
+        for i, (name, pos, value) in enumerate(rows):
+            y = 176 + i * 84
+            o += [label(x + 18, y, name, 285), card(x + 16, y + 8, 282, 44), slider(x + 36, y + 30, 160, pos, value)]
+    return o + [button(260, 356, 108, s["undo"], "off"), button(566, 356, 108, s["close"], "gold")]
+
+
 def scene(x, y, w, h, key, zoom=1.0, angle=0, dx=0, dy=0, edge="#000"):
     """Simple drawn landscape, clipped to a frame; can be zoomed, moved and rotated."""
     cx, cy = x + w / 2, y + h / 2
@@ -351,6 +366,7 @@ def main():
     images["mercalli-rt"] = rt_dialog(s), (0, 0, 900, 462)
     images["cmos-fixr"] = cmos_dialog(s), (0, 0, 580, 386)
     images["picture-enhanzr"] = enhanzr_dialog(s), (0, 0, 580, 386)
+    images["denoisr"] = denoisr_dialog(s), (0, 0, 700, 400)
     images["workshop-steps"] = main_dialog(s) + [step(330, 146, 1), step(330, 333, 2), step(330, 368, 3), step(801, 470, 4)], full
     images["chart-menu"] = chart_menu(s)
     images["border-modes"] = border_samples(s)

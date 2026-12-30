@@ -17,4 +17,4 @@ Alle Bilder außer `prodad.png` erzeugt `tools/make_ui_images.py` mit den Texten
 | chart-menu.png | Menü der Diagramme | C.3 |
 | tab-movement.png … tab-image.png | Reiter Bewegung, Rand, Perspektive, Bild | D.1–D.4 |
 | border-modes.png | Randmodi im Vergleich | D.2 |
-| mercalli-rt.png, cmos-fixr.png, picture-enhanzr.png | Fenster der weiteren Plugins | E |
+| mercalli-rt.png, cmos-fixr.png, picture-enhanzr.png, denoisr.png | Fenster der Zusatz-Plugins | E |

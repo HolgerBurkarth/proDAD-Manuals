@@ -47,11 +47,16 @@ Bilder: synthetisch erzeugt mit ../tools (siehe ../image-list.md).
 
 ![](./m/splash.png "proDAD Mercalli 7")
 
-Mercalli beruhigt verwackelte Videos, direkt in Ihrem Schnittprogramm. Aufnahmen aus der Hand, aus dem Auto oder mit der Action-Cam wirken danach wie mit Stativ, Schwebestativ oder Kamerakran gefilmt. Mercalli analysiert dazu die Bewegung der Kamera und gleicht Zittern, Stöße, ungleichmäßige Schwenks und die Verzerrungen von CMOS-Sensoren aus.
+Mercalli ist eine Sammlung von Plugins, die Videoaufnahmen direkt in Ihrem Schnittprogramm verbessern. Im Mittelpunkt steht **Mercalli Pro**, der eigentliche Stabilizer: Er analysiert die Bewegung der Kamera und gleicht Zittern, Stöße und ungleichmäßige Schwenks aus. Aufnahmen aus der Hand, aus dem Auto oder mit der Action-Cam wirken danach wie mit Stativ oder Schwebestativ gefilmt.
 
-Zum Paket gehören vier Plugins: **Mercalli Pro** für die beste Stabilisierung, **Mercalli RT** für die Stabilisierung in Echtzeit, **CMOS Fixr** gegen Wabbeln und Vibrationen und **Picture Enhanzr RT** für Kontrast, Helligkeit und Farbe.
+Dazu kommen vier Zusatz-Plugins:
 
-Die Arbeitsweise ist einfach: Effekt auf den Clip ziehen, analysieren, fertig.
+- **CMOS Fixr** entfernt Wabbeln und Vibrationen.
+- **Mercalli RT** stabilisiert in Echtzeit, ohne Analyse.
+- **Picture Enhanzr RT** verbessert Kontrast, Helligkeit und Farbe.
+- **Denoisr** verringert Bildrauschen.
+
+Die Arbeitsweise ist einfach: Effekt auf den Clip ziehen, einstellen, fertig. Nur Mercalli Pro braucht vorher eine Analyse.
 
 Homepage: [https://www.prodad.com](https://www.prodad.com)
 
@@ -77,15 +82,16 @@ Homepage: [https://www.prodad.com](https://www.prodad.com)
 + [*p.8* Welches Plugin wofür?](#plugins)
 + [*p.9* Das Fenster von Mercalli Pro](#MainUI)
 + [*W* Workshops](#workshops)
-+ [*A* Kamera](#A)
-+ [*B* Stabilisierung](#B)
-+ [*C* Ansicht](#C)
-+ [*D* Feinabstimmung](#D)
-+ [*E* Weitere Plugins](#E)
-  + [*E.1* Mercalli RT](#E.1)
-  + [*E.2* CMOS Fixr](#E.2)
++ [*A* Mercalli Pro: Kamera](#A)
++ [*B* Mercalli Pro: Stabilisierung](#B)
++ [*C* Mercalli Pro: Ansicht](#C)
++ [*D* Mercalli Pro: Feinabstimmung](#D)
++ [*E* Zusatz-Plugins](#E)
+  + [*E.1* CMOS Fixr](#E.1)
+  + [*E.2* Mercalli RT](#E.2)
   + [*E.3* Picture Enhanzr RT](#E.3)
-+ [*F* Mercalli im Schnittprogramm](#F)
+  + [*E.4* Denoisr](#E.4)
++ [*F* Die Plugins im Schnittprogramm](#F)
 + [*G* Hilfe, Info, Updates](#G)
 + [*X.1* Hinweise im Videobild](#messages)
 + [*X.2* Probleme und Lösungen](#troubleshooting)
@@ -139,13 +145,13 @@ proDAD GmbH * Gauertstr. 2 * 78194 Immendingen * Deutschland * HRB 1077
 
 ## *p.4* <a name="new-features"></a> Neu in Mercalli 7
 
-- **Neues Fenster:** dunkle, ruhige Oberfläche mit klaren Bereichen für Kamera, Stabilisierung, Ansicht und Feinabstimmung.
-- **Analyse auf einen Blick:** Neben **Stabilisierung** steht, ob der Clip analysiert ist. Fehlt eine Analyse, ist die Schaltfläche **Analysieren** golden.
-- **Aktueller Zoom sichtbar:** Unter dem Stabilisierungswert lesen Sie ab, wie stark Mercalli in das Bild zoomt.
+- **Neue Fenster:** dunkle, ruhige Oberfläche für alle Plugins. Mercalli Pro ist klar gegliedert in Kamera, Stabilisierung, Ansicht und Feinabstimmung.
+- **Analyse auf einen Blick:** In Mercalli Pro steht neben **Stabilisierung**, ob der Clip analysiert ist. Fehlt eine Analyse, ist die Schaltfläche **Analysieren** golden.
+- **Aktueller Zoom sichtbar:** Unter dem Stabilisierungswert lesen Sie ab, wie stark Mercalli Pro in das Bild zoomt.
 - **Verständlichere Bedienung:** **+** und **−** ändern nur noch die Stärke der Stabilisierung und nie den Randmodus. Tooltips erklären die Bedienelemente.
-- **Kameraoptik zuverlässiger:** Nach einem Wechsel der Kameraoptik verlangt Mercalli eine neue Analyse. Stellen Sie die alte Optik wieder ein, gilt die alte Analyse sofort wieder.
-- **Schneller in DaVinci Resolve:** Mercalli Pro tauscht die Bilder direkt auf der Grafikkarte aus (CUDA oder OpenCL).
-- **Anleitung als PDF:** Sie öffnet sich über **?** im Fenster von Mercalli.
+- **Kameraoptik zuverlässiger:** Nach einem Wechsel der Kameraoptik verlangt Mercalli Pro eine neue Analyse. Stellen Sie die alte Optik wieder ein, gilt die alte Analyse sofort wieder.
+- **Direkter Weg in DaVinci Resolve:** Mercalli Pro verarbeitet die Bilder direkt auf der Grafikkarte (CUDA oder OpenCL).
+- **Anleitung als PDF:** Sie öffnet sich über **?** im Fenster des Plugins.
 
 <!-- TODO: Holger: Liste prüfen und ergänzen (Stand aus den Änderungen vom Dezember 2026). -->
 
@@ -169,7 +175,7 @@ proDAD GmbH * Gauertstr. 2 * 78194 Immendingen * Deutschland * HRB 1077
 
 > 3. Achten Sie darauf, dass in der Liste der Plugins Ihre Schnittprogramme markiert sind.
 
-> 4. Starten Sie das Schnittprogramm. Die Mercalli-Effekte finden Sie im Ordner **proDAD** (siehe [*F*](#F)).
+> 4. Starten Sie das Schnittprogramm. Die Mercalli-Plugins finden Sie im Ordner **proDAD** (siehe [*F*](#F)).
 
 - Demoversion: [https://www.prodad.com/Demoversion-29812.html](https://www.prodad.com/Demoversion-29812.html)
 - Upgrade von einer älteren Version: [https://www.prodad.com/Upgrade-30688.html](https://www.prodad.com/Upgrade-30688.html)
@@ -185,7 +191,7 @@ Nach dem Kauf erhalten Sie einen Aktivierungscode (Seriennummer), bei elektronis
 
 > 1. Wenden Sie ein Mercalli-Plugin auf einen Clip an. Beim ersten Start fragt es nach dem Aktivierungscode.
 
-> 2. Später öffnen Sie die Eingabe über die grüne Menüschaltfläche neben dem Mercalli-Schriftzug, Punkt **Freischalten**.
+> 2. Später öffnen Sie die Eingabe über die grüne Menüschaltfläche neben dem Schriftzug des Plugins, Punkt **Freischalten**.
 
 > 3. Geben Sie den Aktivierungscode ein und klicken Sie auf **Aktivieren**.
 
@@ -210,18 +216,26 @@ Ohne Aktivierung laufen die Plugins als Demoversion. Sie können alles ausprobie
 
 ## *p.8* <a name="plugins"></a> Welches Plugin wofür?
 
-| Sie möchten | Plugin | Analyse nötig? | Kapitel |
+**Mercalli** ist der Name der ganzen Sammlung. Im Schnittprogramm wählen Sie das einzelne Plugin:
+
+| Plugin | Aufgabe | Analyse nötig? | Kapitel |
 |---|---|---|---|
-| ein verwackeltes Video bestmöglich beruhigen | **Mercalli Pro** | ja | [*A*](#A) bis [*D*](#D) |
-| schnell beruhigen und sofort weiterarbeiten | **Mercalli RT** | nein | [*E.1*](#E.1) |
-| Wabbeln und Vibrationen eines CMOS-Sensors entfernen | **CMOS Fixr** | nein | [*E.2*](#E.2) |
-| Kontrast, Helligkeit und Farbe verbessern | **Picture Enhanzr RT** | nein | [*E.3*](#E.3) |
+| **Mercalli Pro** | Der Stabilizer: beruhigt verwackelte Videos bestmöglich | ja | [*A*](#A) bis [*D*](#D) |
+
+**Zusatz-Plugins**
+
+| Plugin | Aufgabe | Analyse nötig? | Kapitel |
+|---|---|---|---|
+| **CMOS Fixr** | Entfernt Wabbeln und Vibrationen eines CMOS-Sensors | nein | [*E.1*](#E.1) |
+| **Mercalli RT** | Stabilisiert in Echtzeit, während Sie weiterarbeiten | nein | [*E.2*](#E.2) |
+| **Picture Enhanzr RT** | Verbessert Kontrast, Helligkeit und Farbe | nein | [*E.3*](#E.3) |
+| **Denoisr** | Verringert Bildrauschen, etwa in dunklen Aufnahmen | nein | [*E.4*](#E.4) |
 
 Für besonders schwierige Aufnahmen kombinieren Sie CMOS Fixr und Mercalli Pro, siehe [*W.4*](#workshop-combine).
 
-> :bulb: Für die Plugins [Denoisr](https://github.com/HolgerBurkarth/proDAD-Manuals/blob/main/Denoisr%20v1/de/proDAD_Denoisr.pdf) (Bildrauschen), [Defishr](https://github.com/HolgerBurkarth/proDAD-Manuals/blob/main/Defishr%20v1/de/proDAD_Defishr.pdf) (Fischauge) und [Spherixr](https://github.com/HolgerBurkarth/proDAD-Manuals/blob/main/Spherixr%20v6/de/proDAD_Projections.pdf) (360 Grad) gibt es eigene Anleitungen.
+> :bulb: Manche Schnittprogramme zeigen **CMOS Fixr** als **CMOS Fixr Pro**. Nicht jedes Schnittprogramm bietet alle Plugins an.
 
-<!-- TODO: Holger: Gehören Denoisr, Defishr und Spherixr zu Mercalli 7? Wenn ja, hier als eigene Abschnitte E.4 bis E.6 aufnehmen. -->
+<!-- TODO: Effektnamen von 7.0 in den Schnittprogrammen bestätigen. Belegt sind die Fenstertitel von 7.0 (Mercalli Pro, Mercalli RT, CMOS Fixr Pro, Picture Enhanzr RT, Denoisr) und die Effektlisten von v6. AutoColor ist der interne Name von Picture Enhanzr RT. -->
 
 
 <div style="page-break-after: always;"></div>
@@ -289,7 +303,7 @@ So beruhigen Sie einen verwackelten Clip. Wo Sie den Effekt in Ihrem Schnittprog
 
 ## <a name="workshop-balance"></a> *W.2* Ruhiger oder weniger Zoom?
 
-Mercalli verschiebt und dreht jedes Bild, um die Bewegung auszugleichen. Damit dabei keine Ränder sichtbar werden, zoomt es etwas in das Bild. Je ruhiger das Video sein soll, desto stärker ist der Zoom.
+Mercalli Pro verschiebt und dreht jedes Bild, um die Bewegung auszugleichen. Damit dabei keine Ränder sichtbar werden, zoomt es etwas in das Bild. Je ruhiger das Video sein soll, desto stärker ist der Zoom.
 
 ![](./m/workshop-steps.png "Stabilisierung einstellen")
 
@@ -308,7 +322,7 @@ Mercalli verschiebt und dreht jedes Bild, um die Bewegung auszugleichen. Damit d
 
 ## <a name="workshop-optics"></a> *W.3* Action-Cam: die richtige Kameraoptik
 
-Action-Cams filmen mit starkem Weitwinkel. Gerade Linien erscheinen am Rand gebogen (Fischauge). Kennt Mercalli die Optik, rechnet es genauer.
+Action-Cams filmen mit starkem Weitwinkel. Gerade Linien erscheinen am Rand gebogen (Fischauge). Kennt Mercalli Pro die Optik, rechnet es genauer.
 
 > 1. Klicken Sie unter **Verwendete Kameraoptik** auf die Schaltfläche **Ohne Fischauge**.
 
@@ -327,7 +341,7 @@ Action-Cams filmen mit starkem Weitwinkel. Gerade Linien erscheinen am Rand gebo
 
 Bei Vibrationen, etwa an einem Motorrad oder einer Drohne, wabbelt das Bild in sich. Eine Stabilisierung allein behebt das nicht. Entfernen Sie zuerst das Wabbeln, dann stabilisieren Sie.
 
-> 1. Wenden Sie **CMOS Fixr** auf den Clip an und wählen Sie die Vorlage **Präzise** (siehe [*E.2*](#E.2)).
+> 1. Wenden Sie **CMOS Fixr** auf den Clip an und wählen Sie die Vorlage **Präzise** (siehe [*E.1*](#E.1)).
 
 > 2. Wenden Sie danach **Mercalli Pro** auf denselben Clip an.
 
@@ -342,11 +356,11 @@ Bei Vibrationen, etwa an einem Motorrad oder einer Drohne, wabbelt das Bild in s
 
 <div style="page-break-after: always;"></div>
 
-# <a name="A"></a> *A* Kamera
+# <a name="A"></a> *A* Mercalli Pro: Kamera
 
 ![](./m/ui-a.png "Kamera")
 
-Hier legen Sie fest, wie Mercalli die Bewegung der Kamera berechnet.
+Hier legen Sie fest, wie Mercalli Pro die Bewegung der Kamera berechnet.
 
 + [*A.1* Methode](#A.1)
 + [*A.2* Verwendete Kameraoptik](#A.2)
@@ -380,7 +394,7 @@ Fast alle heutigen Kameras haben einen CMOS-Sensor. Er liest das Bild Zeile für
 
 Die Option gleicht diesen Fehler aus und ist voreingestellt. Schalten Sie sie nur ab, wenn Ihre Kamera keinen CMOS-Sensor hat.
 
-> :bulb: Gegen starkes Wabbeln und Vibrationen hilft das Plugin [**CMOS Fixr**](#E.2).
+> :bulb: Gegen starkes Wabbeln und Vibrationen hilft das Plugin [**CMOS Fixr**](#E.1).
 
 
 ## <a name="A.4"></a> *A.4* Kamera-Dynamik erhalten
@@ -390,7 +404,7 @@ Eingeschaltet bleiben gewollte Kamerabewegungen lebendig, etwa beim Mitgehen ode
 
 <div style="page-break-after: always;"></div>
 
-# <a name="B"></a> *B* Stabilisierung
+# <a name="B"></a> *B* Mercalli Pro: Stabilisierung
 
 ![](./m/ui-b.png "Stabilisierung")
 
@@ -428,7 +442,7 @@ Eine neue Analyse ist nötig, wenn Sie den Clip austauschen, Anfang oder Ende ä
 
 <div style="page-break-after: always;"></div>
 
-# <a name="C"></a> *C* Ansicht
+# <a name="C"></a> *C* Mercalli Pro: Ansicht
 
 ![](./m/ui-c.png "Ansicht")
 
@@ -467,7 +481,7 @@ Blendet das Produktlogo im Video ein, zum Beispiel für ein Vergleichsvideo. In 
 
 ![](./m/chart-menu.png "Auswahl der Diagramme")
 
-Ein Diagramm in der Vorschau zeigt die Bewegung über die Länge des Clips. So erkennen Sie, wo das Video unruhig ist und wie stark Mercalli eingreift.
+Ein Diagramm in der Vorschau zeigt die Bewegung über die Länge des Clips. So erkennen Sie, wo das Video unruhig ist und wie stark Mercalli Pro eingreift.
 
 | Diagramm | Zeigt | Zugehöriger Regler |
 |---|---|---|
@@ -500,7 +514,7 @@ Darunter steht, ob die Berechnung auf der Grafikkarte (GPU) läuft.
 
 <div style="page-break-after: always;"></div>
 
-# <a name="D"></a> *D* Feinabstimmung
+# <a name="D"></a> *D* Mercalli Pro: Feinabstimmung
 
 Die Reiter rechts brauchen Sie nur, wenn **+** und **−** nicht genügen. Jede Änderung sehen Sie sofort in der Vorschau.
 
@@ -525,18 +539,18 @@ Die Reiter rechts brauchen Sie nur, wenn **+** und **−** nicht genügen. Jede 
 
 ![](./m/tab-border.png "Reiter Rand")
 
-Gleicht Mercalli eine Bewegung aus, verschiebt sich das Bild und am Rand entsteht eine Lücke. Der **Randmodus** legt fest, was damit geschieht:
+Gleicht Mercalli Pro eine Bewegung aus, verschiebt sich das Bild und am Rand entsteht eine Lücke. Der **Randmodus** legt fest, was damit geschieht:
 
 | Randmodus | Wirkung |
 |---|---|
-| **Ohne Rand** | Mercalli zoomt so weit, dass kein Rand zu sehen ist. Das ist die Voreinstellung. |
+| **Ohne Rand** | Mercalli Pro zoomt so weit, dass kein Rand zu sehen ist. Das ist die Voreinstellung. |
 | **Beste Stabilisierung** | Weniger Zoom und das ruhigste Bild, dafür können Ränder sichtbar werden |
 | **Forensische Ansicht** | Verkleinerte Ansicht ohne Begrenzung, um die Korrektur zu beurteilen |
 
 ![](./m/border-modes.png "Randmodi im Vergleich")
 
 - **Mit Kantenfarben auffüllen:** füllt sichtbare Ränder mit den Farben der Bildkante statt mit Schwarz. Stört die Füllung, schalten Sie sie ab.
-- **Zoom gegen Ränder:** wie weit Mercalli zoomt, um Ränder zu verbergen. Bei sehr starkem Zoom wird das Bild unschärfer.
+- **Zoom gegen Ränder:** wie weit Mercalli Pro zoomt, um Ränder zu verbergen. Bei sehr starkem Zoom wird das Bild unschärfer.
 - **Dynamische Skalierung:** Bei 0 % ist der Zoom im ganzen Clip fast gleich. Höhere Werte lassen ihn schneller wechseln, sodass ruhige Stellen weniger Zoom brauchen.
 
 
@@ -568,16 +582,45 @@ Zeigt Format, Bildrate und den verwendeten Bereich des Clips. Diese Angaben helf
 
 <div style="page-break-after: always;"></div>
 
-# <a name="E"></a> *E* Weitere Plugins
+# <a name="E"></a> *E* Zusatz-Plugins
 
-+ [*E.1* Mercalli RT](#E.1)
-+ [*E.2* CMOS Fixr](#E.2)
++ [*E.1* CMOS Fixr](#E.1)
++ [*E.2* Mercalli RT](#E.2)
 + [*E.3* Picture Enhanzr RT](#E.3)
++ [*E.4* Denoisr](#E.4)
 
 **Ansicht**, **Logo** und **Remap-Modus** arbeiten wie in Mercalli Pro, siehe [*C*](#C).
 
 
-## <a name="E.1"></a> *E.1* Mercalli RT
+## <a name="E.1"></a> *E.1* CMOS Fixr
+
+![](./m/cmos-fixr.png "CMOS Fixr")
+
+CMOS Fixr entfernt Wabbeln, Wellen und Vibrationen, die beim zeilenweisen Auslesen eines CMOS-Sensors entstehen. Er stabilisiert nicht; das übernimmt danach Mercalli Pro (siehe [*W.4*](#workshop-combine)).
+
+| Einstellung | Wirkung |
+|---|---|
+| Vorlage **Präzise** | Genaue Korrektur auf der Grafikkarte, braucht mehr Zeit |
+| Vorlage **Superschnell** | Schnellere Korrektur auf der Grafikkarte, mit höherer Latenz |
+| **Methode** | **Wobble/Vibrationen (Präzise/GPU)**, **Wobble/Vibrationen (Schnell/GPU)** oder **Schnellreparatur** |
+| **Schneller (Höhere Latenz)** | Beschleunigt die schnelle Methode |
+| **Sensor-Geschwindigkeit** | Wie schnell der Sensor das Bild ausliest. **Schätzen** ermittelt einen passenden Wert. Ein falscher Wert korrigiert zu viel oder zu wenig. |
+
+<div style="page-break-after: always;"></div>
+
+**Rand vermeiden** füllt Lücken, die durch die Korrektur entstehen:
+
+- **Inpaint:** Bildteile aus Nachbarbildern, beste Qualität, mehr Rechenzeit
+- **Spiegeln:** den Randbereich spiegeln
+- **Wiederholen:** mit der Farbe der Bildkante füllen
+- **Aus:** Rand bleibt schwarz
+
+<!-- TODO: Einträge der Liste "Rand vermeiden" mit 7.0 abgleichen (Stand: v6-Anleitung). -->
+
+
+<div style="page-break-after: always;"></div>
+
+## <a name="E.2"></a> *E.2* Mercalli RT
 
 ![](./m/mercalli-rt.png "Mercalli RT")
 
@@ -622,32 +665,6 @@ Mercalli RT stabilisiert während der Wiedergabe, ohne vorherige Analyse.
 
 <div style="page-break-after: always;"></div>
 
-## <a name="E.2"></a> *E.2* CMOS Fixr
-
-![](./m/cmos-fixr.png "CMOS Fixr")
-
-CMOS Fixr entfernt Wabbeln, Wellen und Vibrationen, die beim zeilenweisen Auslesen eines CMOS-Sensors entstehen. Er stabilisiert nicht; das übernimmt danach Mercalli Pro (siehe [*W.4*](#workshop-combine)).
-
-| Einstellung | Wirkung |
-|---|---|
-| Vorlage **Präzise** | Genaue Korrektur auf der Grafikkarte, braucht mehr Zeit |
-| Vorlage **Superschnell** | Schnellere Korrektur auf der Grafikkarte, mit höherer Latenz |
-| **Methode** | **Wobble/Vibrationen (Präzise/GPU)**, **Wobble/Vibrationen (Schnell/GPU)** oder **Schnellreparatur** |
-| **Schneller (Höhere Latenz)** | Beschleunigt die schnelle Methode |
-| **Sensor-Geschwindigkeit** | Wie schnell der Sensor das Bild ausliest. **Schätzen** ermittelt einen passenden Wert. Ein falscher Wert korrigiert zu viel oder zu wenig. |
-
-**Rand vermeiden** füllt Lücken, die durch die Korrektur entstehen:
-
-- **Inpaint:** Bildteile aus Nachbarbildern, beste Qualität, mehr Rechenzeit
-- **Spiegeln:** den Randbereich spiegeln
-- **Wiederholen:** mit der Farbe der Bildkante füllen
-- **Aus:** Rand bleibt schwarz
-
-<!-- TODO: Einträge der Liste "Rand vermeiden" mit 7.0 abgleichen (Stand: v6-Anleitung). -->
-
-
-<div style="page-break-after: always;"></div>
-
 ## <a name="E.3"></a> *E.3* Picture Enhanzr RT
 
 ![](./m/picture-enhanzr.png "Picture Enhanzr RT")
@@ -669,7 +686,33 @@ Picture Enhanzr RT verbessert Kontrast und Helligkeit automatisch, passend zum j
 
 <div style="page-break-after: always;"></div>
 
-# <a name="F"></a> *F* Mercalli im Schnittprogramm
+## <a name="E.4"></a> *E.4* Denoisr
+
+![](./m/denoisr.png "Denoisr")
+
+Denoisr verringert Bildrauschen, etwa in Nachtaufnahmen, Innenräumen oder bei hoher ISO-Empfindlichkeit.
+
+> 1. Wählen Sie eine der **Vorlagen** **I** bis **IV** als Ausgangspunkt.
+
+> 2. Passen Sie bei Bedarf die Regler an, während der Clip läuft.
+
+| Regler | Wirkung |
+|---|---|
+| **Luma-Bildrauschen (räumlich)** | Glättet Helligkeitsrauschen innerhalb eines Bildes, z. B. Körnung in Schatten |
+| **Luma-Bewegungsrauschen (zeitlich)** | Mittelt Helligkeitsrauschen über mehrere Bilder und erhält so mehr Details |
+| **Chroma-Bildrauschen (räumlich)** | Glättet Farbrauschen innerhalb eines Bildes, z. B. bunte Flecken |
+| **Chroma-Bewegungsrauschen (zeitlich)** | Mittelt Farbrauschen über mehrere Bilder |
+
+> :exclamation: Zu hohe räumliche Werte verwischen feine Details. Zu hohe zeitliche Werte können bei schnellen Bewegungen Nachzieheffekte erzeugen.
+
+> :bulb: Die zeitlichen Regler beurteilen Sie nur bei laufender Wiedergabe richtig, nicht am Standbild.
+
+<!-- TODO: Unterschiede der Vorlagen I bis IV ergänzen. -->
+
+
+<div style="page-break-after: always;"></div>
+
+# <a name="F"></a> *F* Die Plugins im Schnittprogramm
 
 Der Ablauf ist überall gleich: Effekt aus dem Ordner **proDAD** auf den Clip ziehen, Einstellungen öffnen, bei Mercalli Pro **Analysieren**. Die folgenden Tabellen zeigen, wo Sie die Einträge finden.
 
@@ -695,7 +738,7 @@ Produktinfos: [proDAD für Adobe](https://www.prodad.com/Plug-ins-fuer-Adobe-115
 | Einfügen | Auf den Clip ziehen | Auf die Ebene ziehen |
 | Einstellen | Clip anklicken › **Effekteinstellungen** | Ebene anklicken › **Effekteinstellungen** |
 
-Alle Einstellungen stehen direkt in den Effekteinstellungen, in denselben Gruppen wie im Mercalli-Fenster.
+Alle Einstellungen stehen direkt in den Effekteinstellungen, in denselben Gruppen wie im Fenster des Plugins.
 
 
 ## <a name="F.2"></a> *F.2* DaVinci Resolve
@@ -732,7 +775,7 @@ Produktinfos: [proDAD für MAGIX](https://www.prodad.com/Plug-ins-fuer-MAGIX-115
 |---|---|
 | Ort | **Effekte** › **Videofilter** › **proDAD** |
 | Einfügen | Clip markieren, dann den Effekt anklicken |
-| Einstellen | Die wichtigsten Regler stehen in den Effekteinstellungen, **Bearbeiten** öffnet das Mercalli-Fenster |
+| Einstellen | Die wichtigsten Regler stehen in den Effekteinstellungen, **Bearbeiten** öffnet das Fenster des Plugins |
 
 
 <div style="page-break-after: always;"></div>
@@ -824,7 +867,7 @@ In allen Fällen hilft ein Klick auf **Analysieren**.
 
 | Problem | Lösung |
 |---|---|
-| Das Logo lässt sich nicht abschalten | Mercalli ist noch nicht aktiviert, siehe [*p.7*](#activation) |
+| Das Logo lässt sich nicht abschalten | Das Plugin ist noch nicht aktiviert, siehe [*p.7*](#activation) |
 | Die Aktivierung schlägt fehl | Internetverbindung, Firewall und Schreibweise des Codes prüfen |
 | Das Bild ist zu stark gezoomt | Auf **−** klicken oder die [**Dynamische Skalierung**](#D.2) erhöhen |
 | Am Rand erscheinen schwarze Flächen | Randmodus **Ohne Rand** wählen, siehe [*D.2*](#D.2) |

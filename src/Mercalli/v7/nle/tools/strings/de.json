@@ -1,6 +1,6 @@
 {
   "_comment": "Texts for the synthetic images (German). To translate, copy this file and change the values only. Use the wording of the Mercalli 7 user interface.",
-  "splash_sub": "Videostabilisierung und Bildkorrektur für Ihr Schnittprogramm",
+  "splash_sub": "Plugins für Stabilisierung und Bildverbesserung",
   "camera": "Kamera", "optics": "Verwendete Kameraoptik", "no_fisheye": "Ohne Fischauge",
   "rs1": "Rolling-Shutter-Kompensation", "rs2": "(Turbo-Methode)", "keep_dynamic": "Kamera-Dynamik erhalten",
   "stabilization": "Stabilisierung", "analyzed": "✓ Analysiert", "required": "⚠ Analyse ist erforderlich",
@@ -35,6 +35,10 @@
   },
   "pe": {
     "intensive": "Intensiv", "normal": "Normal", "dynamics": "Dynamik", "brightness": "Helligkeit", "tiles": "Kacheln", "saturation": "Sättigung", "safe": "Sichere Farben"
+  },
+  "dn": {
+    "luma": "Luminanzrauschen", "chroma": "Chrominanzrauschen", "luma_image": "Luma-Bildrauschen (räumlich)", "luma_motion": "Luma-Bewegungsrauschen (zeitlich)",
+    "chroma_image": "Chroma-Bildrauschen (räumlich)", "chroma_motion": "Chroma-Bewegungsrauschen (zeitlich)"
   },
   "host": {
     "title": "Schnittprogramm", "browser": "Effekte", "tree": ["Videoeffekte", "proDAD", "Mercalli Pro"], "track": "V1", "clip": "Clip.mp4", "drag": "ziehen",
