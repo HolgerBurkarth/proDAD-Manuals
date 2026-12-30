@@ -205,8 +205,8 @@ proDAD GmbH * Gauertstr. 2 * 78194 Immendingen * Deutschland * HRB 1077
 | MAGIX | der **Grafikkarte**, sofern sie DirectX 11.1 beherrscht und MAGIX die Bilder dort bereitstellt |
 | OFX: DaVinci Resolve | der **Grafikkarte** (NVIDIA, über CUDA oder OpenCL). Mit anderen Grafikkarten rechnet der Prozessor. |
 | OFX: VEGAS Pro, Wondershare Filmora | dem Prozessor |
-| EDIUS | dem Prozessor. Das ältere DirectX 9 ist nicht mehr nötig. |
-| Premiere Pro, After Effects, Corel VideoStudio | dem Prozessor |
+| Premiere Pro, After Effects | dem Prozessor. Das Schnittprogramm selbst nutzt für seine eigenen Berechnungen weiter die Grafikkarte, zum Beispiel über CUDA. |
+| EDIUS, Corel VideoStudio | dem Prozessor |
 
 Die Bilder bleiben dabei auf der Grafikkarte und müssen nicht erst in den Hauptspeicher kopiert werden. Das Ergebnis sieht auf beiden Wegen gleich aus. Die Videoanalyse läuft immer auf dem Prozessor.
 
