@@ -5,6 +5,7 @@ Usage:   python3 make_ui_images.py de
 Texts:   strings/<lang>.json
 Output:  ../<lang>/m/*.png
 """
+import base64
 import json
 import subprocess
 import sys
@@ -16,6 +17,9 @@ BG, CARD, LINE = "#101010", "#1a1a1a", "#2e2e2e"
 FIELD, BUTTON, ACTIVE = "#2a2a2a", "#424242", "#5a5a5a"
 INK, MUTED, DIM = "#ececec", "#b4b4b4", "#6c6c6c"
 GOLD, RED, GREEN = "#fdbd00", "#e0322b", "#90e08f"
+ASSETS = Path(__file__).resolve().parent / "assets"
+LOGO = "data:image/svg+xml;base64," + base64.b64encode((ASSETS / "prodad.svg").read_bytes()).decode()
+WORDMARKS = json.loads((ASSETS / "wordmarks.json").read_text(encoding="utf-8"))
 
 
 def text_width(s, size):
@@ -90,19 +94,31 @@ def frame(x, y, w, h):
     return rect(x, y, w, h, "none", 7, RED, 3)
 
 
+def logo(x, y, w):
+    """Original proDAD logo."""
+    return f'<image x="{x}" y="{y}" width="{w}" height="{w * 2330 / 3550}" href="{LOGO}"/>'
+
+
+def wordmark_width(name, cap):
+    return WORDMARKS["names"][name]["width"] * cap / WORDMARKS["cap_height"]
+
+
+def wordmark(x, base, name, cap=35, line=3):
+    """Product name in Anna (outlines) with the grey underline of the plug-in banners."""
+    k = cap / WORDMARKS["cap_height"]
+    return (f'<path transform="translate({x} {base}) scale({k})" fill="{GOLD}" d="{WORDMARKS["names"][name]["path"]}"/>'
+            + rect(x, base + line * .6, wordmark_width(name, cap), line, "#d9dadb", 0))
+
+
 def window(w, h, title, name, footer=True):
     """Window with title bar, gold frame, brand and green menu button."""
-    nw = len(name) * 15.5
+    end = 109 + wordmark_width(name, 35)
     return [rect(0, 0, w, h, BG, 0), rect(0, 0, w, 33, "#1b1f27", 0), text(18, 21, title, 12.5, INK),
             text(w - 80, 22, "?", 14, INK), text(w - 34, 22, "✕", 13, INK),
             rect(1.5, 35, w - 3, h - 37, "none", 3, GOLD, 3),
-            f'<ellipse cx="64" cy="72" rx="31" ry="20" fill="none" stroke="#ddd" stroke-width="3"/>',
-            text(64, 70, "Pro", 12, GOLD, 800, "middle"), text(64, 82, "DAD", 12, GOLD, 800, "middle"),
-            f'<text x="116" y="86" font-family="{FONT}" font-size="34" font-weight="300" fill="{GOLD}" '
-            f'textLength="{nw}" lengthAdjust="spacingAndGlyphs">{escape(name)}</text>',
-            rect(116, 91, nw, 2, "#ddd", 0),
-            rect(116 + nw + 16, 48, 16, 48, GREEN, 6, GOLD),
-            f'<path d="M{116+nw+20},74 l4,-4 l4,4" stroke="#111" fill="none" stroke-width="1.4"/>']
+            logo(27, 46, 67), wordmark(109, 83, name),
+            rect(end + 14, 45, 16, 46, GREEN, 5),
+            f'<path d="M{end+17},71 l5,-5 l5,5" stroke="#111" fill="none" stroke-width="1.4"/>']
 
 
 def left_column(s, analyzed=True, compact=False):
@@ -304,8 +320,7 @@ def border_samples(s):
 def overlay(s):
     a, b, c = s["overlay"]
     return [scene(0, 0, 800, 400, "o"), rect(215, 100, 370, 200, "#141414", 12),
-            f'<text x="325" y="150" font-family="{FONT}" font-size="30" font-weight="300" fill="{GOLD}" textLength="150" lengthAdjust="spacingAndGlyphs">MERCALLI</text>',
-            rect(325, 156, 150, 2, "#ddd", 0), text(400, 200, a, 22, "#fff", 600, "middle", 340), text(400, 226, b, 13, MUTED, 400, "middle"),
+            wordmark(400 - wordmark_width("MERCALLI", 38) / 2, 152, "MERCALLI", 38), text(400, 200, a, 22, "#fff", 600, "middle", 340), text(400, 226, b, 13, MUTED, 400, "middle"),
             text(400, 264, c, 14, GOLD, 600, "middle", 340)], (0, 0, 800, 400)
 
 
@@ -354,7 +369,7 @@ def main():
 
     marked = main_dialog(s) + [frame(18, 104, 299, 186), letter(300, 106, "A"), frame(18, 293, 299, 160), letter(326, 372, "B"),
                                frame(338, 104, 285, 193), letter(606, 106, "C"), frame(646, 44, 332, 196), letter(812, 236, "D"),
-                               frame(250, 42, 28, 60), letter(300, 62, "G")]
+                               frame(238, 40, 28, 56), letter(284, 62, "G")]
     images["mainui"] = marked, full
     images["ui-a"] = main_dialog(s), (14, 102, 308, 190)
     images["ui-b"] = main_dialog(s), (14, 290, 308, 164)
@@ -373,8 +388,8 @@ def main():
     images["overlay"] = overlay(s)
     images["compare"] = compare(s)
     images["host-filter"] = host(s)
-    images["splash"] = [scene(0, 0, 1200, 460, "s"), rect(0, 280, 1200, 180, "#000b", 0), text(56, 375, "proDAD Mercalli 7", 60, "#fff", 800),
-                        text(60, 422, s["splash_sub"], 23, GOLD, 600, width=1080)], (0, 0, 1200, 460)
+    images["splash"] = [scene(0, 0, 1200, 460, "s"), rect(0, 280, 1200, 180, "#000b", 0), logo(44, 310, 180), wordmark(250, 378, "MERCALLI 7", 62, 5),
+                        text(252, 420, s["splash_sub"], 23, "#fff", 600, width=900)], (0, 0, 1200, 460)
 
     files = []
     for name, (parts, box) in images.items():

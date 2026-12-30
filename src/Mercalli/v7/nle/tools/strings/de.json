@@ -23,7 +23,7 @@
   "presets": "Vorlagen",
   "rt": {
     "camera": "Schwebestativ", "improve": "Stabilisierung verbessern, durch ...",
-    "options": ["... das Zulassen größerer Randartefakte und mehr Zoom", "... das Zulassen größerer Randartefakte", "... das Zulassen kleiner Randartefakte", "... mehr zoomen"],
+    "options": ["... das Zulassen größerer Randartefakte u…", "... das Zulassen größerer Randartefakte", "... das Zulassen kleiner Randartefakte", "... mehr zoomen"],
     "smoothing": "Glättung", "score": "Score", "stability": "Stabilität", "realtime": "Echtzeitfähigkeit",
     "cross": "Kreuz", "diagnosis": "Diagnose", "limits": "Grenzen", "border": "Rand", "border_value": "Inhalt bewusst füllen + Wiederholen", "scale": "Skalierung",
     "rs": "Rolling-Shutter Korrektur", "sensor": "Sensor-Geschwindigkeit", "latency": "Latenzzeit", "max_scale": "Max. Skalierung",

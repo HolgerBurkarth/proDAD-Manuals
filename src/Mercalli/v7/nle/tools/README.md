@@ -7,6 +7,8 @@ Alle Bilder sind synthetisch: schematische Nachbauten der Mercalli-Fenster und e
 3. PDF im Hauptordner des Repos erzeugen:
    `python3 tools/md2pdf/md2pdf.py "src/Mercalli/v7/nle/de/Mercalli.md" "Mercalli v7/nle/de/Mercalli.pdf" --title "Mercalli 7 Plug-ins"`
 
+Logo und Schriftzüge liegen in `assets/`: `prodad.svg` ist das originale proDAD-Logo, `wordmarks.json` enthält die Produktnamen als Umrisse in der Schrift Anna. Die Schriftdatei selbst gehört nicht ins Repo. Für einen neuen Namen die Liste `NAMES` in `make_wordmarks.py` ergänzen und `python3 make_wordmarks.py <Pfad zu Anna.ttf>` ausführen (braucht das Paket `fonttools`).
+
 Voraussetzungen: Python 3 mit dem Paket `markdown`, Node.js mit Playwright (Chromium).
 
 Quelle der deutschen Texte: Bilder von Mercalli 7.0 (Build 701) vom 23. und 29.12.2026.

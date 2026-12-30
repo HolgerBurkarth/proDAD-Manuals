@@ -4,7 +4,7 @@ Alle Bilder außer `prodad.png` erzeugt `tools/make_ui_images.py` mit den Texten
 
 | Datei | Inhalt | Kapitel |
 |---|---|---|
-| splash.png | Startbild | p |
+| splash.png | Startbild mit proDAD-Logo und Schriftzug | p |
 | prodad.png | proDAD-Logo | p.2 |
 | mainui.png | Mercalli Pro mit Kennbuchstaben A bis D und G | p.9 |
 | compact.png | Mercalli Pro, kleine Ansicht | p.9 |
