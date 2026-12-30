@@ -188,7 +188,8 @@ proDAD GmbH * Gauertstr. 2 * 78194 Immendingen * Deutschland * HRB 1077
 
 - **Automatische Analyse:** Fehlt einem Clip die Analyse, holt Mercalli Pro sie in Premiere Pro, After Effects, dem Media Encoder und MAGIX selbst nach. Ein Symbol im Infobereich der Taskleiste (Tray) zeigt den Fortschritt und legt fest, wann das geschieht, siehe [*B.3*](#auto-analysis).
 - **Mehr Arbeit auf der Grafikkarte (GPU):** Mercalli Pro berechnet das stabilisierte Bild in MAGIX und in DaVinci Resolve direkt auf der Grafikkarte, siehe [Grafikkarte nutzen](#gpu).
-- **Neue Fenster:** dunkle, ruhige Oberfläche für alle Plugins. Mercalli Pro ist klar gegliedert in Kamera, Stabilisierung, Ansicht und Feinabstimmung.
+- **Mehr Farbtiefe bei Adobe:** After Effects jetzt auch mit 32 Bit (Float), 16 Bit in After Effects und Premiere Pro verbessert, siehe [Farbtiefe](#color-depth).
+- **Neue Fenster:** dunkle, ruhige Oberfläche. Mercalli Pro ist klar gegliedert in Kamera, Stabilisierung, Ansicht und Feinabstimmung.
 - **Analyse auf einen Blick:** In Mercalli Pro steht neben **Stabilisierung**, ob der Clip analysiert ist. Fehlt eine Analyse, ist die Schaltfläche **Analysieren** golden.
 - **Aktueller Zoom sichtbar:** Unter dem Stabilisierungswert lesen Sie ab, wie stark Mercalli Pro in das Bild zoomt.
 - **Verständlichere Bedienung:** **+** und **−** ändern nur noch die Stärke der Stabilisierung und nie den Randmodus. Tooltips erklären die Bedienelemente.
@@ -963,7 +964,16 @@ Produktinfos: [proDAD für Adobe](https://www.prodad.com/Plug-ins-fuer-Adobe-115
 | Einfügen | Auf den Clip ziehen | Auf die Ebene ziehen |
 | Einstellen | Clip anklicken › **Effekteinstellungen** | Ebene anklicken › **Effekteinstellungen** |
 
-Verfügbar sind **Mercalli Pro**, **CMOS Fixr Pro**, **Picture Enhanzr** und **Denoisr**. Die Einstellungen stehen direkt in den Effekteinstellungen.
+### <a name="color-depth"></a> Verfügbare Plugins und Farbtiefe
+
+| Plugin | After Effects | Premiere Pro |
+|---|---|---|
+| **Mercalli Pro**, **Picture Enhanzr**, **Denoisr** | 8, 16 und 32 Bit (Float) | 8 und 16 Bit |
+| **CMOS Fixr Pro** | 8, 16 und 32 Bit (Float) | 8 Bit |
+
+YUV-Material wie ProRes 422 verarbeiten die Plugins in Premiere Pro mit 8 Bit.
+
+<!-- TODO: Holger: Farbtiefe bestätigen (Stand Anmeldung der Formate in ObjectAe*.cpp, Dezember 2026). -->
 
 > :exclamation: Stellen Sie in Premiere Pro vor der Analyse im Programmmonitor die Auflösung für Wiedergabe und Pause auf **Voll**. Sonst analysiert Mercalli Pro verkleinerte Bilder und wird ungenauer.
 
