@@ -16,14 +16,14 @@
   "rotation": "Rotation", "image_size": "Bildgröße",
   "info": ["Format:", "1920x1080p    PAR: 1/1", "", "Bildrate:", "30.0000 f/s    (30/1)", "", "Bereich:", "00:00:00:00 - 00:00:02:00  /00:00:02:00/"],
   "reset": "Zurücksetzen", "revert": "Änderungen verwerfen", "undo": "Rückgängig", "ok": "OK", "cancel": "Abbrechen", "close": "Schließen", "enlarge": "Vergrößern",
-  "chart_menu": ["Aus", "-", "Schwenk", "Rollen", "Zoom", "CMOS-Sensor", "X/Y-Achsen", "Dynamische Skalierung", "-", "Zoom-Timeline-Ansicht"],
-  "overlay": ["Videoanalyse erforderlich", "Kameraoptik geändert", "Klicken Sie auf „Analysieren“, um fortzufahren."],
+  "chart_menu": ["Aus", "-", "Schwenk", "Rollen", "Zoom", "CMOS-Sensor", "X/Y-Achsen", "Dynamische Skalierung", "-", "Zoom-Timeline-Ansicht", "Extra hohe Ansicht"],
+  "overlay": ["Videoanalyse erforderlich", "Kameraoptik geändert", "Klicken Sie auf die Schaltfläche „Analysieren“, um fortzufahren."],
   "border_samples": ["Original", "Ohne Rand", "Beste Stabilisierung", "… mit Kantenfarben"],
   "compare": ["Original", "Stabilisiert"],
   "presets": "Vorlagen",
   "rt": {
     "camera": "Schwebestativ", "improve": "Stabilisierung verbessern, durch ...",
-    "options": ["... das Zulassen größerer Randartefakte u…", "... das Zulassen größerer Randartefakte", "... das Zulassen kleiner Randartefakte", "... mehr zoomen"],
+    "options": ["... das Zulassen größerer Randartefakte und mehr Zoom", "... das Zulassen größerer Randartefakte", "... das Zulassen kleiner Randartefakte", "... mehr zoomen"],
     "smoothing": "Glättung", "score": "Score", "stability": "Stabilität", "realtime": "Echtzeitfähigkeit",
     "cross": "Kreuz", "diagnosis": "Diagnose", "limits": "Grenzen", "border": "Rand", "border_value": "Inhalt bewusst füllen + Wiederholen", "scale": "Skalierung",
     "rs": "Rolling-Shutter Korrektur", "sensor": "Sensor-Geschwindigkeit", "latency": "Latenzzeit", "max_scale": "Max. Skalierung",
@@ -31,7 +31,7 @@
   },
   "cf": {
     "precise": "Präzise", "fast": "Superschnell", "method": "Methode", "method_value": "Wobble/Vibrationen  (Präzise/GPU)", "faster": "Schneller (Höhere Latenz)",
-    "avoid": "Rand vermeiden", "mirror": "Spiegeln", "sensor": "Sensor-Geschwindigkeit", "estimate": "Schätzen"
+    "avoid": "Rand vermeiden", "mirror": "Inpaint (Beste)", "sensor": "Sensor-Geschwindigkeit", "estimate": "Schätzen"
   },
   "pe": {
     "intensive": "Intensiv", "normal": "Normal", "dynamics": "Dynamik", "brightness": "Helligkeit", "tiles": "Kacheln", "saturation": "Sättigung", "safe": "Sichere Farben"

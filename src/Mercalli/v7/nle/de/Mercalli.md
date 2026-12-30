@@ -233,9 +233,19 @@ Ohne Aktivierung laufen die Plugins als Demoversion. Sie können alles ausprobie
 
 Für besonders schwierige Aufnahmen kombinieren Sie CMOS Fixr und Mercalli Pro, siehe [*W.4*](#workshop-combine).
 
-> :bulb: Manche Schnittprogramme zeigen **CMOS Fixr** als **CMOS Fixr Pro**. Nicht jedes Schnittprogramm bietet alle Plugins an.
+**So heißen die Plugins im Schnittprogramm**
 
-<!-- TODO: Effektnamen von 7.0 in den Schnittprogrammen bestätigen. Belegt sind die Fenstertitel von 7.0 (Mercalli Pro, Mercalli RT, CMOS Fixr Pro, Picture Enhanzr RT, Denoisr) und die Effektlisten von v6. AutoColor ist der interne Name von Picture Enhanzr RT. -->
+Alle stehen im Ordner **proDAD**. Ein Strich bedeutet: für dieses Programm gibt es das Plugin nicht.
+
+| | Premiere Pro, After Effects | DaVinci Resolve, VEGAS Pro | MAGIX | EDIUS | Corel VideoStudio |
+|---|---|---|---|---|---|
+| **Mercalli Pro** | Mercalli Pro | Mercalli Pro | Mercalli Pro | Mercalli Pro | Mercalli Pro |
+| **CMOS Fixr** | CmosFixr | CMOS Fixr Pro | CMOS Fixr Pro | CMOS Fixr Pro | – |
+| **Mercalli RT** | – | Mercalli RT | Mercalli RT | Mercalli RT | Mercalli RT |
+| **Picture Enhanzr RT** | Picture Enhanzr RT | Picture Enhanzr RT | Picture Enhanzr RT | Picture Enhanzr RT | Picture Enhanzr RT |
+| **Denoisr** | Denoisr v1 | Denoisr v1 | Denoisr v1 | Denoisr | – |
+
+<!-- TODO: Holger: Denoisr liegt im Setup bisher nur für EDIUS bei (setup4/po-*.cpp). Tabelle anpassen, falls er zum Verkaufsstart nicht für alle Programme erscheint. Namen aus dem v7-Quelltext, nicht im Schnittprogramm angesehen. -->
 
 
 <div style="page-break-after: always;"></div>
@@ -267,9 +277,7 @@ Für die meisten Clips reicht die kleine Ansicht mit Kamera und Stabilisierung. 
 | **OK** | Einstellungen übernehmen und schließen |
 | **Abbrechen** | Schließen, ohne die Änderungen zu übernehmen |
 
-> :bulb: Manche Schnittprogramme zeigen das Fenster mit **Schließen** statt **OK** und **Abbrechen**. Andere zeigen dieselben Einstellungen direkt in ihren Effekteinstellungen. Die Bezeichnungen sind dort sehr ähnlich, siehe [*F*](#F).
-
-<!-- TODO: Prüfen, in welchen Hosts "Schließen" erscheint und ob "Abbrechen" überall alle Änderungen zurücknimmt (belegt nur für MAGIX und Corel). -->
+> :bulb: In EDIUS steht **Schließen** statt **OK** und **Abbrechen**, denn dort gelten Änderungen sofort. Manche Schnittprogramme zeigen dieselben Einstellungen direkt in ihren Effekteinstellungen. Die Bezeichnungen sind dort sehr ähnlich, siehe [*F*](#F).
 
 
 <div style="page-break-after: always;"></div>
@@ -296,7 +304,7 @@ So beruhigen Sie einen verwackelten Clip. Wo Sie den Effekt in Ihrem Schnittprog
 
 > 4. Spielen Sie den Clip ab. Gefällt Ihnen das Ergebnis, sind Sie fertig.
 
-> :bulb: Schneiden Sie den Clip vor der Analyse auf die gewünschte Länge. Ändern Sie Anfang oder Ende später, ist eine neue Analyse nötig.
+> :bulb: Schneiden Sie den Clip vor der Analyse auf die gewünschte Länge. Kürzen können Sie ihn auch danach. Verlängern Sie ihn über den analysierten Bereich hinaus, ist eine neue Analyse nötig.
 
 
 <div style="page-break-after: always;"></div>
@@ -421,9 +429,30 @@ Mercalli Pro untersucht den Clip einmal Bild für Bild. Oben rechts im Bereich s
 - **Analyse ist erforderlich:** Die Schaltfläche **Analysieren** ist golden. Klicken Sie darauf.
 - **Analysiert:** Der Clip ist stabilisiert. Mit **Neu analysieren** wiederholen Sie die Analyse.
 
-Eine neue Analyse ist nötig, wenn Sie den Clip austauschen, Anfang oder Ende ändern oder Methode und Kameraoptik wechseln. Der Grund steht als Hinweis im Videobild (siehe [*X.1*](#messages)). Alle anderen Einstellungen wirken sofort.
+Eine neue Analyse ist nötig, wenn Sie den Clip austauschen, ihn verlängern, die Bildrate des Projekts ändern oder Methode und Kameraoptik wechseln. Der Grund steht als Hinweis im Videobild (siehe [*X.1*](#messages)). Alle anderen Einstellungen wirken sofort.
 
-<!-- TODO: Automatische Analyse beschreiben (Einstellung und Verhalten je Schnittprogramm, belegt für Premiere). -->
+> :bulb: Nach dem erneuten Öffnen eines Projekts bleibt der Clip stabilisiert, einige Regler sind aber gesperrt. In den Effekteinstellungen steht dann zum Beispiel **Gesperrt: Analysieren klicken**. Ein Klick auf **Analysieren** gibt sie wieder frei.
+
+<div style="page-break-after: always;"></div>
+
+### <a name="auto-analysis"></a> Automatische Analyse
+
+Fehlt eine Analyse, holt Mercalli Pro sie in einigen Schnittprogrammen selbst nach:
+
+| Schnittprogramm | Verhalten |
+|---|---|
+| Premiere Pro, Media Encoder, After Effects | Analysiert selbst, sobald ein Bild in voller Auflösung berechnet wird, spätestens beim Export |
+| MAGIX | Analysiert beim Export |
+| DaVinci Resolve, VEGAS Pro, EDIUS, Corel VideoStudio | Analysiert nur, wenn Sie auf **Analysieren** klicken. Tun Sie das vor dem Export. |
+
+Während der automatischen Analyse zeigt ein kleines Fenster unten rechts auf dem Bildschirm den Fortschritt. Mit **Ausblenden** läuft sie im Hintergrund weiter, ein **M** im Infobereich der Taskleiste holt das Fenster zurück. **Abbrechen** beendet die Analyse. In Premiere Pro und im Media Encoder endet damit auch der Export mit einer Fehlermeldung.
+
+Zwei Schalter im selben Fenster legen fest, wann Mercalli Pro von sich aus arbeitet:
+
+- **Automatisch analysieren:** Ausgeschaltet analysiert Mercalli Pro nur, wenn Sie auf **Analysieren** klicken.
+- **Nur beim Export:** Analysiert nur beim Export über den Adobe Media Encoder. Der Schalter ist nur in Premiere Pro und im Media Encoder wählbar.
+
+> :bulb: Mercalli Pro merkt sich jede Analyse auf Ihrem Computer. Braucht derselbe Clip sie noch einmal, ist sie in wenigen Sekunden wieder da.
 
 
 ## <a name="B.2"></a> *B.2* Stabiler oder weniger Zoom
@@ -433,11 +462,9 @@ Eine neue Analyse ist nötig, wenn Sie den Clip austauschen, Anfang oder Ende ä
 | **+** (**stabiler**) | Ruhigeres Bild, dafür mehr Zoom. Bei 100 % ist das Ende erreicht. |
 | **−** (**weniger Zoom**) | Mehr vom Originalbild, dafür etwas unruhiger |
 | Prozentwert | Stärke der Stabilisierung |
-| Zeile darunter | Der gewählte Randmodus, z. B. **Ohne Rand** (siehe [*D.2*](#D.2)) |
-| **Aktueller Zoom** | Zoom an der aktuellen Stelle, in Klammern der Bereich im ganzen Clip |
-| Pfeil neben **Neu analysieren** | Eigene Änderungen verwerfen und die gewählte Methode mit ihren Vorgaben verwenden |
-
-<!-- TODO: Reichweite des Rücksetz-Pfeils und Bedeutung der Zahlen in Klammern im Code prüfen. -->
+| Zeile darunter | **Ohne Rand** oder **Ränder können sichtbar sein**, je nach Randmodus (siehe [*D.2*](#D.2)) |
+| **Aktueller Zoom** | Stärkster Zoom im Clip. Schwankt der Zoom, stehen in Klammern der kleinste und der größte Wert. |
+| Pfeil neben **Neu analysieren** | Setzt die Einstellungen der Stabilisierung auf den Stand der letzten Analyse zurück |
 
 
 <div style="page-break-after: always;"></div>
@@ -467,8 +494,6 @@ Diese Einstellungen bestimmen, was die Vorschau Ihres Schnittprogramms zeigt.
 
 > :exclamation: Stellen Sie vor dem Export wieder **Ergebnis anzeigen** ein. Der Vergleich erscheint sonst auch im fertigen Video.
 
-<!-- TODO: Prüfen, ob "horizontal" nebeneinander bedeutet und ob der Vergleich in allen Hosts mit exportiert wird. -->
-
 
 <div style="page-break-after: always;"></div>
 
@@ -485,16 +510,14 @@ Ein Diagramm in der Vorschau zeigt die Bewegung über die Länge des Clips. So e
 
 | Diagramm | Zeigt | Zugehöriger Regler |
 |---|---|---|
-| **Schwenk** | Verschiebung waagerecht und senkrecht | **Kameraschwenk glätten** ([*D.1*](#D.1)) |
+| **Schwenk** | Verschiebung waagerecht (grün) und senkrecht (blau) | **Kameraschwenk glätten** ([*D.1*](#D.1)) |
 | **Rollen** | Drehung des Bildes | **Rollen - Ausgleichen** ([*D.1*](#D.1)) |
 | **Zoom** | Zoombewegung der Kamera | **Zoom - Ausgleichen** ([*D.3*](#D.3)) |
-| **CMOS-Sensor** | Korrektur der CMOS-Fehler (grün) und den Rest, der sich nicht korrigieren lässt (orange) | **Rolling-Shutter-Kompensation** ([*A.3*](#A.3)) |
-| **X/Y-Achsen** | Kippen um die X-Achse (cyan) und die Y-Achse (magenta) | **X-Achse** und **Y-Achse - Ausgleichen** ([*D.3*](#D.3)) |
-| **Dynamische Skalierung** | den verwendeten Zoom an jeder Stelle | **Dynamische Skalierung** ([*D.2*](#D.2)) |
+| **CMOS-Sensor** | Korrektur der CMOS-Fehler (grün und blau) und den Rest, der sich nicht korrigieren lässt (rot) | **Rolling-Shutter-Kompensation** ([*A.3*](#A.3)) |
+| **X/Y-Achsen** | Kippen um die X-Achse (cyan) und die Y-Achse (violett) | **X-Achse** und **Y-Achse - Ausgleichen** ([*D.3*](#D.3)) |
+| **Dynamische Skalierung** | den nötigen Zoom (orange), den verwendeten Zoom (petrol) und wie schnell er wechselt (gelb) | **Dynamische Skalierung** ([*D.2*](#D.2)) |
 
-**Zoom-Timeline-Ansicht** vergrößert den Ausschnitt um die aktuelle Stelle. Ein weiterer Eintrag zeigt das Diagramm besonders hoch an.
-
-<!-- TODO: Deutschen Namen von "Extra High View" ergänzen, auch im Bild; Wirkung von "Zoom-Timeline-Ansicht" und die Farben mit 7.0 prüfen. -->
+**Zoom-Timeline-Ansicht** vergrößert den Ausschnitt um die aktuelle Stelle. **Extra hohe Ansicht** zeigt das Diagramm höher an.
 
 
 <div style="page-break-after: always;"></div>
@@ -509,7 +532,7 @@ Der Remap-Modus bestimmt, wie genau die Bildpunkte berechnet werden:
 | **Linear** | guter Mittelweg | schneller |
 | **Nächster** | einfachste Berechnung | am schnellsten |
 
-Darunter steht, ob die Berechnung auf der Grafikkarte (GPU) läuft.
+Darunter steht, ob die Grafikkarte (GPU) oder der Prozessor (CPU) rechnet. Die Grafikkarte nutzt Mercalli Pro nur in Schnittprogrammen, die ihm die Bilder dort bereitstellen.
 
 
 <div style="page-break-after: always;"></div>
@@ -610,12 +633,10 @@ CMOS Fixr entfernt Wabbeln, Wellen und Vibrationen, die beim zeilenweisen Ausles
 
 **Rand vermeiden** füllt Lücken, die durch die Korrektur entstehen:
 
-- **Inpaint:** Bildteile aus Nachbarbildern, beste Qualität, mehr Rechenzeit
+- **Inpaint (Beste):** Bildteile aus Nachbarbildern, beste Qualität, mehr Rechenzeit
 - **Spiegeln:** den Randbereich spiegeln
 - **Wiederholen:** mit der Farbe der Bildkante füllen
 - **Aus:** Rand bleibt schwarz
-
-<!-- TODO: Einträge der Liste "Rand vermeiden" mit 7.0 abgleichen (Stand: v6-Anleitung). -->
 
 
 <div style="page-break-after: always;"></div>
@@ -640,9 +661,9 @@ Mercalli RT stabilisiert während der Wiedergabe, ohne vorherige Analyse.
 
 **Stabilisierung verbessern, durch ...** bietet fertige Kombinationen: mehr sichtbare Randfehler oder mehr Zoom für ein ruhigeres Bild. **Glättung** bestimmt die Stärke.
 
-**Score** zeigt oben, wie stabil das Ergebnis ist und ob Ihr Computer die Einstellungen in Echtzeit schafft. Höhere Werte sind besser.
+**Score** schätzt die gewählten Einstellungen ein: **Stabilität** steht für ein ruhiges Bild, **Echtzeitfähigkeit** für eine flüssige Wiedergabe. Höhere Werte sind besser.
 
-<!-- TODO: Bedeutung des Score-Wertebereichs (z. B. -65) prüfen; vollständigen Text der ersten Option "Stabilisierung verbessern" ergänzen. -->
+<!-- TODO: Wertebereich von Score nicht belegt (Berechnung nicht im Quelltext gefunden). -->
 
 **Weitere Einstellungen**
 
@@ -679,9 +700,7 @@ Picture Enhanzr RT verbessert Kontrast und Helligkeit automatisch, passend zum j
 | **Helligkeit** | Macht das Video heller oder dunkler |
 | **Sättigung** | Verstärkt oder verringert die Farben |
 | **Kacheln** | Teilt das Bild für die Berechnung auf, z. B. in 6 x 6 Felder. So werden helle und dunkle Bereiche getrennt verbessert. Zu viele Felder können das Bild übersteuern. |
-| **Sichere Farben** | Begrenzt die Farben auf einen sicheren Bereich |
-
-<!-- TODO: Genaue Wirkung von "Sichere Farben" prüfen (in der v6-Anleitung nicht beschrieben). -->
+| **Sichere Farben** | Begrenzt die Farbwerte auf den Fernsehbereich 16 bis 235. Wirkt nur bei YUV-Videos. |
 
 
 <div style="page-break-after: always;"></div>
@@ -692,7 +711,7 @@ Picture Enhanzr RT verbessert Kontrast und Helligkeit automatisch, passend zum j
 
 Denoisr verringert Bildrauschen, etwa in Nachtaufnahmen, Innenräumen oder bei hoher ISO-Empfindlichkeit.
 
-> 1. Wählen Sie eine der **Vorlagen** **I** bis **IV** als Ausgangspunkt.
+> 1. Wählen Sie eine der **Vorlagen** als Ausgangspunkt: **I** ist schwach, **II** die Voreinstellung, **III** kräftig und **IV** am stärksten.
 
 > 2. Passen Sie bei Bedarf die Regler an, während der Clip läuft.
 
@@ -706,8 +725,6 @@ Denoisr verringert Bildrauschen, etwa in Nachtaufnahmen, Innenräumen oder bei h
 > :exclamation: Zu hohe räumliche Werte verwischen feine Details. Zu hohe zeitliche Werte können bei schnellen Bewegungen Nachzieheffekte erzeugen.
 
 > :bulb: Die zeitlichen Regler beurteilen Sie nur bei laufender Wiedergabe richtig, nicht am Standbild.
-
-<!-- TODO: Unterschiede der Vorlagen I bis IV ergänzen. -->
 
 
 <div style="page-break-after: always;"></div>
@@ -738,8 +755,14 @@ Produktinfos: [proDAD für Adobe](https://www.prodad.com/Plug-ins-fuer-Adobe-115
 | Einfügen | Auf den Clip ziehen | Auf die Ebene ziehen |
 | Einstellen | Clip anklicken › **Effekteinstellungen** | Ebene anklicken › **Effekteinstellungen** |
 
-Alle Einstellungen stehen direkt in den Effekteinstellungen, in denselben Gruppen wie im Fenster des Plugins.
+Verfügbar sind **Mercalli Pro**, **CmosFixr**, **Picture Enhanzr RT** und **Denoisr v1**. Die Einstellungen stehen direkt in den Effekteinstellungen.
 
+> :exclamation: Stellen Sie in Premiere Pro vor der Analyse im Programmmonitor die Auflösung für Wiedergabe und Pause auf **Voll**. Sonst analysiert Mercalli Pro verkleinerte Bilder und wird ungenauer.
+
+> :bulb: Alle Clips auf einmal analysieren: Legen Sie Mercalli Pro auf die Clips, klicken Sie in die Zeitleiste und drücken Sie <kbd>Enter</kbd>.
+
+
+<div style="page-break-after: always;"></div>
 
 ## <a name="F.2"></a> *F.2* DaVinci Resolve
 
@@ -753,8 +776,8 @@ Produktinfos: [proDAD für DaVinci Resolve](https://www.prodad.com/Plug-ins-fuer
 
 Weitere Einstellungen erscheinen, wenn Sie die erweiterten Einstellungen einblenden. Ist in Resolve **CUDA** oder **OpenCL** gewählt, bleiben die Bilder für Mercalli Pro auf der Grafikkarte.
 
+Mercalli Pro analysiert in Resolve immer den ganzen Quellclip. Sie können den Clip danach beliebig kürzen und wieder verlängern.
 
-<div style="page-break-after: always;"></div>
 
 ## <a name="F.3"></a> *F.3* VEGAS Pro
 
@@ -801,7 +824,9 @@ Produktinfos: [proDAD für EDIUS](https://www.prodad.com/Plug-ins-fuer-EDIUS-115
 | Einfügen | Auf den Clip ziehen |
 | Einstellen | Doppelklick auf den Clip › **Effekt** › **Filter anpassen** |
 
-<!-- TODO: Holger: Erscheint Mercalli 7 für Corel VideoStudio? Wenn nicht, diesen Abschnitt streichen. -->
+Verfügbar sind **Mercalli Pro**, **Mercalli RT** und **Picture Enhanzr RT**.
+
+<!-- TODO: Holger: Im v7-Quelltext gibt es Corel-Projekte. Erscheint Mercalli 7 auch für Corel VideoStudio? Wenn nicht, Abschnitt und Spalte in p.8 streichen. -->
 
 
 <div style="page-break-after: always;"></div>
@@ -812,13 +837,12 @@ Die grüne Schaltfläche neben dem Schriftzug öffnet ein Menü mit Hilfe, Tutor
 
 | Befehl | Wirkung |
 |---|---|
-| **Freischalten** | Aktivierungscode eingeben (siehe [*p.7*](#activation)) |
-| **Mitteilungen** | Neuigkeiten von proDAD. Die rote Zahl am Logo zeigt neue Mitteilungen. |
-| **Tutorials** | Videos und Beispiele |
+| **Freischalten** | Aktivierungscode eingeben (siehe [*p.7*](#activation)). Steht nur in der Demoversion im Menü. |
+| **Mitteilungen** | Neuigkeiten von proDAD. Die Zahl dahinter nennt die Anzahl der Mitteilungen. |
+| **Tutorials** | Videos und Beispiele, sobald es welche gibt |
 | **Hilfe** | Diese Anleitung öffnen, ebenso mit **?** in der Titelleiste |
 | **Über** | Version und Lizenz anzeigen |
-
-<!-- TODO: Menüeinträge mit 7.0 abgleichen, Bedeutung der roten Zahl bestätigen. -->
+| **www.prodad.com** | Homepage öffnen |
 
 Im Internet:
 
@@ -841,11 +865,11 @@ Kann ein Plugin gerade nicht arbeiten, steht der Grund in der Vorschau. Der Hinw
 |---|---|
 | **Erste Verwendung** | Der Clip wurde noch nicht analysiert |
 | **Kameraoptik geändert** | Eine andere Kameraoptik ist gewählt |
-| Methode geändert | Eine andere Kamera-Methode ist gewählt |
-| Clip ausgetauscht | Der Effekt liegt auf einem anderen Clip |
-| Neuer Bereich oder neue Dauer | Anfang oder Ende des Clips wurde geändert |
-| **Interlace/Progressiv geändert** | Das Halbbild-Verfahren wurde geändert |
-| **Fade-Bereich geändert** | Eine Ein- oder Ausblenddauer wurde geändert |
+| **Stabilisierungsmethode geändert** | Eine andere Methode ist gewählt |
+| **Videoclip ausgetauscht** | Der Effekt liegt auf einem anderen Clip |
+| **Neuer Bereich** oder **Neue Dauer** | Der Clip wurde verlängert oder die Bildrate hat sich geändert |
+| **Halbbilder/progressiv geändert** | Das Halbbild-Verfahren wurde geändert |
+| **Einstellungen geändert** | Andere Einstellungen als bei der letzten Analyse |
 
 In allen Fällen hilft ein Klick auf **Analysieren**.
 
@@ -854,11 +878,10 @@ In allen Fällen hilft ein Klick auf **Analysieren**.
 | Hinweis | Lösung |
 |---|---|
 | **Gemischte Bildraten werden nicht unterstützt** | Projekt und Clip auf dieselbe Bildrate stellen |
+| **Stereoskopische Videos werden nicht unterstützt** | Ein normales 2D-Video verwenden |
 | **GPU nicht verfügbar** (CMOS Fixr) | Treiber der Grafikkarte aktualisieren oder als Methode **Schnellreparatur** wählen |
 | **Unterschiedliche Bildraten** (CMOS Fixr) | Auf **Schätzen** klicken, damit die Sensor-Geschwindigkeit wieder passt |
-| **Vorschau nicht anzeigbar** (CMOS Fixr) | In der Zeitleiste drei Bilder vorwärts gehen |
-
-<!-- TODO: Hinweistexte mit 7.0 abgleichen (Stand: v6-Anleitung; nur "Kameraoptik geändert" ist für 7.0 belegt). -->
+| **Vorschau nicht verfügbar** (CMOS Fixr) | In der Zeitleiste um die angezeigte Zahl von Bildern vorwärts gehen |
 
 
 <div style="page-break-after: always;"></div>
@@ -884,4 +907,4 @@ In allen Fällen hilft ein Klick auf **Analysieren**.
 | Mausrad über dem Zahlenfeld | Wert erhöhen / verringern |
 | <kbd>Tab</kbd> | Zum nächsten Bedienelement springen |
 
-<!-- TODO: Mausrad ist nur im Code gelesen, nicht ausprobiert. -->
+
