@@ -6,8 +6,8 @@ Alle Bilder außer `prodad.png` erzeugt `tools/make_ui_images.py` mit den Texten
 |---|---|---|
 | splash.png | Startbild mit proDAD-Logo und Schriftzug | p |
 | prodad.png | proDAD-Logo | p.2 |
-| mainui.png | Mercalli Pro mit Kennbuchstaben A bis D und G | p.9 |
-| compact.png | Mercalli Pro, kleine Ansicht | p.9 |
+| mainui.png | Mercalli Pro mit Kennbuchstaben A bis D und G | p.10 |
+| compact.png | Mercalli Pro, kleine Ansicht | p.10 |
 | host-filter.png | Effekt im Schnittprogramm anwenden, allgemein | W.1 |
 | workshop-steps.png | Mercalli Pro mit Schritten 1 bis 4 | W.2 |
 | overlay.png | Hinweis im Videobild | W.3 |

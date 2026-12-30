@@ -75,12 +75,13 @@ Homepage: [https://www.prodad.com](https://www.prodad.com)
 
 + [*p.2* Über proDAD](#prodad)
 + [*p.3* Kontakt & Rechtliche Hinweise](#contact)
-+ [*p.4* Neu in Mercalli 7](#new-features)
-+ [*p.5* Systemanforderungen](#system-requirements)
-+ [*p.6* Installation](#installation)
-+ [*p.7* Aktivierung und Lizenzen](#activation)
-+ [*p.8* Welches Plugin wofür?](#plugins)
-+ [*p.9* Das Fenster von Mercalli Pro](#MainUI)
++ [*p.4* Das Mercalli-Paket im Überblick](#overview)
++ [*p.5* Neu in Mercalli 7](#new-features)
++ [*p.6* Systemanforderungen](#system-requirements)
++ [*p.7* Installation](#installation)
++ [*p.8* Aktivierung und Lizenzen](#activation)
++ [*p.9* Welches Plugin wofür?](#plugins)
++ [*p.10* Das Fenster von Mercalli Pro](#MainUI)
 + [*W* Workshops](#workshops)
 + [*A* Mercalli Pro: Kamera](#A)
 + [*B* Mercalli Pro: Stabilisierung](#B)
@@ -145,7 +146,34 @@ proDAD GmbH * Gauertstr. 2 * 78194 Immendingen * Deutschland * HRB 1077
 
 <div style="page-break-after: always;"></div>
 
-## *p.4* <a name="new-features"></a> Neu in Mercalli 7
+## *p.4* <a name="overview"></a> Das Mercalli-Paket im Überblick
+
+Mercalli macht aus verwackelten Aufnahmen ruhige Videos, direkt in Ihrem Schnittprogramm. Das Paket enthält fünf Plugins, die sich ergänzen:
+
+| Aufgabe | Plugin | Das leistet es |
+|---|---|---|
+| **Stabilisieren** | [**Mercalli Pro**](#A) | Analysiert den ganzen Clip und beruhigt Schwenks, Rollen, Kippen und Zoom |
+| **Sofort stabilisieren** | [**Mercalli RT**](#E.2) | Beruhigt das Bild beim Abspielen, ohne Analyse |
+| **CMOS-Fehler beheben** | [**CMOS Fixr Pro**](#E.1) | Entfernt Wabbeln, Wellen und Vibrationen |
+| **Bild verbessern** | [**Picture Enhanzr**](#E.3) | Optimiert Kontrast, Helligkeit und Farbe, passend zu jedem Bild |
+| **Rauschen verringern** | [**Denoisr**](#E.4) | Glättet Bildrauschen in dunklen Aufnahmen |
+
+### <a name="highlights"></a> Highlights
+
+- **Mit wenigen Klicks zum Ergebnis:** Effekt auf den Clip ziehen, analysieren, fertig. Mit [**+** und **−**](#B.2) wählen Sie zwischen mehr Ruhe und mehr Bildausschnitt.
+- **Drei Methoden:** [**Turbo**](#A.1) für die meisten Aufnahmen, **AI** und **AI+3D** mit künstlicher Intelligenz für schwierige Szenen.
+- **Natürliche Bewegung:** Gewollte Kamerabewegungen [bleiben auf Wunsch lebendig](#A.4). Für ein Bild wie vom Stativ schalten Sie die Option aus.
+- **Rolling Shutter ausgleichen:** Mercalli Pro korrigiert die [Verzerrungen des CMOS-Sensors](#A.3) gleich mit.
+- **Passend zur Kamera:** Fertige [Profile für Action-Cams und Weitwinkel](#A.2) berücksichtigen die Fischaugen-Verzerrung.
+- **Ränder im Griff:** Mercalli Pro zoomt [nur so weit wie nötig](#D.2) oder füllt sichtbare Ränder auf.
+- **Alles unter Kontrolle:** [Original und Ergebnis](#C.1) nebeneinander vergleichen, die Bewegung im [Diagramm](#C.3) ablesen und bei Bedarf [fein abstimmen](#D).
+- **Flexibel beim Schneiden:** Einen analysierten Clip können Sie kürzen und seine Stabilisierung ändern, ohne ihn neu zu analysieren.
+- **Für viele Schnittprogramme:** Adobe, OFX (z. B. DaVinci Resolve), MAGIX, EDIUS und Corel. Welches Plugin wo läuft, steht in [*p.9*](#plugins).
+
+
+<div style="page-break-after: always;"></div>
+
+## *p.5* <a name="new-features"></a> Neu in Mercalli 7
 
 - **Automatische Analyse:** Fehlt einem Clip die Analyse, holt Mercalli Pro sie in Premiere Pro, After Effects, dem Media Encoder und MAGIX selbst nach. Ein Symbol im Infobereich der Taskleiste (Tray) zeigt den Fortschritt und legt fest, wann das geschieht, siehe [*B.3*](#auto-analysis).
 - **Mehr Arbeit auf der Grafikkarte (GPU):** Mercalli Pro berechnet das stabilisierte Bild in MAGIX und in DaVinci Resolve direkt auf der Grafikkarte, siehe [Grafikkarte nutzen](#gpu).
@@ -178,7 +206,7 @@ Die Bilder bleiben dabei auf der Grafikkarte und müssen nicht erst in den Haupt
 
 <div style="page-break-after: always;"></div>
 
-## *p.5* <a name="system-requirements"></a> Systemanforderungen
+## *p.6* <a name="system-requirements"></a> Systemanforderungen
 
 - Windows 10 oder 11, 64 Bit
 - Grafikkarte mit aktuellem Treiber; CMOS Fixr Pro braucht sie für die genauen Methoden
@@ -189,7 +217,7 @@ Die Bilder bleiben dabei auf der Grafikkarte und müssen nicht erst in den Haupt
 <!-- TODO: Holger: Mindestwerte bestätigen (Windows-Version, DirectX 11, RAM, Grafikspeicher). -->
 
 
-## *p.6* <a name="installation"></a> Installation
+## *p.7* <a name="installation"></a> Installation
 
 > 1. Schließen Sie alle Schnittprogramme.
 
@@ -205,7 +233,7 @@ Die Bilder bleiben dabei auf der Grafikkarte und müssen nicht erst in den Haupt
 
 <div style="page-break-after: always;"></div>
 
-## *p.7* <a name="activation"></a> Aktivierung und Lizenzen
+## *p.8* <a name="activation"></a> Aktivierung und Lizenzen
 
 ### <a name="activation-steps"></a> Mercalli aktivieren
 
@@ -236,7 +264,7 @@ Ohne Aktivierung laufen die Plugins als Demoversion. Sie können alles ausprobie
 
 <div style="page-break-after: always;"></div>
 
-## *p.8* <a name="plugins"></a> Welches Plugin wofür?
+## *p.9* <a name="plugins"></a> Welches Plugin wofür?
 
 **Mercalli** ist der Name der ganzen Sammlung. Im Schnittprogramm wählen Sie das einzelne Plugin:
 
@@ -285,7 +313,7 @@ Alle stehen im Ordner **proDAD** und heißen überall gleich.
 
 <div style="page-break-after: always;"></div>
 
-# *p.9* <a name="MainUI"></a> Das Fenster von Mercalli Pro
+# *p.10* <a name="MainUI"></a> Das Fenster von Mercalli Pro
 
 ![Mercalli Pro](./m/mainui.png "Mercalli Pro mit den Bereichen A bis D und dem Menü G")
 
@@ -990,7 +1018,7 @@ Produktinfos: [proDAD für EDIUS](https://www.prodad.com/Plug-ins-fuer-EDIUS-115
 
 Verfügbar sind **Mercalli Pro**, **Mercalli RT** und **Picture Enhanzr**.
 
-<!-- TODO: Holger: Im v7-Quelltext gibt es Corel-Projekte. Erscheint Mercalli 7 auch für Corel VideoStudio? Wenn nicht, Abschnitt und Spalte in p.8 streichen. -->
+<!-- TODO: Holger: Im v7-Quelltext gibt es Corel-Projekte. Erscheint Mercalli 7 auch für Corel VideoStudio? Wenn nicht, Abschnitt und Spalte in p.9 streichen. -->
 
 
 <div style="page-break-after: always;"></div>
@@ -1001,7 +1029,7 @@ Die grüne Schaltfläche neben dem Schriftzug öffnet ein Menü mit Hilfe, Tutor
 
 | Befehl | Wirkung |
 |---|---|
-| **Freischalten** | Aktivierungscode eingeben (siehe [*p.7*](#activation)). Steht nur in der Demoversion im Menü. |
+| **Freischalten** | Aktivierungscode eingeben (siehe [*p.8*](#activation)). Steht nur in der Demoversion im Menü. |
 | **Mitteilungen** | Neuigkeiten von proDAD. Die Zahl dahinter nennt die Anzahl der Mitteilungen. |
 | **Tutorials** | Videos und Beispiele, sobald es welche gibt |
 | **Hilfe** | Diese Anleitung öffnen, ebenso mit **?** in der Titelleiste |
@@ -1054,7 +1082,7 @@ In allen Fällen hilft ein Klick auf **Analysieren**.
 
 | Problem | Lösung |
 |---|---|
-| Das Logo lässt sich nicht abschalten | Das Plugin ist noch nicht aktiviert, siehe [*p.7*](#activation) |
+| Das Logo lässt sich nicht abschalten | Das Plugin ist noch nicht aktiviert, siehe [*p.8*](#activation) |
 | Die Aktivierung schlägt fehl | Internetverbindung, Firewall und Schreibweise des Codes prüfen |
 | Das Bild ist zu stark gezoomt | Auf **−** klicken oder die [**Dynamische Skalierung**](#D.2) erhöhen |
 | Am Rand erscheinen schwarze Flächen | Randmodus **Ohne Rand** wählen, siehe [*D.2*](#D.2) |
