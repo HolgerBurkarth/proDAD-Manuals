@@ -187,7 +187,7 @@ proDAD GmbH * Gauertstr. 2 * 78194 Immendingen * Deutschland * HRB 1077
 ## *p.5* <a name="new-features"></a> Neu in Mercalli 7
 
 - **Automatische Analyse:** Fehlt einem Clip die Analyse, holt Mercalli Pro sie in Premiere Pro, After Effects, dem Media Encoder und MAGIX selbst nach. Ein Symbol im Infobereich der Taskleiste (Tray) zeigt den Fortschritt und legt fest, wann das geschieht, siehe [*B.3*](#auto-analysis).
-- **Mehr Arbeit auf der Grafikkarte (GPU):** Mercalli Pro berechnet das stabilisierte Bild in Premiere Pro, DaVinci Resolve und MAGIX direkt auf der Grafikkarte, siehe [Grafikkarte nutzen](#gpu).
+- **Mehr Arbeit auf der Grafikkarte (GPU):** Mercalli Pro berechnet das stabilisierte Bild in Premiere Pro, DaVinci Resolve und MAGIX direkt auf der Grafikkarte. Das beschleunigt in Premiere Pro vor allem den Export in 4K, siehe [Grafikkarte nutzen](#gpu).
 - **Mehr Farbtiefe bei Adobe:** After Effects jetzt auch mit 32 Bit (Float), 16 Bit in After Effects und Premiere Pro verbessert, siehe [Farbtiefe](#color-depth).
 - **Neue Fenster:** dunkle, ruhige Oberfläche. Mercalli Pro ist klar gegliedert in Kamera, Stabilisierung, Ansicht und Feinabstimmung.
 - **Analyse auf einen Blick:** In Mercalli Pro steht neben **Stabilisierung**, ob der Clip analysiert ist. Fehlt eine Analyse, ist die Schaltfläche **Analysieren** golden.
@@ -203,7 +203,7 @@ proDAD GmbH * Gauertstr. 2 * 78194 Immendingen * Deutschland * HRB 1077
 
 | Schnittprogramm | Mercalli Pro berechnet das Bild auf ... |
 |---|---|
-| Premiere Pro, Media Encoder | der **Grafikkarte** (NVIDIA, über CUDA) bei Vorschau, Wiedergabe und Export. Clips mit Halbbildern (interlaced), Clips ohne fertige Analyse und andere Grafikkarten rechnet der Prozessor. |
+| Premiere Pro, Media Encoder | der **Grafikkarte** ab Version 2027 (27.0) mit NVIDIA-Karte, wenn als Renderer CUDA eingestellt ist. Halbbilder (interlaced), Zeitlupe, Zeitraffer, Rückwärtslauf und Clips ohne fertige Analyse rechnet der Prozessor. |
 | MAGIX | der **Grafikkarte** (DirectX 11, alle Hersteller) bei Projekten mit ganzer Bildrate, zum Beispiel 25, 30, 50 oder 60 Bildern pro Sekunde. Bei 23,976, 29,97 und 59,94 rechnet der Prozessor. |
 | OFX: DaVinci Resolve | der **Grafikkarte** (NVIDIA, über CUDA oder OpenCL). Mit anderen Grafikkarten rechnet der Prozessor. |
 | Alle anderen | dem Prozessor: After Effects, VEGAS Pro, Wondershare Filmora, EDIUS, Corel VideoStudio |
@@ -212,7 +212,7 @@ Rechnet die Grafikkarte, bleiben die Bilder dort und müssen nicht erst in den H
 
 **CMOS Fixr Pro** nutzt für seine genauen Methoden überall die Grafikkarte, auch in Premiere Pro. **Mercalli RT**, **Picture Enhanzr** und **Denoisr** rechnen auf dem Prozessor.
 
-<!-- TODO: Holger: GPU-Tabelle bestätigen (Stand Quelltext 2026-12-30; Resolve mit CUDA/Studio und 4K noch nicht geprüft; Premiere nur mit 2027 und NVIDIA geprüft, nicht mit 4K oder älteren Versionen). -->
+<!-- TODO: Holger: GPU-Tabelle bestätigen (Stand Quelltext 2026-12-30; Resolve mit CUDA/Studio und 4K noch nicht geprüft; Premiere 2027 mit NVIDIA in HD und 4K gemessen, nicht mit HDR, Hochformat und nicht quadratischen Pixeln). -->
 
 
 <div style="page-break-after: always;"></div>
