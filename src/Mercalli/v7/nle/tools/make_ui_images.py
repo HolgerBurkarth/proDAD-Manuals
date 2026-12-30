@@ -230,7 +230,7 @@ def rt_dialog(s):
           label(x + 2, 220, r["max_border"], 256), card(x, 228, 262, 32), number(x + 186, 233, "15"),
           label(x + 2, 282, r["aware"], 256), card(x, 290, 262, 62), text(x + 14, 310, r["prev"], 11.5, MUTED, width=165), number(x + 186, 295, "6", ""),
           text(x + 14, 339, r["next"], 11.5, MUTED, width=165), number(x + 186, 324, "0", "")]
-    return o + [button(332, 420, 108, s["reset"]), button(456, 420, 108, s["undo"], "off"), button(766, 420, 108, s["close"], "gold")]
+    return o + [button(332, 420, 108, s["reset"]), button(452, 420, 174, s["revert"], "off"), button(766, 420, 108, s["close"], "gold")]
 
 
 def cmos_dialog(s):
@@ -242,7 +242,7 @@ def cmos_dialog(s):
         label(304, 122, s["view"]), card(302, 130, 256, 108), combo(314, 138, 232, s["view_result"]),
         text(314, 179, s["remap"], 11.5, MUTED), combo(314, 185, 232, s["cubic"]), toggle(316, 216, True, s["logo"], True),
         label(304, 262, c["sensor"]), card(302, 270, 256, 46), number(314, 282, "100"), button(404, 281, 142, c["estimate"]),
-        button(180, 340, 108, s["undo"], "off"), button(450, 340, 108, s["close"], "gold")]
+        button(99, 340, 168, s["revert"], "off"), button(450, 340, 108, s["close"], "gold")]
 
 
 def enhanzr_dialog(s):
@@ -258,7 +258,7 @@ def enhanzr_dialog(s):
             + [label(26, 212, p["tiles"]), card(24, 220, 256, 42), combo(38, 229, 228, "6 x 6", active=True)]
             + group(302, 212, p["saturation"], .5, "0 %")
             + [combo(38, 280, 228, s["view_result"]), toggle(40, 314, True, s["logo"], True), toggle(316, 284, False, p["safe"]),
-               button(100, 344, 108, s["reset"]), button(222, 344, 108, s["undo"], "off"), button(450, 344, 108, s["close"], "gold")])
+               button(27, 344, 102, s["reset"]), button(141, 344, 168, s["revert"], "off"), button(450, 344, 108, s["close"], "gold")])
 
 
 def denoisr_dialog(s):
@@ -273,7 +273,7 @@ def denoisr_dialog(s):
         for i, (name, pos, value) in enumerate(rows):
             y = 176 + i * 84
             o += [label(x + 18, y, name, 285), card(x + 16, y + 8, 282, 44), slider(x + 36, y + 30, 160, pos, value)]
-    return o + [button(260, 356, 108, s["undo"], "off"), button(566, 356, 108, s["close"], "gold")]
+    return o + [button(182, 356, 168, s["revert"], "off"), button(566, 356, 108, s["close"], "gold")]
 
 
 def scene(x, y, w, h, key, zoom=1.0, angle=0, dx=0, dy=0, edge="#000"):

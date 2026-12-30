@@ -351,6 +351,8 @@ Für die meisten Clips reicht die kleine Ansicht mit Kamera und Stabilisierung. 
 | **OK** | Einstellungen übernehmen und schließen |
 | **Abbrechen** | Schließen, ohne die Änderungen zu übernehmen |
 
+**Änderungen verwerfen** gibt es in allen Plugins, **Zurücksetzen** nur in Mercalli Pro, Mercalli RT und Picture Enhanzr.
+
 > :bulb: In EDIUS steht **Schließen** statt **OK** und **Abbrechen**, denn dort gelten Änderungen sofort. Manche Schnittprogramme zeigen dieselben Einstellungen direkt in ihren Effekteinstellungen. Die Bezeichnungen sind dort sehr ähnlich, siehe [*F*](#F).
 
 

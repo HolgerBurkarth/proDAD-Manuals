@@ -15,7 +15,7 @@
   "x_axis": "X-Achse - Ausgleichen", "y_axis": "Y-Achse - Ausgleichen", "zoom_comp": "Zoom - Ausgleichen",
   "rotation": "Rotation", "image_size": "Bildgröße",
   "info": ["Format:", "1920x1080p    PAR: 1/1", "", "Bildrate:", "30.0000 f/s    (30/1)", "", "Bereich:", "00:00:00:00 - 00:00:02:00  /00:00:02:00/"],
-  "reset": "Zurücksetzen", "revert": "Änderungen verwerfen", "undo": "Rückgängig", "ok": "OK", "cancel": "Abbrechen", "close": "Schließen", "enlarge": "Vergrößern",
+  "reset": "Zurücksetzen", "revert": "Änderungen verwerfen", "ok": "OK", "cancel": "Abbrechen", "close": "Schließen", "enlarge": "Vergrößern",
   "chart_menu": ["Aus", "-", "Schwenk", "Rollen", "Zoom", "CMOS-Sensor", "X/Y-Achsen", "Dynamische Skalierung", "-", "Zoom-Timeline-Ansicht", "Extra hohe Ansicht"],
   "overlay": ["Videoanalyse erforderlich", "Kameraoptik geändert", "Klicken Sie auf die Schaltfläche „Analysieren“, um fortzufahren."],
   "border_samples": ["Original", "Ohne Rand", "Beste Stabilisierung", "… mit Kantenfarben"],
