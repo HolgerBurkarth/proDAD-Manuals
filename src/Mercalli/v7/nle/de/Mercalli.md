@@ -202,15 +202,15 @@ proDAD GmbH * Gauertstr. 2 * 78194 Immendingen * Deutschland * HRB 1077
 
 | Schnittprogramm | Mercalli Pro berechnet das Bild auf ... |
 |---|---|
-| MAGIX | der **Grafikkarte**, sofern sie DirectX 11.1 beherrscht und MAGIX die Bilder dort bereitstellt |
+| MAGIX | der **Grafikkarte** (DirectX 11, alle Hersteller) bei Projekten mit ganzer Bildrate, zum Beispiel 25, 30, 50 oder 60 Bildern pro Sekunde. Bei 23,976, 29,97 und 59,94 rechnet der Prozessor. |
 | OFX: DaVinci Resolve | der **Grafikkarte** (NVIDIA, über CUDA oder OpenCL). Mit anderen Grafikkarten rechnet der Prozessor. |
 | OFX: VEGAS Pro, Wondershare Filmora | dem Prozessor |
 | Premiere Pro, After Effects | dem Prozessor. Das Schnittprogramm selbst nutzt für seine eigenen Berechnungen weiter die Grafikkarte, zum Beispiel über CUDA. |
 | EDIUS, Corel VideoStudio | dem Prozessor |
 
-Die Bilder bleiben dabei auf der Grafikkarte und müssen nicht erst in den Hauptspeicher kopiert werden. Das Ergebnis sieht auf beiden Wegen gleich aus. Die Videoanalyse läuft immer auf dem Prozessor.
+In MAGIX und DaVinci Resolve bleiben die Bilder dabei auf der Grafikkarte und müssen nicht erst in den Hauptspeicher kopiert werden. Das Ergebnis sieht auf beiden Wegen gleich aus. Die Videoanalyse läuft immer auf dem Prozessor.
 
-**CMOS Fixr Pro** nutzt für seine genauen Methoden in jedem Schnittprogramm die Grafikkarte.
+**CMOS Fixr Pro** nutzt für seine genauen Methoden überall die Grafikkarte, auch in Premiere Pro. **Mercalli RT**, **Picture Enhanzr** und **Denoisr** rechnen auf dem Prozessor.
 
 <!-- TODO: Holger: GPU-Tabelle bestätigen (Stand Quelltext und Konzept GPU, Dezember 2026; Resolve mit CUDA/Studio und 4K noch nicht geprüft). -->
 
@@ -708,7 +708,7 @@ Der Remap-Modus bestimmt, wie genau die Bildpunkte berechnet werden:
 | **Linear** | guter Mittelweg | schneller |
 | **Nächster** | einfachste Berechnung | am schnellsten |
 
-Darunter steht, ob die Grafikkarte (GPU) oder der Prozessor (CPU) rechnet. In welchen Schnittprogrammen die Grafikkarte rechnet, steht unter [Grafikkarte nutzen](#gpu).
+In MAGIX steht darunter, ob die Grafikkarte (GPU) oder der Prozessor (CPU) rechnet. In welchen Schnittprogrammen die Grafikkarte rechnet, steht unter [Grafikkarte nutzen](#gpu).
 
 
 <div style="page-break-after: always;"></div>
