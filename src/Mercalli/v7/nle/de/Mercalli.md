@@ -187,7 +187,7 @@ proDAD GmbH * Gauertstr. 2 * 78194 Immendingen * Deutschland * HRB 1077
 ## *p.5* <a name="new-features"></a> Neu in Mercalli 7
 
 - **Automatische Analyse:** Fehlt einem Clip die Analyse, holt Mercalli Pro sie in Premiere Pro, After Effects, dem Media Encoder und MAGIX selbst nach. Ein Symbol im Infobereich der Taskleiste (Tray) zeigt den Fortschritt und legt fest, wann das geschieht, siehe [*B.3*](#auto-analysis).
-- **Mehr Arbeit auf der Grafikkarte (GPU):** Mercalli Pro berechnet das stabilisierte Bild in MAGIX und in DaVinci Resolve direkt auf der Grafikkarte, siehe [Grafikkarte nutzen](#gpu).
+- **Mehr Arbeit auf der Grafikkarte (GPU):** Mercalli Pro berechnet das stabilisierte Bild in Premiere Pro, DaVinci Resolve und MAGIX direkt auf der Grafikkarte, siehe [Grafikkarte nutzen](#gpu).
 - **Mehr Farbtiefe bei Adobe:** After Effects jetzt auch mit 32 Bit (Float), 16 Bit in After Effects und Premiere Pro verbessert, siehe [Farbtiefe](#color-depth).
 - **Neue Fenster:** dunkle, ruhige Oberfläche. Mercalli Pro ist klar gegliedert in Kamera, Stabilisierung, Ansicht und Feinabstimmung.
 - **Analyse auf einen Blick:** In Mercalli Pro steht neben **Stabilisierung**, ob der Clip analysiert ist. Fehlt eine Analyse, ist die Schaltfläche **Analysieren** golden.
@@ -203,17 +203,16 @@ proDAD GmbH * Gauertstr. 2 * 78194 Immendingen * Deutschland * HRB 1077
 
 | Schnittprogramm | Mercalli Pro berechnet das Bild auf ... |
 |---|---|
+| Premiere Pro, Media Encoder | der **Grafikkarte** (NVIDIA, über CUDA) bei Vorschau, Wiedergabe und Export. Clips mit Halbbildern (interlaced), Clips ohne fertige Analyse und andere Grafikkarten rechnet der Prozessor. |
 | MAGIX | der **Grafikkarte** (DirectX 11, alle Hersteller) bei Projekten mit ganzer Bildrate, zum Beispiel 25, 30, 50 oder 60 Bildern pro Sekunde. Bei 23,976, 29,97 und 59,94 rechnet der Prozessor. |
 | OFX: DaVinci Resolve | der **Grafikkarte** (NVIDIA, über CUDA oder OpenCL). Mit anderen Grafikkarten rechnet der Prozessor. |
-| OFX: VEGAS Pro, Wondershare Filmora | dem Prozessor |
-| Premiere Pro, After Effects | dem Prozessor. Das Schnittprogramm selbst nutzt für seine eigenen Berechnungen weiter die Grafikkarte, zum Beispiel über CUDA. |
-| EDIUS, Corel VideoStudio | dem Prozessor |
+| Alle anderen | dem Prozessor: After Effects, VEGAS Pro, Wondershare Filmora, EDIUS, Corel VideoStudio |
 
-In MAGIX und DaVinci Resolve bleiben die Bilder dabei auf der Grafikkarte und müssen nicht erst in den Hauptspeicher kopiert werden. Das Ergebnis sieht auf beiden Wegen gleich aus. Die Videoanalyse läuft immer auf dem Prozessor.
+Rechnet die Grafikkarte, bleiben die Bilder dort und müssen nicht erst in den Hauptspeicher kopiert werden. Das Ergebnis sieht auf beiden Wegen praktisch gleich aus. Die Videoanalyse läuft immer auf dem Prozessor.
 
 **CMOS Fixr Pro** nutzt für seine genauen Methoden überall die Grafikkarte, auch in Premiere Pro. **Mercalli RT**, **Picture Enhanzr** und **Denoisr** rechnen auf dem Prozessor.
 
-<!-- TODO: Holger: GPU-Tabelle bestätigen (Stand Quelltext und Konzept GPU, Dezember 2026; Resolve mit CUDA/Studio und 4K noch nicht geprüft). -->
+<!-- TODO: Holger: GPU-Tabelle bestätigen (Stand Quelltext 2026-12-30; Resolve mit CUDA/Studio und 4K noch nicht geprüft; Premiere nur mit 2027 und NVIDIA geprüft, nicht mit 4K oder älteren Versionen). -->
 
 
 <div style="page-break-after: always;"></div>
@@ -968,10 +967,11 @@ Produktinfos: [proDAD für Adobe](https://www.prodad.com/Plug-ins-fuer-Adobe-115
 
 | Plugin | After Effects | Premiere Pro |
 |---|---|---|
-| **Mercalli Pro**, **Picture Enhanzr**, **Denoisr** | 8, 16 und 32 Bit (Float) | 8 und 16 Bit |
+| **Mercalli Pro** | 8, 16 und 32 Bit (Float) | 8 und 16 Bit, Float auf der Grafikkarte |
+| **Picture Enhanzr**, **Denoisr** | 8, 16 und 32 Bit (Float) | 8 und 16 Bit |
 | **CMOS Fixr Pro** | 8, 16 und 32 Bit (Float) | 8 Bit |
 
-YUV-Material wie ProRes 422 verarbeiten die Plugins in Premiere Pro mit 8 Bit.
+Rechnet Mercalli Pro in Premiere Pro auf der [Grafikkarte](#gpu), arbeitet es immer mit Float. Sonst verarbeiten die Plugins dort YUV-Material wie ProRes 422 mit 8 Bit.
 
 <!-- TODO: Holger: Farbtiefe bestätigen (Stand Anmeldung der Formate in ObjectAe*.cpp, Dezember 2026). -->
 
