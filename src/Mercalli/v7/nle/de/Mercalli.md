@@ -148,39 +148,38 @@ proDAD GmbH * Gauertstr. 2 * 78194 Immendingen * Deutschland * HRB 1077
 
 ## *p.4* <a name="overview"></a> Das Mercalli-Paket im Überblick
 
-Mercalli macht aus verwackelten Aufnahmen ruhige Videos, direkt in Ihrem Schnittprogramm. Das Paket enthält fünf Plugins, die sich ergänzen.
+**Verwackelt war gestern.** Ob aus der Hand, vom Motorrad oder von der Drohne gefilmt: Mercalli verwandelt unruhige Aufnahmen in Videos, die man gerne ansieht. Fünf Plugins, ein Paket, direkt in Ihrem Schnittprogramm.
 
 ### <a name="highlights"></a> Highlights
 
-**[Mercalli Pro](#A): der Stabilizer**
+**[Mercalli Pro](#A): Bilder wie vom Schwebestativ**
 
-- **Mit wenigen Klicks zum Ergebnis:** Effekt auf den Clip ziehen, analysieren, fertig. Mit [**+** und **−**](#B.2) wählen Sie zwischen mehr Ruhe und mehr Bildausschnitt.
-- **Drei Methoden:** [**Turbo**](#A.1) für die meisten Aufnahmen, **AI** und **AI+3D** mit künstlicher Intelligenz für schwierige Szenen.
-- **Passend zur Kamera:** gleicht [Rolling Shutter](#A.3) aus und berücksichtigt mit fertigen [Kameraprofilen](#A.2) die Fischaugen-Verzerrung von Action-Cams.
-- **Natürliche Bewegung, saubere Ränder:** Gewollte Kamerabewegungen [bleiben auf Wunsch lebendig](#A.4), und der Zoom geht [nur so weit wie nötig](#D.2).
-- **Flexibel beim Schneiden:** Einen analysierten Clip können Sie kürzen und seine Stabilisierung ändern, ohne ihn neu zu analysieren.
+- **Ein Klick, und das Bild wird ruhig:** Effekt auf den Clip ziehen, analysieren, staunen. Mit [**+** und **−**](#B.2) bestimmen Sie, wie ruhig es wird.
+- **Künstliche Intelligenz für schwere Fälle:** [**AI** und **AI+3D**](#A.1) sind für die kniffligen Szenen da. Für alles andere ist **Turbo** schnell zur Stelle.
+- **Kennt Ihre Kamera:** Fertige [Profile](#A.2) zähmen das Fischauge vieler Action-Cams, und den [Rolling-Shutter-Effekt](#A.3) gleicht Mercalli Pro gleich mit aus.
+- **Ruhig, aber lebendig:** Zittern und Stöße gehen, [Ihre Kameraführung bleibt](#A.4). Und vom Bild geht [nur so viel verloren wie nötig](#D.2).
+- **Einmal analysiert, frei geschnitten:** Kürzen Sie den Clip und ändern Sie die Stabilisierung, so oft Sie wollen. Das Ergebnis sehen Sie sofort.
 
-**[Mercalli RT](#E.2): stabilisiert sofort**
+**[Mercalli RT](#E.2): stabil ab dem ersten Bild**
 
-- **Fünf virtuelle Kameras:** von der sportlichen Kamera über das Schwebestativ bis zur fixierten Kamera.
-- **Ränder intelligent füllen:** holt fehlende Bildteile aus den Nachbarbildern, statt stark zu zoomen.
+- **Keine Analyse, keine Wartezeit:** abspielen und das ruhige Bild sofort sehen.
+- **Fünf virtuelle Kameras:** Wählen Sie Ihren Look, von sportlich bis fest wie auf dem Stativ.
+- **Ränder, die kaum auffallen:** Fehlende Bildteile holt Mercalli RT aus den Nachbarbildern.
 
-**[CMOS Fixr Pro](#E.1): repariert CMOS-Fehler**
+**[CMOS Fixr Pro](#E.1): Schluss mit Wackelpudding**
 
-- **Gegen Wabbeln und Vibrationen,** etwa von Motorrad oder Drohne, die eine Stabilisierung allein nicht behebt.
-- **Präzise oder superschnell:** zwei Vorlagen, berechnet auf der Grafikkarte. Zusammen mit Mercalli Pro [besonders wirksam](#workshop-combine).
+- **Rettet scheinbar verlorene Aufnahmen:** Wabbeln, Wellen und Vibrationen verschwinden mit der Kraft Ihrer Grafikkarte.
+- **Das Dreamteam:** Zusammen mit Mercalli Pro meistert es selbst [extreme Aufnahmen](#workshop-combine).
 
-**[Picture Enhanzr](#E.3): verbessert das Bild**
+**[Picture Enhanzr](#E.3): mehr Brillanz auf Knopfdruck**
 
-- **Automatisch passend zu jedem Bild:** helle und dunkle Bereiche werden getrennt verbessert.
-- **Einfach oder genau:** zwei Vorlagen, dazu Regler für Dynamik, Helligkeit und Sättigung.
+- **Holt heraus, was im Bild steckt:** Kontrast und Helligkeit passen sich automatisch jedem Bild an, in hellen wie in dunklen Bereichen.
 
-**[Denoisr](#E.4): verringert Bildrauschen**
+**[Denoisr](#E.4): klare Bilder, auch bei Nacht**
 
-- **Räumlich und zeitlich:** glättet innerhalb eines Bildes und über mehrere Bilder. So bleiben mehr Details erhalten.
-- **Helligkeit und Farbe getrennt:** vier Vorlagen von schwach bis stark, dazu eigene Regler für Körnung und bunte Flecken.
+- **Weniger Rauschen, mehr Details:** Denoisr nutzt mehrere Bilder zugleich und schont so feine Strukturen. Vier Vorlagen führen schnell zum Ziel.
 
-Außer in Denoisr können Sie Original und Ergebnis in jedem Plugin direkt in der Vorschau vergleichen. Welches Plugin in welchem Schnittprogramm läuft, steht in [*p.9*](#plugins).
+**Überzeugen Sie sich selbst:** Vergleichen Sie [Original und Ergebnis](#C.1) direkt nebeneinander. Welches Plugin in welchem Schnittprogramm läuft, steht in [*p.9*](#plugins).
 
 
 <div style="page-break-after: always;"></div>
