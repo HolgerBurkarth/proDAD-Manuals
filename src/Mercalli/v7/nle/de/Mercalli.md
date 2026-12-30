@@ -432,8 +432,6 @@ Action-Cams und starke Weitwinkel verzerren das Bild: Gerade Linien erscheinen g
 
 > 3. **Stabilisieren:** Legen Sie Mercalli Pro auf das entzerrte Video. Die Kameraoptik bleibt auf **Ohne Fischauge**, denn die Verzerrung ist schon entfernt.
 
-> :exclamation: Entzerren Sie immer zuerst und stabilisieren Sie danach, nie umgekehrt.
-
 **Noch mehr mit Mercalli SAL:** Mercalli SAL übernimmt die Profile aus Defishr SAL direkt. Es entzerrt und stabilisiert dann in einem Schritt, und auf Wunsch bleibt der Fischaugen-Look erhalten. Die Plugins können eigene Profile nicht laden.
 
 - Beschreibung und Beispiele: [Defishr SAL auf prodad.com](https://www.prodad.com/Handy-und-Action-Kamera/DEFISHR-SAL-29801,l-de.html)
