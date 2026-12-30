@@ -4,7 +4,7 @@
 <!-- date: 2026-12-30 -->
 
 <!--
-Ignore Spelling: proDAD Immendingen Gauertstr Holger Burkarth lightgray kbd Mercalli Enhanzr Fixr Denoisr Defishr Spherixr Remap Rolling Shutter CMOS Wobble OFX Resolve EDIUS VEGAS MAGIX NLE CUDA OpenCL
+Ignore Spelling: proDAD Immendingen Gauertstr Holger Burkarth lightgray kbd Mercalli Enhanzr Fixr Denoisr Defishr Spherixr Remap Rolling Shutter CMOS Wobble OFX Resolve EDIUS VEGAS MAGIX NLE CUDA OpenCL Wondershare Filmora
 -->
 
 <!--
@@ -205,7 +205,7 @@ Außer in Denoisr können Sie Original und Ergebnis in jedem Plugin direkt in de
 |---|---|
 | MAGIX | der **Grafikkarte**, sofern sie DirectX 11.1 beherrscht und MAGIX die Bilder dort bereitstellt |
 | OFX: DaVinci Resolve | der **Grafikkarte** (NVIDIA, über CUDA oder OpenCL). Mit anderen Grafikkarten rechnet der Prozessor. |
-| OFX: VEGAS Pro | dem Prozessor |
+| OFX: VEGAS Pro, Wondershare Filmora | dem Prozessor |
 | EDIUS | dem Prozessor. Das ältere DirectX 9 ist nicht mehr nötig. |
 | Premiere Pro, After Effects, Corel VideoStudio | dem Prozessor |
 
@@ -312,7 +312,7 @@ Mercalli SAL ist ein eigenes Produkt und nicht in den Plugins enthalten: [Mercal
 
 Alle stehen im Ordner **proDAD** und heißen überall gleich.
 
-| Plugin | Premiere Pro, After Effects | OFX (DaVinci Resolve, VEGAS Pro) | MAGIX | EDIUS | Corel VideoStudio |
+| Plugin | Premiere Pro, After Effects | OFX (DaVinci Resolve, VEGAS Pro, Filmora) | MAGIX | EDIUS | Corel VideoStudio |
 |---|---|---|---|---|---|
 | **Mercalli Pro** | ✓ | ✓ | ✓ | ✓ | ✓ |
 | **CMOS Fixr Pro** | ✓ | ✓ | ✓ | ✓ | – |
@@ -584,7 +584,7 @@ Neu in Mercalli 7: Fehlt einem Clip die Analyse, holt Mercalli Pro sie in einige
 | Adobe Media Encoder | ja | Beim Export | ja |
 | After Effects | ja | Sobald ein Bild in voller Auflösung berechnet wird, spätestens beim Rendern | nein |
 | MAGIX | ja | Beim Export | nein |
-| OFX (DaVinci Resolve, VEGAS Pro) | nein | Klicken Sie vor dem Export auf **Analysieren** | nein |
+| OFX (DaVinci Resolve, VEGAS Pro, Filmora) | nein | Klicken Sie vor dem Export auf **Analysieren** | nein |
 | EDIUS, Corel VideoStudio | nein, ohne Symbol | Klicken Sie vor dem Export auf **Analysieren** | nein |
 
 Mercalli Pro merkt sich jede Analyse auf Ihrem Computer. Braucht derselbe Clip sie noch einmal, etwa nach dem erneuten Anwenden des Effekts, ist sie in wenigen Sekunden wieder da.
@@ -944,7 +944,7 @@ Denoisr verringert Bildrauschen, etwa in Nachtaufnahmen, Innenräumen oder bei h
 Der Ablauf ist überall gleich: Effekt aus dem Ordner **proDAD** auf den Clip ziehen, Einstellungen öffnen, bei Mercalli Pro **Analysieren**. Die folgenden Tabellen zeigen, wo Sie die Einträge finden.
 
 + [*F.1* Adobe Premiere Pro und After Effects](#F.1)
-+ [*F.2* OFX-Plugin (DaVinci Resolve, VEGAS Pro)](#F.2)
++ [*F.2* OFX-Plugin (DaVinci Resolve, VEGAS Pro, Wondershare Filmora)](#F.2)
 + [*F.3* MAGIX Video Pro X und Video deluxe](#F.3)
 + [*F.4* Grass Valley EDIUS](#F.4)
 + [*F.5* Corel VideoStudio](#F.5)
@@ -973,26 +973,34 @@ Verfügbar sind **Mercalli Pro**, **CMOS Fixr Pro**, **Picture Enhanzr** und **D
 
 <div style="page-break-after: always;"></div>
 
-## <a name="F.2"></a> *F.2* OFX-Plugin (DaVinci Resolve, VEGAS Pro)
+## <a name="F.2"></a> *F.2* OFX-Plugin
 
-OFX (OpenFX) ist ein offener Standard für Videoeffekte. Dasselbe OFX-Plugin von Mercalli arbeitet deshalb in verschiedenen Schnittprogrammen, zum Beispiel in DaVinci Resolve und VEGAS Pro.
+OFX (OpenFX) ist ein offener Standard für Videoeffekte. Dasselbe OFX-Plugin von Mercalli arbeitet deshalb in verschiedenen Schnittprogrammen, zum Beispiel in **DaVinci Resolve**, **VEGAS Pro** und **Wondershare Filmora**.
 
 Produktinfos: [proDAD für DaVinci Resolve](https://www.prodad.com/Plug-ins-fuer-DaVinci-Resolve-115161.html), [proDAD für VEGAS Pro](https://www.prodad.com/Plug-ins-fuer-VEGAS-Pro-115162.html)
 
-| Schritt | DaVinci Resolve | VEGAS Pro |
-|---|---|---|
-| Ort | Seite **Edit** › **Effects** › **Open FX** › **Filters** › **proDAD** | **Videoeffekte** › **Drittanbieter** |
-| Einfügen | Auf den Clip ziehen | Auf den Clip ziehen |
-| Einstellen | Clip anklicken › **Inspector** › **Effects** | Das Effektsymbol im Clip anklicken |
+| Schnittprogramm | Ort | Einfügen | Einstellen |
+|---|---|---|---|
+| **DaVinci Resolve** | Seite **Edit** › **Effects** › **Open FX** › **Filters** › **proDAD** | Auf den Clip ziehen | Clip anklicken › **Inspector** › **Effects** |
+| **VEGAS Pro** | **Videoeffekte** › **Drittanbieter** | Auf den Clip ziehen | Das Effektsymbol im Clip anklicken |
+| **Wondershare Filmora** | **Effekte** › **proDAD** | Auf den Clip ziehen | Clip anklicken, die Einstellungen stehen rechts |
+
+<!-- TODO: Filmora: Menüpfade und Umfang im echten Programm prüfen. Bisher nur im Wondershare-Testhost geprüft (Mercalli Pro, CMOS Fixr Pro, Picture Enhanzr); Mercalli RT und Denoisr ohne Nachweis. -->
 
 > :exclamation: Das OFX-Plugin analysiert nicht von selbst. Klicken Sie vor dem Export bei jedem Clip auf **Analysieren**, sonst steht der Hinweis **Videoanalyse erforderlich** im fertigen Video.
 
-**Nur in DaVinci Resolve**
+**Besonderheit in Wondershare Filmora**
+
+- CMOS Fixr Pro arbeitet dort mit einem Versatz von ein bis zwei Bildern zum Ton. Nach einem Sprung in der Zeitleiste erscheint die Korrektur erst nach einigen Bildern; spielen Sie den Clip dazu ab.
+
+**Besonderheiten in DaVinci Resolve**
 
 - Weitere Einstellungen erscheinen, wenn Sie die erweiterten Einstellungen einblenden.
 - Mit einer NVIDIA-Grafikkarte bleiben die Bilder für Mercalli Pro auf der Grafikkarte (siehe [Grafikkarte nutzen](#gpu)).
 - Mercalli Pro analysiert immer den ganzen Quellclip. Sie können den Clip danach beliebig kürzen und wieder verlängern.
 
+
+<div style="page-break-after: always;"></div>
 
 ## <a name="F.3"></a> *F.3* MAGIX Video Pro X und Video deluxe
 
@@ -1004,8 +1012,6 @@ Produktinfos: [proDAD für MAGIX](https://www.prodad.com/Plug-ins-fuer-MAGIX-115
 | Einfügen | Clip markieren, dann den Effekt anklicken |
 | Einstellen | Die wichtigsten Regler stehen in den Effekteinstellungen, **Bearbeiten** öffnet das Fenster des Plugins |
 
-
-<div style="page-break-after: always;"></div>
 
 ## <a name="F.4"></a> *F.4* Grass Valley EDIUS
 
