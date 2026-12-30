@@ -148,27 +148,39 @@ proDAD GmbH * Gauertstr. 2 * 78194 Immendingen * Deutschland * HRB 1077
 
 ## *p.4* <a name="overview"></a> Das Mercalli-Paket im Überblick
 
-Mercalli macht aus verwackelten Aufnahmen ruhige Videos, direkt in Ihrem Schnittprogramm. Das Paket enthält fünf Plugins, die sich ergänzen:
-
-| Aufgabe | Plugin | Das leistet es |
-|---|---|---|
-| **Stabilisieren** | [**Mercalli Pro**](#A) | Analysiert den ganzen Clip und beruhigt Schwenks, Rollen, Kippen und Zoom |
-| **Sofort stabilisieren** | [**Mercalli RT**](#E.2) | Beruhigt das Bild beim Abspielen, ohne Analyse |
-| **CMOS-Fehler beheben** | [**CMOS Fixr Pro**](#E.1) | Entfernt Wabbeln, Wellen und Vibrationen |
-| **Bild verbessern** | [**Picture Enhanzr**](#E.3) | Optimiert Kontrast, Helligkeit und Farbe, passend zu jedem Bild |
-| **Rauschen verringern** | [**Denoisr**](#E.4) | Glättet Bildrauschen in dunklen Aufnahmen |
+Mercalli macht aus verwackelten Aufnahmen ruhige Videos, direkt in Ihrem Schnittprogramm. Das Paket enthält fünf Plugins, die sich ergänzen.
 
 ### <a name="highlights"></a> Highlights
 
+**[Mercalli Pro](#A): der Stabilizer**
+
 - **Mit wenigen Klicks zum Ergebnis:** Effekt auf den Clip ziehen, analysieren, fertig. Mit [**+** und **−**](#B.2) wählen Sie zwischen mehr Ruhe und mehr Bildausschnitt.
 - **Drei Methoden:** [**Turbo**](#A.1) für die meisten Aufnahmen, **AI** und **AI+3D** mit künstlicher Intelligenz für schwierige Szenen.
-- **Natürliche Bewegung:** Gewollte Kamerabewegungen [bleiben auf Wunsch lebendig](#A.4). Für ein Bild wie vom Stativ schalten Sie die Option aus.
-- **Rolling Shutter ausgleichen:** Mercalli Pro korrigiert die [Verzerrungen des CMOS-Sensors](#A.3) gleich mit.
-- **Passend zur Kamera:** Fertige [Profile für Action-Cams und Weitwinkel](#A.2) berücksichtigen die Fischaugen-Verzerrung.
-- **Ränder im Griff:** Mercalli Pro zoomt [nur so weit wie nötig](#D.2) oder füllt sichtbare Ränder auf.
-- **Alles unter Kontrolle:** [Original und Ergebnis](#C.1) nebeneinander vergleichen, die Bewegung im [Diagramm](#C.3) ablesen und bei Bedarf [fein abstimmen](#D).
+- **Passend zur Kamera:** gleicht [Rolling Shutter](#A.3) aus und berücksichtigt mit fertigen [Kameraprofilen](#A.2) die Fischaugen-Verzerrung von Action-Cams.
+- **Natürliche Bewegung, saubere Ränder:** Gewollte Kamerabewegungen [bleiben auf Wunsch lebendig](#A.4), und der Zoom geht [nur so weit wie nötig](#D.2).
 - **Flexibel beim Schneiden:** Einen analysierten Clip können Sie kürzen und seine Stabilisierung ändern, ohne ihn neu zu analysieren.
-- **Für viele Schnittprogramme:** Adobe, OFX (z. B. DaVinci Resolve), MAGIX, EDIUS und Corel. Welches Plugin wo läuft, steht in [*p.9*](#plugins).
+
+**[Mercalli RT](#E.2): stabilisiert sofort**
+
+- **Fünf virtuelle Kameras:** von der sportlichen Kamera über das Schwebestativ bis zur fixierten Kamera.
+- **Ränder intelligent füllen:** holt fehlende Bildteile aus den Nachbarbildern, statt stark zu zoomen.
+
+**[CMOS Fixr Pro](#E.1): repariert CMOS-Fehler**
+
+- **Gegen Wabbeln und Vibrationen,** etwa von Motorrad oder Drohne, die eine Stabilisierung allein nicht behebt.
+- **Präzise oder superschnell:** zwei Vorlagen, berechnet auf der Grafikkarte. Zusammen mit Mercalli Pro [besonders wirksam](#workshop-combine).
+
+**[Picture Enhanzr](#E.3): verbessert das Bild**
+
+- **Automatisch passend zu jedem Bild:** helle und dunkle Bereiche werden getrennt verbessert.
+- **Einfach oder genau:** zwei Vorlagen, dazu Regler für Dynamik, Helligkeit und Sättigung.
+
+**[Denoisr](#E.4): verringert Bildrauschen**
+
+- **Räumlich und zeitlich:** glättet innerhalb eines Bildes und über mehrere Bilder. So bleiben mehr Details erhalten.
+- **Helligkeit und Farbe getrennt:** vier Vorlagen von schwach bis stark, dazu eigene Regler für Körnung und bunte Flecken.
+
+Außer in Denoisr können Sie Original und Ergebnis in jedem Plugin direkt in der Vorschau vergleichen. Welches Plugin in welchem Schnittprogramm läuft, steht in [*p.9*](#plugins).
 
 
 <div style="page-break-after: always;"></div>
@@ -806,7 +818,7 @@ Das gelingt nur, wenn die Kamera beim Filmen an einer Stelle blieb. Für Schwenk
 + [*E.3* Picture Enhanzr](#E.3)
 + [*E.4* Denoisr](#E.4)
 
-**Ansicht**, **Logo** und **Remap-Modus** arbeiten wie in Mercalli Pro, siehe [*C*](#C).
+Soweit vorhanden, arbeiten **Ansicht**, **Logo** und **Remap-Modus** wie in Mercalli Pro, siehe [*C*](#C).
 
 
 ## <a name="E.1"></a> *E.1* CMOS Fixr Pro
