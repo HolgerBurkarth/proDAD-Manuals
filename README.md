@@ -51,6 +51,7 @@ Most products are available as both SAL and plugin; the manual covers both unles
 | Product | Purpose | Version | Manuals |
 |---------|---------|:-------:|---------|
 | **Mercalli** (SAL) | Video stabilization | 6 | [EN](Mercalli%20v6/sal/en/Mercalli-6-en.pdf) · [DE](Mercalli%20v6/sal/de/Mercalli-6-de.pdf) · [FR](Mercalli%20v6/sal/fr/Mercalli-6-fr.pdf) · [JA](Mercalli%20v6/sal/ja/Mercalli-6-ja.pdf) · [+14 more](#mercalli--all-languages) |
+| **Mercalli** (Plugin) | Video stabilization | 7 | [DE](Mercalli%20v7/nle/de/Mercalli.pdf) |
 | **Mercalli** (Plugin) | Video stabilization | 6 | [EN](Mercalli%20v6/nle/en/Mercalli-6-plugins-en.pdf) · [DE](Mercalli%20v6/nle/de/Mercalli-6-plugins-de.pdf) · [JA](Mercalli%20v6/nle/ja/Mercalli-4-plugins-ja.pdf) ¹ |
 | **Denoisr** | Noise reduction | 1 | [EN](Denoisr%20v1/en/proDAD_Denoisr.pdf) · [DE](Denoisr%20v1/de/proDAD_Denoisr.pdf) · [JA](Denoisr%20v1/ja/proDAD_Denoisr.pdf) |
 | **Defishr** | Fisheye / lens distortion correction | 1 | [EN](Defishr%20v1/en/proDAD_Defishr.pdf) · [DE](Defishr%20v1/de/proDAD_Defishr.pdf) |

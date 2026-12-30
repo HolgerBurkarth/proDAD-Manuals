@@ -1,0 +1,20 @@
+# Bildliste Mercalli 7 Plug-ins
+
+Alle Bilder außer `prodad.png` erzeugt `tools/make_ui_images.py` mit den Texten aus `tools/strings/<sprache>.json`.
+
+| Datei | Inhalt | Kapitel |
+|---|---|---|
+| splash.png | Startbild | p |
+| prodad.png | proDAD-Logo | p.2 |
+| mainui.png | Mercalli Pro mit Kennbuchstaben A bis D und G | p.9 |
+| compact.png | Mercalli Pro, kleine Ansicht | p.9 |
+| host-filter.png | Effekt im Schnittprogramm anwenden, allgemein | W.1 |
+| workshop-steps.png | Mercalli Pro mit Schritten 1 bis 4 | W.2 |
+| overlay.png | Hinweis im Videobild | W.3 |
+| ui-a.png, ui-b.png, ui-c.png | Ausschnitte Kamera, Stabilisierung, Ansicht | A, B, C |
+| analysis-required.png | Stabilisierung, Analyse erforderlich | B.1 |
+| compare.png | Vergleich Original und Ergebnis | C.1 |
+| chart-menu.png | Menü der Diagramme | C.3 |
+| tab-movement.png … tab-image.png | Reiter Bewegung, Rand, Perspektive, Bild | D.1–D.4 |
+| border-modes.png | Randmodi im Vergleich | D.2 |
+| mercalli-rt.png, cmos-fixr.png, picture-enhanzr.png | Fenster der weiteren Plugins | E |
