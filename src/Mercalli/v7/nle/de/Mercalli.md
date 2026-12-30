@@ -51,9 +51,9 @@ Mercalli ist eine Sammlung von Plugins, die Videoaufnahmen direkt in Ihrem Schni
 
 Dazu kommen vier Zusatz-Plugins:
 
-- **CMOS Fixr** entfernt Wabbeln und Vibrationen.
+- **CMOS Fixr Pro** entfernt Wabbeln und Vibrationen.
 - **Mercalli RT** stabilisiert in Echtzeit, ohne Analyse.
-- **Picture Enhanzr RT** verbessert Kontrast, Helligkeit und Farbe.
+- **Picture Enhanzr** verbessert Kontrast, Helligkeit und Farbe.
 - **Denoisr** verringert Bildrauschen.
 
 Die Arbeitsweise ist einfach: Effekt auf den Clip ziehen, einstellen, fertig. Nur Mercalli Pro braucht vorher eine Analyse.
@@ -87,9 +87,9 @@ Homepage: [https://www.prodad.com](https://www.prodad.com)
 + [*C* Mercalli Pro: Ansicht](#C)
 + [*D* Mercalli Pro: Feinabstimmung](#D)
 + [*E* Zusatz-Plugins](#E)
-  + [*E.1* CMOS Fixr](#E.1)
+  + [*E.1* CMOS Fixr Pro](#E.1)
   + [*E.2* Mercalli RT](#E.2)
-  + [*E.3* Picture Enhanzr RT](#E.3)
+  + [*E.3* Picture Enhanzr](#E.3)
   + [*E.4* Denoisr](#E.4)
 + [*F* Die Plugins im Schnittprogramm](#F)
 + [*G* Hilfe, Info, Updates](#G)
@@ -159,7 +159,7 @@ proDAD GmbH * Gauertstr. 2 * 78194 Immendingen * Deutschland * HRB 1077
 ## *p.5* <a name="system-requirements"></a> Systemanforderungen
 
 - Windows 10 oder 11, 64 Bit
-- Grafikkarte mit aktuellem Treiber; CMOS Fixr braucht sie für die genauen Methoden
+- Grafikkarte mit aktuellem Treiber; CMOS Fixr Pro braucht sie für die genauen Methoden
 - Eines der unterstützten Schnittprogramme (siehe [*F*](#F))
 
 > :bulb: Ob die Wiedergabe in Echtzeit läuft, hängt von der Auflösung, dem Codec, der Zeitleiste und Ihrem Computer ab.
@@ -226,24 +226,24 @@ Ohne Aktivierung laufen die Plugins als Demoversion. Sie können alles ausprobie
 
 | Plugin | Aufgabe | Analyse nötig? | Kapitel |
 |---|---|---|---|
-| **CMOS Fixr** | Entfernt Wabbeln und Vibrationen eines CMOS-Sensors | nein | [*E.1*](#E.1) |
+| **CMOS Fixr Pro** | Entfernt Wabbeln und Vibrationen eines CMOS-Sensors | nein | [*E.1*](#E.1) |
 | **Mercalli RT** | Stabilisiert in Echtzeit, während Sie weiterarbeiten | nein | [*E.2*](#E.2) |
-| **Picture Enhanzr RT** | Verbessert Kontrast, Helligkeit und Farbe | nein | [*E.3*](#E.3) |
+| **Picture Enhanzr** | Verbessert Kontrast, Helligkeit und Farbe | nein | [*E.3*](#E.3) |
 | **Denoisr** | Verringert Bildrauschen, etwa in dunklen Aufnahmen | nein | [*E.4*](#E.4) |
 
-Für besonders schwierige Aufnahmen kombinieren Sie CMOS Fixr und Mercalli Pro, siehe [*W.4*](#workshop-combine).
+Für besonders schwierige Aufnahmen kombinieren Sie CMOS Fixr Pro und Mercalli Pro, siehe [*W.4*](#workshop-combine).
 
-**So heißen die Plugins im Schnittprogramm**
+**Welches Plugin gibt es in welchem Schnittprogramm?**
 
-Alle stehen im Ordner **proDAD**. Ein Strich bedeutet: für dieses Programm gibt es das Plugin nicht.
+Alle stehen im Ordner **proDAD** und heißen überall gleich.
 
-| | Premiere Pro, After Effects | DaVinci Resolve, VEGAS Pro | MAGIX | EDIUS | Corel VideoStudio |
+| Plugin | Premiere Pro, After Effects | DaVinci Resolve, VEGAS Pro | MAGIX | EDIUS | Corel VideoStudio |
 |---|---|---|---|---|---|
-| **Mercalli Pro** | Mercalli Pro | Mercalli Pro | Mercalli Pro | Mercalli Pro | Mercalli Pro |
-| **CMOS Fixr** | CmosFixr | CMOS Fixr Pro | CMOS Fixr Pro | CMOS Fixr Pro | – |
-| **Mercalli RT** | – | Mercalli RT | Mercalli RT | Mercalli RT | Mercalli RT |
-| **Picture Enhanzr RT** | Picture Enhanzr RT | Picture Enhanzr RT | Picture Enhanzr RT | Picture Enhanzr RT | Picture Enhanzr RT |
-| **Denoisr** | Denoisr v1 | Denoisr v1 | Denoisr v1 | Denoisr | – |
+| **Mercalli Pro** | ✓ | ✓ | ✓ | ✓ | ✓ |
+| **CMOS Fixr Pro** | ✓ | ✓ | ✓ | ✓ | – |
+| **Mercalli RT** | – | ✓ | ✓ | ✓ | ✓ |
+| **Picture Enhanzr** | ✓ | ✓ | ✓ | ✓ | ✓ |
+| **Denoisr** | ✓ | ✓ | ✓ | ✓ | – |
 
 <!-- TODO: Holger: Denoisr liegt im Setup bisher nur für EDIUS bei (setup4/po-*.cpp). Tabelle anpassen, falls er zum Verkaufsstart nicht für alle Programme erscheint. Namen aus dem v7-Quelltext, nicht im Schnittprogramm angesehen. -->
 
@@ -287,7 +287,7 @@ Für die meisten Clips reicht die kleine Ansicht mit Kamera und Stabilisierung. 
 + [*W.1* Schnellstart](#workshop-quick-start)
 + [*W.2* Ruhiger oder weniger Zoom?](#workshop-balance)
 + [*W.3* Action-Cam: die richtige Kameraoptik](#workshop-optics)
-+ [*W.4* CMOS Fixr und Mercalli Pro kombinieren](#workshop-combine)
++ [*W.4* CMOS Fixr Pro und Mercalli Pro kombinieren](#workshop-combine)
 
 
 ## <a name="workshop-quick-start"></a> *W.1* Schnellstart
@@ -345,19 +345,19 @@ Action-Cams filmen mit starkem Weitwinkel. Gerade Linien erscheinen am Rand gebo
 
 <div style="page-break-after: always;"></div>
 
-## <a name="workshop-combine"></a> *W.4* CMOS Fixr und Mercalli Pro kombinieren
+## <a name="workshop-combine"></a> *W.4* CMOS Fixr Pro und Mercalli Pro kombinieren
 
 Bei Vibrationen, etwa an einem Motorrad oder einer Drohne, wabbelt das Bild in sich. Eine Stabilisierung allein behebt das nicht. Entfernen Sie zuerst das Wabbeln, dann stabilisieren Sie.
 
-> 1. Wenden Sie **CMOS Fixr** auf den Clip an und wählen Sie die Vorlage **Präzise** (siehe [*E.1*](#E.1)).
+> 1. Wenden Sie **CMOS Fixr Pro** auf den Clip an und wählen Sie die Vorlage **Präzise** (siehe [*E.1*](#E.1)).
 
 > 2. Wenden Sie danach **Mercalli Pro** auf denselben Clip an.
 
-> 3. Prüfen Sie die Reihenfolge in den Effekteinstellungen: **CMOS Fixr** muss vor **Mercalli Pro** stehen.
+> 3. Prüfen Sie die Reihenfolge in den Effekteinstellungen: **CMOS Fixr Pro** muss vor **Mercalli Pro** stehen.
 
 > 4. Klicken Sie in Mercalli Pro auf **Analysieren**.
 
-> :exclamation: In Adobe Premiere Pro wenden Sie zuerst **CMOS Fixr** auf den Clip an, verschachteln den Clip dann in eine Sequenz und legen **Mercalli Pro** auf diese Sequenz.
+> :exclamation: In Adobe Premiere Pro wenden Sie zuerst **CMOS Fixr Pro** auf den Clip an, verschachteln den Clip dann in eine Sequenz und legen **Mercalli Pro** auf diese Sequenz.
 
 <!-- TODO: Prüfen, ob die Verschachtelung in Premiere mit 7.0 noch nötig ist (Angabe aus der v6-Anleitung). -->
 
@@ -402,7 +402,7 @@ Fast alle heutigen Kameras haben einen CMOS-Sensor. Er liest das Bild Zeile für
 
 Die Option gleicht diesen Fehler aus und ist voreingestellt. Schalten Sie sie nur ab, wenn Ihre Kamera keinen CMOS-Sensor hat.
 
-> :bulb: Gegen starkes Wabbeln und Vibrationen hilft das Plugin [**CMOS Fixr**](#E.1).
+> :bulb: Gegen starkes Wabbeln und Vibrationen hilft das Plugin [**CMOS Fixr Pro**](#E.1).
 
 
 ## <a name="A.4"></a> *A.4* Kamera-Dynamik erhalten
@@ -607,19 +607,19 @@ Zeigt Format, Bildrate und den verwendeten Bereich des Clips. Diese Angaben helf
 
 # <a name="E"></a> *E* Zusatz-Plugins
 
-+ [*E.1* CMOS Fixr](#E.1)
++ [*E.1* CMOS Fixr Pro](#E.1)
 + [*E.2* Mercalli RT](#E.2)
-+ [*E.3* Picture Enhanzr RT](#E.3)
++ [*E.3* Picture Enhanzr](#E.3)
 + [*E.4* Denoisr](#E.4)
 
 **Ansicht**, **Logo** und **Remap-Modus** arbeiten wie in Mercalli Pro, siehe [*C*](#C).
 
 
-## <a name="E.1"></a> *E.1* CMOS Fixr
+## <a name="E.1"></a> *E.1* CMOS Fixr Pro
 
-![](./m/cmos-fixr.png "CMOS Fixr")
+![](./m/cmos-fixr.png "CMOS Fixr Pro")
 
-CMOS Fixr entfernt Wabbeln, Wellen und Vibrationen, die beim zeilenweisen Auslesen eines CMOS-Sensors entstehen. Er stabilisiert nicht; das übernimmt danach Mercalli Pro (siehe [*W.4*](#workshop-combine)).
+CMOS Fixr Pro entfernt Wabbeln, Wellen und Vibrationen, die beim zeilenweisen Auslesen eines CMOS-Sensors entstehen. Das Plugin stabilisiert nicht; das übernimmt danach Mercalli Pro (siehe [*W.4*](#workshop-combine)).
 
 | Einstellung | Wirkung |
 |---|---|
@@ -686,11 +686,11 @@ Mercalli RT stabilisiert während der Wiedergabe, ohne vorherige Analyse.
 
 <div style="page-break-after: always;"></div>
 
-## <a name="E.3"></a> *E.3* Picture Enhanzr RT
+## <a name="E.3"></a> *E.3* Picture Enhanzr
 
-![](./m/picture-enhanzr.png "Picture Enhanzr RT")
+![](./m/picture-enhanzr.png "Picture Enhanzr")
 
-Picture Enhanzr RT verbessert Kontrast und Helligkeit automatisch, passend zum jeweiligen Bild.
+Picture Enhanzr verbessert Kontrast und Helligkeit automatisch, passend zum jeweiligen Bild.
 
 | Einstellung | Wirkung |
 |---|---|
@@ -755,7 +755,7 @@ Produktinfos: [proDAD für Adobe](https://www.prodad.com/Plug-ins-fuer-Adobe-115
 | Einfügen | Auf den Clip ziehen | Auf die Ebene ziehen |
 | Einstellen | Clip anklicken › **Effekteinstellungen** | Ebene anklicken › **Effekteinstellungen** |
 
-Verfügbar sind **Mercalli Pro**, **CmosFixr**, **Picture Enhanzr RT** und **Denoisr v1**. Die Einstellungen stehen direkt in den Effekteinstellungen.
+Verfügbar sind **Mercalli Pro**, **CMOS Fixr Pro**, **Picture Enhanzr** und **Denoisr**. Die Einstellungen stehen direkt in den Effekteinstellungen.
 
 > :exclamation: Stellen Sie in Premiere Pro vor der Analyse im Programmmonitor die Auflösung für Wiedergabe und Pause auf **Voll**. Sonst analysiert Mercalli Pro verkleinerte Bilder und wird ungenauer.
 
@@ -813,7 +813,7 @@ Produktinfos: [proDAD für EDIUS](https://www.prodad.com/Plug-ins-fuer-EDIUS-115
 | Einfügen | Auf den Clip ziehen |
 | Einstellen | Doppelklick auf den Eintrag in der **Informationspalette** |
 
-> :exclamation: CMOS Fixr arbeitet in EDIUS mit einem Versatz von ein bis zwei Bildern zum Ton. Die Korrektur erscheint erst, wenn Sie drei bis vier Bilder in Folge vorwärts gehen oder den Clip abspielen.
+> :exclamation: CMOS Fixr Pro arbeitet in EDIUS mit einem Versatz von ein bis zwei Bildern zum Ton. Die Korrektur erscheint erst, wenn Sie drei bis vier Bilder in Folge vorwärts gehen oder den Clip abspielen.
 
 
 ## <a name="F.6"></a> *F.6* Corel VideoStudio
@@ -824,7 +824,7 @@ Produktinfos: [proDAD für EDIUS](https://www.prodad.com/Plug-ins-fuer-EDIUS-115
 | Einfügen | Auf den Clip ziehen |
 | Einstellen | Doppelklick auf den Clip › **Effekt** › **Filter anpassen** |
 
-Verfügbar sind **Mercalli Pro**, **Mercalli RT** und **Picture Enhanzr RT**.
+Verfügbar sind **Mercalli Pro**, **Mercalli RT** und **Picture Enhanzr**.
 
 <!-- TODO: Holger: Im v7-Quelltext gibt es Corel-Projekte. Erscheint Mercalli 7 auch für Corel VideoStudio? Wenn nicht, Abschnitt und Spalte in p.8 streichen. -->
 
@@ -879,9 +879,9 @@ In allen Fällen hilft ein Klick auf **Analysieren**.
 |---|---|
 | **Gemischte Bildraten werden nicht unterstützt** | Projekt und Clip auf dieselbe Bildrate stellen |
 | **Stereoskopische Videos werden nicht unterstützt** | Ein normales 2D-Video verwenden |
-| **GPU nicht verfügbar** (CMOS Fixr) | Treiber der Grafikkarte aktualisieren oder als Methode **Schnellreparatur** wählen |
-| **Unterschiedliche Bildraten** (CMOS Fixr) | Auf **Schätzen** klicken, damit die Sensor-Geschwindigkeit wieder passt |
-| **Vorschau nicht verfügbar** (CMOS Fixr) | In der Zeitleiste um die angezeigte Zahl von Bildern vorwärts gehen |
+| **GPU nicht verfügbar** (CMOS Fixr Pro) | Treiber der Grafikkarte aktualisieren oder als Methode **Schnellreparatur** wählen |
+| **Unterschiedliche Bildraten** (CMOS Fixr Pro) | Auf **Schätzen** klicken, damit die Sensor-Geschwindigkeit wieder passt |
+| **Vorschau nicht verfügbar** (CMOS Fixr Pro) | In der Zeitleiste um die angezeigte Zahl von Bildern vorwärts gehen |
 
 
 <div style="page-break-after: always;"></div>
@@ -895,7 +895,7 @@ In allen Fällen hilft ein Klick auf **Analysieren**.
 | Das Bild ist zu stark gezoomt | Auf **−** klicken oder die [**Dynamische Skalierung**](#D.2) erhöhen |
 | Am Rand erscheinen schwarze Flächen | Randmodus **Ohne Rand** wählen, siehe [*D.2*](#D.2) |
 | Der Rand flimmert oder wirkt verschmiert | **Mit Kantenfarben auffüllen** ausschalten oder **Ohne Rand** wählen |
-| Das Bild wabbelt nach der Stabilisierung | **Rolling-Shutter-Kompensation** einschalten; hilft das nicht, zuerst [CMOS Fixr](#workshop-combine) anwenden |
+| Das Bild wabbelt nach der Stabilisierung | **Rolling-Shutter-Kompensation** einschalten; hilft das nicht, zuerst [CMOS Fixr Pro](#workshop-combine) anwenden |
 | Mercalli Pro beruhigt eine schwierige Szene nicht genug | Methode **AI** oder **AI+3D** wählen und neu analysieren |
 
 
