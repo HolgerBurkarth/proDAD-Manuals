@@ -137,8 +137,8 @@ def left_column(s, analyzed=True, compact=False):
           card(24, 313 + y, 287, 134),
           button(39, 321 + y, 223, s["analyze_again" if analyzed else "analyze"], "normal" if analyzed else "gold"),
           text(279, 339 + y, "↺", 15, DIM, 400, "middle"),
-          button(39, 354 + y, 57, "+", "off", 29), button(233, 354 + y, 57, "−", "normal" if analyzed else "off", 29),
-          text(165, 376 + y, "100%" if analyzed else "42%", 21, MUTED, 600, "middle"),
+          button(39, 354 + y, 57, "+", "normal" if analyzed else "off", 29), button(233, 354 + y, 57, "−", "normal" if analyzed else "off", 29),
+          text(165, 376 + y, "72%" if analyzed else "42%", 21, MUTED, 600, "middle"),
           text(39, 399 + y, s["steadier"], 11.5, MUTED), text(290, 399 + y, s["less_zoom"], 11.5, MUTED, 400, "end"),
           text(167, 417 + y, s["no_border"], 11.5, MUTED, 400, "middle")]
     if analyzed:
@@ -172,11 +172,11 @@ def tab_panel(s, active):
         return [head, card(654, y + 9, 316, 46), slider(676, y + 32, 208, pos, value, unit, off)]
 
     if active == 0:
-        o += group(94, s["pan"], 1, "100") + group(174, s["roll"], .98, "98", switch=True)
+        o += group(94, s["pan"], .7, "70") + group(174, s["roll"], .7, "70", switch=True)
     elif active == 1:
         o += [label(656, 94, s["border_mode"]), card(654, 101, 316, 86), combo(667, 111, 290, s["no_border"]),
               toggle(669, 153, True, s["fill"], width=260)]
-        o += group(210, s["hide_zoom"], 1, "100") + group(290, s["dyn_scale"], 0, "0")
+        o += group(210, s["hide_zoom"], .7, "70") + group(290, s["dyn_scale"], 0, "0")
     elif active == 2:
         o += group(94, s["x_axis"], .95, "95", switch=False) + group(174, s["y_axis"], .95, "95", switch=False)
         o += group(254, s["zoom_comp"], .5, "50", switch=False)
@@ -279,7 +279,17 @@ def denoisr_dialog(s):
 def scene(x, y, w, h, key, zoom=1.0, angle=0, dx=0, dy=0, edge="#000"):
     """Simple drawn landscape, clipped to a frame; can be zoomed, moved and rotated."""
     cx, cy = x + w / 2, y + h / 2
-    art = (f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="url(#sky{key})"/>'
+    smear = ""
+    if edge == "replicate":  # repeat the outermost pixels: rows to the left and right, columns up and down
+        edge, far = "#000", w
+        for side, ridge, field in [(x - far, .62, .7), (x + w - 1, .46, .72)]:
+            smear += (f'<rect x="{side}" y="{y}" width="{far + 1}" height="{h}" fill="url(#sky{key})"/>'
+                      f'<rect x="{side}" y="{y+h*ridge}" width="{far + 1}" height="{h*(1-ridge)}" fill="#48607a"/>'
+                      f'<rect x="{side}" y="{y+h*field}" width="{far + 1}" height="{h*(1-field)}" fill="#4f7a4a"/>')
+        smear += (f'<rect x="{x-far}" y="{y-h}" width="{w+2*far}" height="{h+1}" fill="#4f86c0"/>'
+                  f'<rect x="{x-far}" y="{y+h-1}" width="{w+2*far}" height="{h}" fill="#4f7a4a"/>'
+                  f'<rect x="{x+w*.44}" y="{y+h-1}" width="{w*.22}" height="{h}" fill="#c9bfa8"/>')
+    art = smear + (f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="url(#sky{key})"/>'
            f'<circle cx="{x+w*.72}" cy="{y+h*.36}" r="{h*.09}" fill="#fff3c4"/>'
            f'<path d="M{x},{y+h*.62} L{x+w*.22},{y+h*.34} L{x+w*.4},{y+h*.56} L{x+w*.58},{y+h*.3} L{x+w*.82},{y+h*.58} '
            f'L{x+w},{y+h*.46} V{y+h} H{x} z" fill="#48607a"/>'
@@ -309,11 +319,15 @@ def chart_menu(s):
 
 def border_samples(s):
     names, o = s["border_samples"], [rect(0, 0, 900, 176, "#fff", 0)]
-    args = [dict(angle=0), dict(zoom=1.25, angle=4), dict(angle=4, dx=8, dy=-6), dict(angle=4, dx=8, dy=-6, edge="#6d8a86")]
+    args = [dict(angle=0), dict(zoom=1.25, angle=4), dict(angle=5, dx=14, dy=-14), dict(angle=5, dx=14, dy=-14, edge="replicate")]
     for i, name in enumerate(names):
         x = 6 + i * 224
         o += [scene(x, 6, 214, 134, f"b{i}", **args[i]), rect(x, 6, 214, 134, "none", 0, "#444", 1),
               text(x + 107, 162, name, 13, "#222", 600, "middle", 214)]
+        if i == 3:  # outline of the real picture
+            o.append(f'<clipPath id="edge"><rect x="{x}" y="6" width="214" height="134"/></clipPath><g clip-path="url(#edge)">'
+                     f'<rect x="{x}" y="6" width="214" height="134" transform="translate(14,-14) rotate(5,{x+107},73)" '
+                     f'fill="none" stroke="#fff" stroke-width="1.5" stroke-dasharray="5 4"/></g>')
     return o, (0, 0, 900, 176)
 
 
@@ -349,6 +363,116 @@ def host(s):
           rect(280, 290, 80, 24, RED, 4), text(320, 307, h["drag"], 13, "#fff", 700, "middle"),
           step(260, 62, 1), step(256, 174, 2), step(540, 137, 3)]
     return o, (0, 0, 1000, 540)
+
+
+def fisheye(s):
+    """House and fence, once bent by a fisheye lens and once straight."""
+    w, h = 390, 250
+
+    def bend(px, py, k):
+        u, v = (px - w / 2) / (w / 2), (py - h / 2) / (w / 2)
+        f = (1 + k) / (1 + k * (u * u + v * v) * 1.6)
+        return w / 2 + u * f * w / 2, h / 2 + v * f * w / 2
+
+    def shape(points, k, x0, fill="none", stroke="none", sw=2):
+        out = []
+        for (ax, ay), (bx, by) in zip(points, points[1:]):
+            for i in range(25):
+                px, py = bend(ax + (bx - ax) * i / 24, ay + (by - ay) * i / 24, k)
+                out.append(f"{px + x0:.1f},{py + 32:.1f}")
+        return f'<polyline points="{" ".join(out)}" fill="{fill}" stroke="{stroke}" stroke-width="{sw}"/>'
+
+    def box(x1, y1, x2, y2):
+        return [(x1, y1), (x2, y1), (x2, y2), (x1, y2), (x1, y1)]
+
+    o = [rect(0, 0, 800, 316, "#fff", 0)]
+    for n, k in enumerate([.42, 0]):
+        x0 = 4 + n * 402
+        o += [f'<clipPath id="fe{n}"><rect x="{x0}" y="32" width="{w}" height="{h}"/></clipPath><g clip-path="url(#fe{n})">',
+              rect(x0, 32, w, h, "#a9c8e6", 0), rect(x0, 206, w, h, "#6f9a63", 0),
+              shape(box(42, 34, 348, 200), k, x0, "#d8c7a4", "#8a7650")]
+        o += [shape([(42, y), (348, y)], k, x0, stroke="#bba679", sw=1.5) for y in (62, 90, 118, 146, 174)]
+        o += [shape(box(a, b, a + 42, b + 40), k, x0, "#54718f", "#fff", 3) for a in (66, 138, 210, 282) for b in (50, 116)]
+        o += [shape([(10, y), (380, y)], k, x0, stroke="#5b4632", sw=6) for y in (208, 228)]
+        o += [shape([(a, 200), (a, 240)], k, x0, stroke="#5b4632", sw=6) for a in range(27, 380, 42)]
+        o += ["</g>", rect(x0, 32, w, h, "none", 0, "#444", 1), text(x0 + w / 2, 21, s["fisheye"][n], 15, "#222", 700, "middle", w)]
+    # the corner of the house shows the difference
+    for n, k in enumerate([.42, 0]):
+        x0 = 4 + n * 402
+        o.append(shape([(42, 34), (348, 34)], k, x0, stroke=RED, sw=4))
+    o += [text(4 + w / 2, 304, s["fisheye"][2], 13, "#444", 400, "middle", w), text(406 + w / 2, 304, s["fisheye"][3], 13, "#444", 400, "middle", w)]
+    return o, (0, 0, 800, 316)
+
+
+def tray_window(s, x, y, state):
+    """Status window of the automatic analysis (360 px wide, as in the plug-in)."""
+    t = s["tray"]
+    title, status, buttons = {"run": (t["running"], t["progress"], ["hide", "cancel"]),
+                              "canceled": (t["canceled"], t["export_ends"], ["close"])}[state]
+    h = 244 if state == "run" else 268
+    o = [rect(x, y, 360, h, "#0e0e10", 8, "#f2b600", 1.5), wordmark(x + 12, y + 32, "MERCALLI", 19, 2),
+         text(x + 12, y + 58, title, 13.5, "#f3f3f3", 700, width=336), text(x + 12, y + 77, status, 12, "#b4b4bc", width=336)]
+    ty = y + 90
+    if state == "run":
+        o += [rect(x + 12, ty, 336, 4, "#34343b", 0), rect(x + 12, ty, 239, 4, "#f2b600", 0)]
+    else:
+        ty += 16
+        o.append(text(x + 12, ty, t["question"], 12, "#f3f3f3", width=336))
+    ty += 12
+    for i, (on, name) in enumerate([(True, t["auto"]), (False, t["only_export"])]):
+        sx, sy = x + 12 + i * 20, ty + 8 + i * 30
+        o += [rect(sx, sy, 28, 14, "#f2b600" if on else "#0e0e10", 7, "#f2b600" if on else "#b4b4bc", 1),
+              f'<circle cx="{sx + (21 if on else 7)}" cy="{sy + 7}" r="4" fill="{"#0e0e10" if on else "#b4b4bc"}"/>',
+              text(sx + 36, sy + 11.5, name, 12, "#f3f3f3", width=270)]
+    ty += 76
+    words, line = t["always"].split(" "), ""
+    if len(words) == 1:  # no spaces (Japanese, Chinese)
+        words = [t["always"][:26], t["always"][26:]]
+    for word in words:
+        if text_width(f"{line} {word}", 12) > 380:
+            o.append(text(x + 12, ty, line, 12, "#b4b4bc", width=336))
+            ty, line = ty + 16, ""
+        line = f"{line} {word}".strip()
+    o.append(text(x + 12, ty, line, 12, "#b4b4bc", width=336))
+    bx = x + 348
+    for key in reversed(buttons):
+        w = max(80, text_width(t[key], 12) + 24)
+        bx -= w
+        c = "#ff6b6b" if key == "cancel" else "#8a8a93"
+        o += [rect(bx, y + h - 40, w, 28, "none", 0, c, 1), text(bx + w / 2, y + h - 21.5, t[key], 12, "#ff6b6b" if key == "cancel" else "#f3f3f3", 400, "middle", w - 10)]
+        bx -= 8
+    return o
+
+
+def tray_icon(x, y, size=20):
+    """Symbol "M" of the notification area."""
+    k = size / 16
+    m = "M3,12 V3 Q3,1.6 4.4,1.6 H11.6 Q13,1.6 13,3 V12 H11 V3.4 H9 V12 H7 V3.4 H5 V12 z"
+    return rect(x, y, size, size, "#111", 2) + f'<g transform="translate({x},{y}) scale({k})"><path d="{m}" fill="#fbbe00"/><rect x="3" y="13" width="10" height="1.2" fill="#d9dadb"/></g>'
+
+
+def taskbar(y, w):
+    return [rect(0, y, w, 42, "#dfe7f0", 0), f'<path d="M{w-172},{y+24} l5,-5 l5,5" stroke="#333" fill="none" stroke-width="1.5"/>',
+            tray_icon(w - 148, y + 11), rect(w - 114, y + 15, 14, 11, "none", 1, "#333", 1.4), rect(w - 100, y + 18, 2, 5, "#333", 0),
+            text(w - 14, y + 18, "10:15", 11, "#222", 400, "end"), text(w - 14, y + 33, "15.01.2027", 11, "#222", 400, "end")]
+
+
+def tray_progress(s):
+    o = [rect(0, 0, 620, 330, "#24272d", 0), rect(0, 0, 212, 288, "#1a1c21", 0), rect(20, 24, 172, 97, "#000", 0), scene(20, 24, 172, 97, "t", zoom=1.1)]
+    for i, c in enumerate(["#3d6fa8", "#3d6fa8", "#4c7d57"]):
+        o.append(rect(20, 160 + i * 36, [150, 172, 120][i], 26, c, 3))
+    o += taskbar(288, 620) + tray_window(s, 248, 34, "run")
+    o += [step(232, 82, 1), step(232, 158, 2), step(232, 252, 3), rect(467, 294, 30, 30, "none", 5, RED, 3), step(418, 309, 4)]
+    return o, (0, 0, 620, 330)
+
+
+def tray_menu(s):
+    t, w = s["tray"], 460
+    o = [rect(0, 0, w, 190, "#24272d", 0)] + taskbar(148, w)
+    o += [rect(120, 12, 260, 126, "#202020", 6, "#4a4a4a"), text(152, 38, t["show"], 12.5, INK, 700, width=218), rect(130, 50, 240, 1, "#444", 0),
+          text(130, 76, "✓", 13, GOLD, 700), text(152, 76, t["auto"], 12.5, INK, width=218), text(172, 106, t["only_export"], 12.5, INK, width=198),
+          f'<path d="M322,150 L322,141" stroke="{RED}" stroke-width="3"/>', rect(307, 154, 30, 30, "none", 5, RED, 3)]
+    return o, (0, 0, w, 190)
 
 
 def svg(parts, box):
@@ -388,6 +512,10 @@ def main():
     images["overlay"] = overlay(s)
     images["compare"] = compare(s)
     images["host-filter"] = host(s)
+    images["fisheye"] = fisheye(s)
+    images["tray-progress"] = tray_progress(s)
+    images["tray-menu"] = tray_menu(s)
+    images["tray-canceled"] = tray_window(s, 4, 4, "canceled"), (0, 0, 368, 276)
     images["splash"] = [scene(0, 0, 1200, 460, "s"), rect(0, 280, 1200, 180, "#000b", 0), logo(44, 310, 180), wordmark(250, 378, "MERCALLI 7", 62, 5),
                         text(252, 420, s["splash_sub"], 23, "#fff", 600, width=900)], (0, 0, 1200, 460)
 

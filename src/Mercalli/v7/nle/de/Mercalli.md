@@ -52,11 +52,11 @@ Mercalli ist eine Sammlung von Plugins, die Videoaufnahmen direkt in Ihrem Schni
 Dazu kommen vier Zusatz-Plugins:
 
 - **CMOS Fixr Pro** entfernt Wabbeln und Vibrationen.
-- **Mercalli RT** stabilisiert in Echtzeit, ohne Analyse.
+- **Mercalli RT** stabilisiert sofort, ohne Analyse.
 - **Picture Enhanzr** verbessert Kontrast, Helligkeit und Farbe.
 - **Denoisr** verringert Bildrauschen.
 
-Die Arbeitsweise ist einfach: Effekt auf den Clip ziehen, einstellen, fertig. Nur Mercalli Pro braucht vorher eine Analyse.
+Die Arbeitsweise ist einfach: Effekt auf den Clip ziehen, einstellen, fertig. Nur Mercalli Pro braucht eine Analyse, und in vielen Schnittprogrammen startet es sie von selbst (siehe [*B.3*](#auto-analysis)).
 
 Homepage: [https://www.prodad.com](https://www.prodad.com)
 
@@ -84,8 +84,10 @@ Homepage: [https://www.prodad.com](https://www.prodad.com)
 + [*W* Workshops](#workshops)
 + [*A* Mercalli Pro: Kamera](#A)
 + [*B* Mercalli Pro: Stabilisierung](#B)
+  + [*B.3* Automatische Analyse](#auto-analysis)
 + [*C* Mercalli Pro: Ansicht](#C)
 + [*D* Mercalli Pro: Feinabstimmung](#D)
+  + [*D.6* Extreme Werte vermeiden](#extreme-values)
 + [*E* Zusatz-Plugins](#E)
   + [*E.1* CMOS Fixr Pro](#E.1)
   + [*E.2* Mercalli RT](#E.2)
@@ -145,16 +147,36 @@ proDAD GmbH * Gauertstr. 2 * 78194 Immendingen * Deutschland * HRB 1077
 
 ## *p.4* <a name="new-features"></a> Neu in Mercalli 7
 
+- **Automatische Analyse:** Fehlt einem Clip die Analyse, holt Mercalli Pro sie in Premiere Pro, After Effects, dem Media Encoder und MAGIX selbst nach. Ein Symbol im Infobereich der Taskleiste (Tray) zeigt den Fortschritt und legt fest, wann das geschieht, siehe [*B.3*](#auto-analysis).
+- **Mehr Arbeit auf der Grafikkarte (GPU):** Mercalli Pro berechnet das stabilisierte Bild in MAGIX und in DaVinci Resolve direkt auf der Grafikkarte, siehe [Grafikkarte nutzen](#gpu).
 - **Neue Fenster:** dunkle, ruhige Oberfläche für alle Plugins. Mercalli Pro ist klar gegliedert in Kamera, Stabilisierung, Ansicht und Feinabstimmung.
 - **Analyse auf einen Blick:** In Mercalli Pro steht neben **Stabilisierung**, ob der Clip analysiert ist. Fehlt eine Analyse, ist die Schaltfläche **Analysieren** golden.
 - **Aktueller Zoom sichtbar:** Unter dem Stabilisierungswert lesen Sie ab, wie stark Mercalli Pro in das Bild zoomt.
 - **Verständlichere Bedienung:** **+** und **−** ändern nur noch die Stärke der Stabilisierung und nie den Randmodus. Tooltips erklären die Bedienelemente.
 - **Kameraoptik zuverlässiger:** Nach einem Wechsel der Kameraoptik verlangt Mercalli Pro eine neue Analyse. Stellen Sie die alte Optik wieder ein, gilt die alte Analyse sofort wieder.
-- **Direkter Weg in DaVinci Resolve:** Mercalli Pro verarbeitet die Bilder direkt auf der Grafikkarte (CUDA oder OpenCL).
 - **Anleitung als PDF:** Sie öffnet sich über **?** im Fenster des Plugins.
 
 <!-- TODO: Holger: Liste prüfen und ergänzen (Stand aus den Änderungen vom Dezember 2026). -->
 
+
+### <a name="gpu"></a> Grafikkarte nutzen
+
+| Schnittprogramm | Mercalli Pro berechnet das Bild auf ... |
+|---|---|
+| MAGIX | der **Grafikkarte**, sofern sie DirectX 11.1 beherrscht und MAGIX die Bilder dort bereitstellt |
+| OFX: DaVinci Resolve | der **Grafikkarte** (NVIDIA, über CUDA oder OpenCL). Mit anderen Grafikkarten rechnet der Prozessor. |
+| OFX: VEGAS Pro | dem Prozessor |
+| EDIUS | dem Prozessor. Das ältere DirectX 9 ist nicht mehr nötig. |
+| Premiere Pro, After Effects, Corel VideoStudio | dem Prozessor |
+
+Die Bilder bleiben dabei auf der Grafikkarte und müssen nicht erst in den Hauptspeicher kopiert werden. Das Ergebnis sieht auf beiden Wegen gleich aus. Die Videoanalyse läuft immer auf dem Prozessor.
+
+**CMOS Fixr Pro** nutzt für seine genauen Methoden in jedem Schnittprogramm die Grafikkarte.
+
+<!-- TODO: Holger: GPU-Tabelle bestätigen (Stand Quelltext und Konzept GPU, Dezember 2026; Resolve mit CUDA/Studio und 4K noch nicht geprüft). -->
+
+
+<div style="page-break-after: always;"></div>
 
 ## *p.5* <a name="system-requirements"></a> Systemanforderungen
 
@@ -226,18 +248,31 @@ Ohne Aktivierung laufen die Plugins als Demoversion. Sie können alles ausprobie
 
 | Plugin | Aufgabe | Analyse nötig? | Kapitel |
 |---|---|---|---|
-| **CMOS Fixr Pro** | Entfernt Wabbeln und Vibrationen eines CMOS-Sensors | nein | [*E.1*](#E.1) |
-| **Mercalli RT** | Stabilisiert in Echtzeit, während Sie weiterarbeiten | nein | [*E.2*](#E.2) |
+| **CMOS Fixr Pro** | Entfernt Wabbeln und Vibrationen eines CMOS-Sensors | nein, aber empfohlen | [*E.1*](#E.1) |
+| **Mercalli RT** | Stabilisiert sofort, während Sie weiterarbeiten | nein | [*E.2*](#E.2) |
 | **Picture Enhanzr** | Verbessert Kontrast, Helligkeit und Farbe | nein | [*E.3*](#E.3) |
 | **Denoisr** | Verringert Bildrauschen, etwa in dunklen Aufnahmen | nein | [*E.4*](#E.4) |
 
-Für besonders schwierige Aufnahmen kombinieren Sie CMOS Fixr Pro und Mercalli Pro, siehe [*W.4*](#workshop-combine).
+**CMOS Fixr Pro** arbeitet auch ohne Analyse, mit ihr aber zuverlässiger. Klicken Sie dazu auf **Schätzen** (siehe [*E.1*](#E.1)). Für besonders schwierige Aufnahmen kombinieren Sie CMOS Fixr Pro und Mercalli Pro, siehe [*W.4*](#workshop-combine).
+
+### <a name="pro-rt-sal"></a> Mercalli RT, Mercalli Pro oder Mercalli SAL?
+
+| | So arbeitet es | Wann nehmen? |
+|---|---|---|
+| **Mercalli RT** | Stabilisiert sofort beim Abspielen, ohne Analyse. Es kennt nur die Bilder rund um die aktuelle Stelle. | Wenn es schnell gehen soll und die Aufnahme nur leicht wackelt |
+| **Mercalli Pro** | Analysiert erst den ganzen Clip und kennt damit die gesamte Bewegung. Das macht es viel zuverlässiger und genauer. | Immer, wenn das Ergebnis von Mercalli RT nicht ausreicht |
+| **Mercalli SAL** | Eigenständiges Programm nur für die Stabilisierung, mit weiteren Funktionen, z. B. eigenen Kameraprofilen und einer intensiven CMOS-Korrektur | Wenn auch Mercalli Pro nicht ausreicht |
+
+Mercalli SAL ist ein eigenes Produkt und nicht in den Plugins enthalten: [Mercalli SAL auf prodad.com](https://www.prodad.com/Video-Stabilisierung-fuer-Profis/Mercalli-SAL-97864,l-de.html)
+
+
+<div style="page-break-after: always;"></div>
 
 **Welches Plugin gibt es in welchem Schnittprogramm?**
 
 Alle stehen im Ordner **proDAD** und heißen überall gleich.
 
-| Plugin | Premiere Pro, After Effects | DaVinci Resolve, VEGAS Pro | MAGIX | EDIUS | Corel VideoStudio |
+| Plugin | Premiere Pro, After Effects | OFX (DaVinci Resolve, VEGAS Pro) | MAGIX | EDIUS | Corel VideoStudio |
 |---|---|---|---|---|---|
 | **Mercalli Pro** | ✓ | ✓ | ✓ | ✓ | ✓ |
 | **CMOS Fixr Pro** | ✓ | ✓ | ✓ | ✓ | – |
@@ -300,9 +335,11 @@ So beruhigen Sie einen verwackelten Clip. Wo Sie den Effekt in Ihrem Schnittprog
 
 > 2. Ziehen Sie **Mercalli Pro** auf den Clip. Im Videobild erscheint der Hinweis **Videoanalyse erforderlich**.
 
-> 3. Klicken Sie in den Effekteinstellungen auf **Analysieren**. Danach ist der Clip stabilisiert.
+> 3. Klicken Sie in den Effekteinstellungen auf **Analysieren**. Danach ist der Clip stabilisiert. In einigen Schnittprogrammen geht das auch [von selbst](#auto-analysis).
 
 > 4. Spielen Sie den Clip ab. Gefällt Ihnen das Ergebnis, sind Sie fertig.
+
+> :exclamation: Action-Cam? Stellen Sie vor der Analyse die Kameraoptik ein, siehe [*W.3*](#workshop-optics).
 
 > :bulb: Schneiden Sie den Clip vor der Analyse auf die gewünschte Länge. Kürzen können Sie ihn auch danach. Verlängern Sie ihn über den analysierten Bereich hinaus, ist eine neue Analyse nötig.
 
@@ -330,17 +367,39 @@ Mercalli Pro verschiebt und dreht jedes Bild, um die Bewegung auszugleichen. Dam
 
 ## <a name="workshop-optics"></a> *W.3* Action-Cam: die richtige Kameraoptik
 
-Action-Cams filmen mit starkem Weitwinkel. Gerade Linien erscheinen am Rand gebogen (Fischauge). Kennt Mercalli Pro die Optik, rechnet es genauer.
+Action-Cams und starke Weitwinkel verzerren das Bild: Gerade Linien erscheinen gebogen, am Rand stärker als in der Mitte. Das nennt man Fischauge.
+
+![](./m/fisheye.png "Links mit, rechts ohne Fischaugen-Verzerrung")
+
+> :exclamation: Stellen Sie bei Aufnahmen mit Fischauge unbedingt die Kameraoptik in Mercalli Pro ein. Sonst stört die Verzerrung die Stabilisierung: Beim Verschieben und Drehen biegt sich das Bild sichtbar mit, und das Ergebnis wird deutlich schlechter.
 
 > 1. Klicken Sie unter **Verwendete Kameraoptik** auf die Schaltfläche **Ohne Fischauge**.
 
 > 2. Wählen Sie Ihre Kamera und den Bildwinkel, mit dem Sie gefilmt haben, z. B. „narrow“ für einen schmalen Bildwinkel.
 
-> 3. Im Videobild erscheint **Videoanalyse erforderlich** mit dem Grund **Kameraoptik geändert**. Klicken Sie auf **Analysieren**.
+> 3. Klicken Sie auf **Analysieren**. War der Clip schon analysiert, erscheint im Videobild der Hinweis **Videoanalyse erforderlich** mit dem Grund **Kameraoptik geändert**.
+
+<div style="page-break-after: always;"></div>
 
 ![](./m/overlay.png "Hinweis im Videobild")
 
-> :bulb: Steht Ihre Kamera nicht in der Liste, bleiben Sie bei **Ohne Fischauge**.
+### <a name="defishr"></a> Kamera nicht in der Liste? Defishr SAL hilft
+
+**Defishr SAL** ist ein eigenes Programm von proDAD, das Fischaugen-Verzerrungen aus Videos und Fotos entfernt. Damit erreichen Sie auch mit Kameras, die Mercalli Pro nicht kennt, ein sauberes Ergebnis:
+
+> 1. **Objektiv vermessen:** Filmen Sie mit Ihrer Kamera einige Sekunden das Schachbrettmuster auf dem Monitor. Defishr SAL analysiert die Aufnahme und speichert ein Profil, das genau zu Ihrem Objektiv passt.
+
+> 2. **Video entzerren:** Entfernen Sie mit diesem Profil in Defishr SAL das Fischauge und speichern Sie das Video.
+
+> 3. **Stabilisieren:** Legen Sie Mercalli Pro auf das entzerrte Video. Die Kameraoptik bleibt auf **Ohne Fischauge**, denn die Verzerrung ist schon entfernt.
+
+> :exclamation: Entzerren Sie immer zuerst und stabilisieren Sie danach, nie umgekehrt.
+
+**Noch mehr mit Mercalli SAL:** Mercalli SAL übernimmt die Profile aus Defishr SAL direkt. Es entzerrt und stabilisiert dann in einem Schritt, und auf Wunsch bleibt der Fischaugen-Look erhalten. Die Plugins können eigene Profile nicht laden.
+
+- Beschreibung und Beispiele: [Defishr SAL auf prodad.com](https://www.prodad.com/Handy-und-Action-Kamera/DEFISHR-SAL-29801,l-de.html)
+- Zusammenspiel mit Mercalli SAL, mit Videoanleitung: [Mercalli SAL, Abschnitt Anleitungen](https://www.prodad.com/Video-Stabilisierung-fuer-Profis/Mercalli-SAL-97864,l-de.html#anleitungen)
+- YouTube: [Kameraprofile mit Defishr erstellen](https://www.youtube.com/watch?v=x_OHg9Ua3jU) (Tutorial zu Mercalli V6)
 
 
 <div style="page-break-after: always;"></div>
@@ -387,9 +446,18 @@ Hier legen Sie fest, wie Mercalli Pro die Bewegung der Kamera berechnet.
 > :exclamation: Nach einem Wechsel der Methode ist eine neue Analyse nötig.
 
 
+<div style="page-break-after: always;"></div>
+
+
 ## <a name="A.2"></a> *A.2* Verwendete Kameraoptik
 
-Voreingestellt ist **Ohne Fischauge**. Haben Sie mit einer Action-Cam oder einem starken Weitwinkel gefilmt, wählen Sie hier Kamera und Bildwinkel (siehe [*W.3*](#workshop-optics)).
+Voreingestellt ist **Ohne Fischauge**. Das passt für die meisten Kameras.
+
+> :exclamation: Biegen sich gerade Linien im Bild, etwa Hauswände oder der Horizont, hat die Aufnahme eine Fischaugen-Verzerrung. Wählen Sie dann hier unbedingt Kamera und Bildwinkel, sonst wird die Stabilisierung deutlich schlechter.
+
+![](./m/fisheye.png "Links mit, rechts ohne Fischaugen-Verzerrung")
+
+Wie Sie vorgehen und was hilft, wenn Ihre Kamera fehlt, steht in [*W.3*](#workshop-optics).
 
 Nach einem Wechsel analysieren Sie den Clip neu. Stellen Sie die vorige Optik wieder ein, gilt die alte Analyse sofort wieder.
 
@@ -407,7 +475,7 @@ Die Option gleicht diesen Fehler aus und ist voreingestellt. Schalten Sie sie nu
 
 ## <a name="A.4"></a> *A.4* Kamera-Dynamik erhalten
 
-Eingeschaltet bleiben gewollte Kamerabewegungen lebendig, etwa beim Mitgehen oder in Sportaufnahmen. Soll eine Aufnahme aus der Hand wie vom Stativ wirken, schalten Sie die Option aus.
+Eingeschaltet bleiben gewollte Kamerabewegungen lebendig, etwa beim Mitgehen oder in Sportaufnahmen. Soll eine Aufnahme aus der Hand wie vom Stativ wirken, schalten Sie die Option aus (siehe auch [*D.6*](#extreme-values)).
 
 
 <div style="page-break-after: always;"></div>
@@ -418,6 +486,7 @@ Eingeschaltet bleiben gewollte Kamerabewegungen lebendig, etwa beim Mitgehen ode
 
 + [*B.1* Analysieren](#B.1)
 + [*B.2* Stabiler oder weniger Zoom](#B.2)
++ [*B.3* Automatische Analyse](#auto-analysis)
 
 
 ## <a name="B.1"></a> *B.1* Analysieren
@@ -426,7 +495,7 @@ Eingeschaltet bleiben gewollte Kamerabewegungen lebendig, etwa beim Mitgehen ode
 
 Mercalli Pro untersucht den Clip einmal Bild für Bild. Oben rechts im Bereich steht der Zustand:
 
-- **Analyse ist erforderlich:** Die Schaltfläche **Analysieren** ist golden. Klicken Sie darauf.
+- **Analyse ist erforderlich:** Die Schaltfläche **Analysieren** ist golden. Klicken Sie darauf. In einigen Schnittprogrammen analysiert Mercalli Pro auch von selbst, siehe [*B.3*](#auto-analysis).
 - **Analysiert:** Der Clip ist stabilisiert. Mit **Neu analysieren** wiederholen Sie die Analyse.
 
 Eine neue Analyse ist nötig, wenn Sie den Clip austauschen, ihn verlängern, die Bildrate des Projekts ändern oder Methode und Kameraoptik wechseln. Der Grund steht als Hinweis im Videobild (siehe [*X.1*](#messages)). Alle anderen Einstellungen wirken sofort.
@@ -435,36 +504,104 @@ Eine neue Analyse ist nötig, wenn Sie den Clip austauschen, ihn verlängern, di
 
 <div style="page-break-after: always;"></div>
 
-### <a name="auto-analysis"></a> Automatische Analyse
-
-Fehlt eine Analyse, holt Mercalli Pro sie in einigen Schnittprogrammen selbst nach:
-
-| Schnittprogramm | Verhalten |
-|---|---|
-| Premiere Pro, Media Encoder, After Effects | Analysiert selbst, sobald ein Bild in voller Auflösung berechnet wird, spätestens beim Export |
-| MAGIX | Analysiert beim Export |
-| DaVinci Resolve, VEGAS Pro, EDIUS, Corel VideoStudio | Analysiert nur, wenn Sie auf **Analysieren** klicken. Tun Sie das vor dem Export. |
-
-Während der automatischen Analyse zeigt ein kleines Fenster unten rechts auf dem Bildschirm den Fortschritt. Mit **Ausblenden** läuft sie im Hintergrund weiter, ein **M** im Infobereich der Taskleiste holt das Fenster zurück. **Abbrechen** beendet die Analyse. In Premiere Pro und im Media Encoder endet damit auch der Export mit einer Fehlermeldung.
-
-Zwei Schalter im selben Fenster legen fest, wann Mercalli Pro von sich aus arbeitet:
-
-- **Automatisch analysieren:** Ausgeschaltet analysiert Mercalli Pro nur, wenn Sie auf **Analysieren** klicken.
-- **Nur beim Export:** Analysiert nur beim Export über den Adobe Media Encoder. Der Schalter ist nur in Premiere Pro und im Media Encoder wählbar.
-
-> :bulb: Mercalli Pro merkt sich jede Analyse auf Ihrem Computer. Braucht derselbe Clip sie noch einmal, ist sie in wenigen Sekunden wieder da.
-
-
 ## <a name="B.2"></a> *B.2* Stabiler oder weniger Zoom
 
-| Element | Wirkung |
+Mit **+** und **−** stellen Sie die Stabilisierung ein, ohne einzelne Regler anzufassen. Jeder Klick ändert drei Einstellungen gemeinsam um einen kleinen Schritt: **Kameraschwenk glätten**, **Rollen - Ausgleichen** ([*D.1*](#D.1)) und **Zoom gegen Ränder** ([*D.2*](#D.2)). Sie sehen die Wirkung sofort, eine neue Analyse ist nicht nötig.
+
+| Schaltfläche | Was passiert? | Wann klicken? |
+|---|---|---|
+| **+** (**stabiler**) | Die Bewegung wird stärker geglättet. Mercalli Pro darf dafür weiter in das Bild zoomen; am Rand geht mehr verloren. | Das Video wackelt noch |
+| **−** (**weniger Zoom**) | Mercalli Pro zoomt weniger und zeigt mehr vom Originalbild. Die Bewegung wird dafür schwächer geglättet. | Es fehlt zu viel vom Bild, oder das Video wirkt zu starr |
+
+So finden Sie die richtige Einstellung:
+
+> 1. Spielen Sie eine besonders unruhige Stelle des Clips ab.
+
+> 2. Klicken Sie ein- oder zweimal auf **+** oder **−** und spielen Sie die Stelle noch einmal ab.
+
+> 3. Hören Sie auf, sobald das Bild ruhig genug ist. Mehr Stabilisierung kostet nur Bildausschnitt.
+
+- **Prozentwert** zwischen den Schaltflächen: die Stärke der Stabilisierung, zusammengefasst aus den drei Einstellungen.
+- **Ende erreicht:** Die Schaltfläche ist dann gesperrt. **+** geht absichtlich nicht bis zu den extremen Werten der Regler, siehe [*D.6*](#extreme-values).
+- **Randmodus:** **+** und **−** ändern ihn nie. Unter dem Prozentwert steht **Ohne Rand** oder **Ränder können sichtbar sein** (siehe [*D.2*](#D.2)).
+- **Aktueller Zoom:** der stärkste Zoom im Clip. Schwankt der Zoom, stehen in Klammern der kleinste und der größte Wert.
+- **Pfeil neben Neu analysieren:** setzt die Einstellungen der Stabilisierung auf den Stand der letzten Analyse zurück.
+
+
+<div style="page-break-after: always;"></div>
+
+## <a name="auto-analysis"></a> *B.3* Automatische Analyse
+
+Neu in Mercalli 7: Fehlt einem Clip die Analyse, holt Mercalli Pro sie in einigen Schnittprogrammen selbst nach. Während Sie mit Mercalli Pro arbeiten, steht dort ein **M** im Infobereich der Taskleiste (Tray), rechts unten neben der Uhr.
+
+> :bulb: Windows versteckt neue Symbole oft. Klicken Sie dann auf den kleinen Pfeil **Ausgeblendete Symbole anzeigen**.
+
+**So verhält sich Ihr Schnittprogramm**
+
+| Schnittprogramm | Analysiert von selbst? | Wann? | **Nur beim Export** wählbar? |
+|---|---|---|---|
+| Premiere Pro | ja | Sobald ein Bild in voller Auflösung berechnet wird, spätestens beim Export | ja, gilt für den Export über den Media Encoder |
+| Adobe Media Encoder | ja | Beim Export | ja |
+| After Effects | ja | Sobald ein Bild in voller Auflösung berechnet wird, spätestens beim Rendern | nein |
+| MAGIX | ja | Beim Export | nein |
+| OFX (DaVinci Resolve, VEGAS Pro) | nein | Klicken Sie vor dem Export auf **Analysieren** | nein |
+| EDIUS, Corel VideoStudio | nein, ohne Symbol | Klicken Sie vor dem Export auf **Analysieren** | nein |
+
+Mercalli Pro merkt sich jede Analyse auf Ihrem Computer. Braucht derselbe Clip sie noch einmal, etwa nach dem erneuten Anwenden des Effekts, ist sie in wenigen Sekunden wieder da.
+
+
+<div style="page-break-after: always;"></div>
+
+### <a name="auto-analysis-window"></a> Das Fenster der Analyse
+
+![](./m/tray-progress.png "Automatische Analyse mit Fortschritt")
+
+> 1. Der Fortschritt mit der Nummer des Clips. Sie können währenddessen weiterarbeiten; nur MAGIX reagiert erst wieder, wenn die Analyse fertig ist.
+
+> 2. Die Schalter legen fest, wann Mercalli Pro von selbst analysiert.
+
+> 3. **Ausblenden** schließt nur das Fenster, die Analyse läuft weiter. **Abbrechen** beendet sie.
+
+> 4. Ein Klick auf das **M** holt das Fenster zurück.
+
+Nach der letzten Analyse nennt das Fenster die Anzahl der analysierten Clips und schließt sich von selbst.
+
+<div style="page-break-after: always;"></div>
+
+### <a name="auto-analysis-switches"></a> Ein- und ausschalten
+
+![](./m/tray-menu.png "Menü mit der rechten Maustaste auf das Symbol M")
+
+Klicken Sie mit der rechten Maustaste auf das **M** oder nutzen Sie die Schalter im Fenster:
+
+| Automatisch analysieren | Nur beim Export | Wirkung |
+|---|---|---|
+| ein | aus | Analysiert, sobald ein Clip es braucht, auch in der Vorschau. Das ist die Voreinstellung. |
+| ein | ein | Analysiert nur beim Export über den Adobe Media Encoder. Die Vorschau zeigt stattdessen einen Hinweis. |
+| aus | gesperrt | Analysiert nur, wenn Sie auf **Analysieren** klicken. Das **M** ist blass. |
+
+> :exclamation: Die Wahl gilt für alle Schnittprogramme auf Ihrem Computer. Mit **Nur beim Export** analysiert Mercalli Pro in After Effects und MAGIX nicht von selbst, weil es dort den Export nicht von der Vorschau unterscheiden kann.
+
+
+<div style="page-break-after: always;"></div>
+
+### <a name="auto-analysis-use"></a> Wann ist sie nützlich, wann eher nicht?
+
+| Nützlich | Eher nicht |
 |---|---|
-| **+** (**stabiler**) | Ruhigeres Bild, dafür mehr Zoom. Bei 100 % ist das Ende erreicht. |
-| **−** (**weniger Zoom**) | Mehr vom Originalbild, dafür etwas unruhiger |
-| Prozentwert | Stärke der Stabilisierung |
-| Zeile darunter | **Ohne Rand** oder **Ränder können sichtbar sein**, je nach Randmodus (siehe [*D.2*](#D.2)) |
-| **Aktueller Zoom** | Stärkster Zoom im Clip. Schwankt der Zoom, stehen in Klammern der kleinste und der größte Wert. |
-| Pfeil neben **Neu analysieren** | Setzt die Einstellungen der Stabilisierung auf den Stand der letzten Analyse zurück |
+| **Viele Clips:** Sie legen Mercalli Pro auf alle Clips und exportieren. Jeder Clip wird der Reihe nach analysiert. | **Sie schneiden noch:** Verlängern Sie Clips, werden neue Analysen nötig. Schalten Sie die Automatik so lange aus oder wählen Sie **Nur beim Export**. |
+| **Export ohne Aufsicht:** Kein Clip bleibt unbearbeitet, weil die Analyse vergessen wurde. | **Lange Clips:** Eine Analyse dauert entsprechend lange und kann Vorschau oder Export aufhalten. |
+| **Normale Aufnahmen:** Die Voreinstellungen passen meist ohne Änderung. | **Aufnahmen mit Fischauge:** Stellen Sie zuerst die Kameraoptik ein ([*W.3*](#workshop-optics)). Sonst ist die Analyse vergeblich und muss wiederholt werden. |
+| | **Schwierige Szenen:** Analysieren Sie von Hand und prüfen Sie das Ergebnis vor dem Export. |
+
+### <a name="auto-analysis-cancel"></a> Wenn Sie abbrechen
+
+![](./m/tray-canceled.png "Fenster nach dem Abbrechen")
+
+- **Premiere Pro, Media Encoder:** Der Export endet mit einer Fehlermeldung (Fehlercode 512). Das ist gewollt: So entsteht kein Video, das nur teilweise stabilisiert ist.
+- **MAGIX:** Der Export läuft weiter, die übrigen Clips zeigen einen Hinweis im Bild. Beenden Sie den Export in MAGIX selbst.
+
+Damit das nicht wieder passiert, wählen Sie gleich im Fenster, wann Mercalli Pro von selbst analysieren soll.
 
 
 <div style="page-break-after: always;"></div>
@@ -532,7 +669,7 @@ Der Remap-Modus bestimmt, wie genau die Bildpunkte berechnet werden:
 | **Linear** | guter Mittelweg | schneller |
 | **Nächster** | einfachste Berechnung | am schnellsten |
 
-Darunter steht, ob die Grafikkarte (GPU) oder der Prozessor (CPU) rechnet. Die Grafikkarte nutzt Mercalli Pro nur in Schnittprogrammen, die ihm die Bilder dort bereitstellen.
+Darunter steht, ob die Grafikkarte (GPU) oder der Prozessor (CPU) rechnet. In welchen Schnittprogrammen die Grafikkarte rechnet, steht unter [Grafikkarte nutzen](#gpu).
 
 
 <div style="page-break-after: always;"></div>
@@ -546,6 +683,7 @@ Die Reiter rechts brauchen Sie nur, wenn **+** und **−** nicht genügen. Jede 
 + [*D.3* Perspektive](#D.3)
 + [*D.4* Bild](#D.4)
 + [*D.5* Info](#D.5)
++ [*D.6* Extreme Werte vermeiden](#extreme-values)
 
 
 ## <a name="D.1"></a> *D.1* Bewegung
@@ -554,6 +692,8 @@ Die Reiter rechts brauchen Sie nur, wenn **+** und **−** nicht genügen. Jede 
 
 - **Kameraschwenk glätten:** gleicht die Bewegung nach links, rechts, oben und unten aus. Dieser Regler hat die größte Wirkung. Weiter rechts wird das Video ruhiger.
 - **Rollen - Ausgleichen:** gleicht das seitliche Kippen des Bildes aus. Schalten Sie es ab, wenn nur Schwenks beruhigt werden sollen.
+
+> :exclamation: Vermeiden Sie bei beiden Reglern 100 %, siehe [*D.6*](#extreme-values).
 
 
 <div style="page-break-after: always;"></div>
@@ -572,7 +712,7 @@ Gleicht Mercalli Pro eine Bewegung aus, verschiebt sich das Bild und am Rand ent
 
 ![](./m/border-modes.png "Randmodi im Vergleich")
 
-- **Mit Kantenfarben auffüllen:** füllt sichtbare Ränder mit den Farben der Bildkante statt mit Schwarz. Stört die Füllung, schalten Sie sie ab.
+- **Mit Kantenfarben auffüllen:** füllt sichtbare Ränder, statt sie schwarz zu lassen. Dafür werden die äußersten Bildpunkte waagerecht nach links und rechts sowie senkrecht nach oben und unten fortgesetzt. Im Bild oben markiert die gestrichelte Linie das echte Bild. Stört die Füllung, schalten Sie sie ab.
 - **Zoom gegen Ränder:** wie weit Mercalli Pro zoomt, um Ränder zu verbergen. Bei sehr starkem Zoom wird das Bild unschärfer.
 - **Dynamische Skalierung:** Bei 0 % ist der Zoom im ganzen Clip fast gleich. Höhere Werte lassen ihn schneller wechseln, sodass ruhige Stellen weniger Zoom brauchen.
 
@@ -589,6 +729,11 @@ Diese Regler sind zunächst ausgeschaltet. Schalten Sie sie bei Bedarf einzeln e
 - **Y-Achse - Ausgleichen:** gleicht das Drehen der Kamera nach links und rechts aus.
 - **Zoom - Ausgleichen:** glättet ruckelige Zoomfahrten.
 
+> :exclamation: Vermeiden Sie auch bei der X- und der Y-Achse 100 %, siehe [*D.6*](#extreme-values).
+
+
+<div style="page-break-after: always;"></div>
+
 
 ## <a name="D.4"></a> *D.4* Bild
 
@@ -601,6 +746,27 @@ Diese Regler sind zunächst ausgeschaltet. Schalten Sie sie bei Bedarf einzeln e
 ## <a name="D.5"></a> *D.5* Info
 
 Zeigt Format, Bildrate und den verwendeten Bereich des Clips. Diese Angaben helfen auch dem Support.
+
+
+## <a name="extreme-values"></a> *D.6* Extreme Werte vermeiden
+
+Bei 100 % versucht Mercalli Pro, jede Bewegung vollständig zu entfernen, auch die gewollte. Das kostet sehr viel Bildausschnitt, und Schwenks wirken unnatürlich.
+
+> :exclamation: Vermeiden Sie 100 % bei diesen Reglern:
+> 
+> - **Kameraschwenk glätten**
+> - **Rollen - Ausgleichen** (Z-Achse)
+> - **X-Achse - Ausgleichen** und **Y-Achse - Ausgleichen**
+
+**Die Ausnahme:** Sie möchten ein extrem ruhiges Bild, als stünde die Kamera auf einem Stativ. Dann gehen Sie so vor:
+
+> 1. Schalten Sie **Kamera-Dynamik erhalten** aus (siehe [*A.4*](#A.4)). Sonst bleibt ein Teil der Bewegung im Bild.
+
+> 2. Stellen Sie die Regler auf 100 %.
+
+> 3. Prüfen Sie den ganzen Clip. Geht zu viel vom Bild verloren, verringern Sie die Werte wieder.
+
+Das gelingt nur, wenn die Kamera beim Filmen an einer Stelle blieb. Für Schwenks und Aufnahmen im Gehen eignet es sich nicht.
 
 
 <div style="page-break-after: always;"></div>
@@ -620,6 +786,8 @@ Zeigt Format, Bildrate und den verwendeten Bereich des Clips. Diese Angaben helf
 ![](./m/cmos-fixr.png "CMOS Fixr Pro")
 
 CMOS Fixr Pro entfernt Wabbeln, Wellen und Vibrationen, die beim zeilenweisen Auslesen eines CMOS-Sensors entstehen. Das Plugin stabilisiert nicht; das übernimmt danach Mercalli Pro (siehe [*W.4*](#workshop-combine)).
+
+> :bulb: CMOS Fixr Pro braucht keine Analyse, arbeitet mit ihr aber zuverlässiger. Klicken Sie dazu auf **Schätzen**: Das Plugin untersucht den Clip und stellt die passende **Sensor-Geschwindigkeit** ein.
 
 | Einstellung | Wirkung |
 |---|---|
@@ -645,7 +813,9 @@ CMOS Fixr Pro entfernt Wabbeln, Wellen und Vibrationen, die beim zeilenweisen Au
 
 ![](./m/mercalli-rt.png "Mercalli RT")
 
-Mercalli RT stabilisiert während der Wiedergabe, ohne vorherige Analyse.
+Mercalli RT stabilisiert sofort beim Abspielen, ohne Analyse.
+
+> :bulb: Reicht das Ergebnis nicht aus, nehmen Sie statt Mercalli RT **Mercalli Pro**. Es analysiert den ganzen Clip und arbeitet dadurch viel zuverlässiger und genauer, siehe [Mercalli RT, Mercalli Pro oder Mercalli SAL?](#pro-rt-sal)
 
 **Kamera**
 
@@ -734,11 +904,10 @@ Denoisr verringert Bildrauschen, etwa in Nachtaufnahmen, Innenräumen oder bei h
 Der Ablauf ist überall gleich: Effekt aus dem Ordner **proDAD** auf den Clip ziehen, Einstellungen öffnen, bei Mercalli Pro **Analysieren**. Die folgenden Tabellen zeigen, wo Sie die Einträge finden.
 
 + [*F.1* Adobe Premiere Pro und After Effects](#F.1)
-+ [*F.2* DaVinci Resolve](#F.2)
-+ [*F.3* VEGAS Pro](#F.3)
-+ [*F.4* MAGIX Video Pro X und Video deluxe](#F.4)
-+ [*F.5* Grass Valley EDIUS](#F.5)
-+ [*F.6* Corel VideoStudio](#F.6)
++ [*F.2* OFX-Plugin (DaVinci Resolve, VEGAS Pro)](#F.2)
++ [*F.3* MAGIX Video Pro X und Video deluxe](#F.3)
++ [*F.4* Grass Valley EDIUS](#F.4)
++ [*F.5* Corel VideoStudio](#F.5)
 
 > :bulb: Welche Plugins und Versionen Ihr Schnittprogramm unterstützt, steht auf der Übersicht [Plugins je Schnittprogramm](https://www.prodad.com/Plug-ins-je-Schnittprogramm-115168.html).
 
@@ -764,33 +933,28 @@ Verfügbar sind **Mercalli Pro**, **CMOS Fixr Pro**, **Picture Enhanzr** und **D
 
 <div style="page-break-after: always;"></div>
 
-## <a name="F.2"></a> *F.2* DaVinci Resolve
+## <a name="F.2"></a> *F.2* OFX-Plugin (DaVinci Resolve, VEGAS Pro)
 
-Produktinfos: [proDAD für DaVinci Resolve](https://www.prodad.com/Plug-ins-fuer-DaVinci-Resolve-115161.html)
+OFX (OpenFX) ist ein offener Standard für Videoeffekte. Dasselbe OFX-Plugin von Mercalli arbeitet deshalb in verschiedenen Schnittprogrammen, zum Beispiel in DaVinci Resolve und VEGAS Pro.
 
-| Schritt | So geht es |
-|---|---|
-| Ort | Seite **Edit** › **Effects** › **Open FX** › **Filters** › **proDAD** |
-| Einfügen | Auf den Clip ziehen |
-| Einstellen | Clip anklicken › **Inspector** › **Effects** |
+Produktinfos: [proDAD für DaVinci Resolve](https://www.prodad.com/Plug-ins-fuer-DaVinci-Resolve-115161.html), [proDAD für VEGAS Pro](https://www.prodad.com/Plug-ins-fuer-VEGAS-Pro-115162.html)
 
-Weitere Einstellungen erscheinen, wenn Sie die erweiterten Einstellungen einblenden. Ist in Resolve **CUDA** oder **OpenCL** gewählt, bleiben die Bilder für Mercalli Pro auf der Grafikkarte.
+| Schritt | DaVinci Resolve | VEGAS Pro |
+|---|---|---|
+| Ort | Seite **Edit** › **Effects** › **Open FX** › **Filters** › **proDAD** | **Videoeffekte** › **Drittanbieter** |
+| Einfügen | Auf den Clip ziehen | Auf den Clip ziehen |
+| Einstellen | Clip anklicken › **Inspector** › **Effects** | Das Effektsymbol im Clip anklicken |
 
-Mercalli Pro analysiert in Resolve immer den ganzen Quellclip. Sie können den Clip danach beliebig kürzen und wieder verlängern.
+> :exclamation: Das OFX-Plugin analysiert nicht von selbst. Klicken Sie vor dem Export bei jedem Clip auf **Analysieren**, sonst steht der Hinweis **Videoanalyse erforderlich** im fertigen Video.
 
+**Nur in DaVinci Resolve**
 
-## <a name="F.3"></a> *F.3* VEGAS Pro
-
-Produktinfos: [proDAD für VEGAS Pro](https://www.prodad.com/Plug-ins-fuer-VEGAS-Pro-115162.html)
-
-| Schritt | So geht es |
-|---|---|
-| Ort | **Videoeffekte** › **Drittanbieter** |
-| Einfügen | Auf den Clip ziehen |
-| Einstellen | Das Effektsymbol im Clip anklicken |
+- Weitere Einstellungen erscheinen, wenn Sie die erweiterten Einstellungen einblenden.
+- Mit einer NVIDIA-Grafikkarte bleiben die Bilder für Mercalli Pro auf der Grafikkarte (siehe [Grafikkarte nutzen](#gpu)).
+- Mercalli Pro analysiert immer den ganzen Quellclip. Sie können den Clip danach beliebig kürzen und wieder verlängern.
 
 
-## <a name="F.4"></a> *F.4* MAGIX Video Pro X und Video deluxe
+## <a name="F.3"></a> *F.3* MAGIX Video Pro X und Video deluxe
 
 Produktinfos: [proDAD für MAGIX](https://www.prodad.com/Plug-ins-fuer-MAGIX-115159.html)
 
@@ -803,7 +967,7 @@ Produktinfos: [proDAD für MAGIX](https://www.prodad.com/Plug-ins-fuer-MAGIX-115
 
 <div style="page-break-after: always;"></div>
 
-## <a name="F.5"></a> *F.5* Grass Valley EDIUS
+## <a name="F.4"></a> *F.4* Grass Valley EDIUS
 
 Produktinfos: [proDAD für EDIUS](https://www.prodad.com/Plug-ins-fuer-EDIUS-115164.html)
 
@@ -816,7 +980,7 @@ Produktinfos: [proDAD für EDIUS](https://www.prodad.com/Plug-ins-fuer-EDIUS-115
 > :exclamation: CMOS Fixr Pro arbeitet in EDIUS mit einem Versatz von ein bis zwei Bildern zum Ton. Die Korrektur erscheint erst, wenn Sie drei bis vier Bilder in Folge vorwärts gehen oder den Clip abspielen.
 
 
-## <a name="F.6"></a> *F.6* Corel VideoStudio
+## <a name="F.5"></a> *F.5* Corel VideoStudio
 
 | Schritt | So geht es |
 |---|---|
@@ -896,7 +1060,10 @@ In allen Fällen hilft ein Klick auf **Analysieren**.
 | Am Rand erscheinen schwarze Flächen | Randmodus **Ohne Rand** wählen, siehe [*D.2*](#D.2) |
 | Der Rand flimmert oder wirkt verschmiert | **Mit Kantenfarben auffüllen** ausschalten oder **Ohne Rand** wählen |
 | Das Bild wabbelt nach der Stabilisierung | **Rolling-Shutter-Kompensation** einschalten; hilft das nicht, zuerst [CMOS Fixr Pro](#workshop-combine) anwenden |
-| Mercalli Pro beruhigt eine schwierige Szene nicht genug | Methode **AI** oder **AI+3D** wählen und neu analysieren |
+| Das Bild biegt sich oder „schwimmt“ am Rand | Die Aufnahme hat ein Fischauge: [Kameraoptik einstellen](#workshop-optics) und neu analysieren |
+| Mercalli RT beruhigt das Bild nicht genug | [Mercalli Pro](#pro-rt-sal) verwenden |
+| Mercalli Pro beruhigt eine schwierige Szene nicht genug | Methode **AI** oder **AI+3D** wählen und neu analysieren. Reicht das nicht, hilft [Mercalli SAL](#pro-rt-sal). |
+| Der Export endet mit Fehlercode 512 | Die automatische Analyse wurde [abgebrochen](#auto-analysis-cancel). Clip analysieren und neu exportieren. |
 
 
 # ⌨️ <a name="short-cuts"></a> *X.3* Tastatur und Maus

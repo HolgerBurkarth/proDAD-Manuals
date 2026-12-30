@@ -13,6 +13,10 @@ Alle Bilder außer `prodad.png` erzeugt `tools/make_ui_images.py` mit den Texten
 | overlay.png | Hinweis im Videobild | W.3 |
 | ui-a.png, ui-b.png, ui-c.png | Ausschnitte Kamera, Stabilisierung, Ansicht | A, B, C |
 | analysis-required.png | Stabilisierung, Analyse erforderlich | B.1 |
+| fisheye.png | Haus mit und ohne Fischaugen-Verzerrung | W.3, A.2 |
+| tray-progress.png | Fenster der automatischen Analyse mit Schritten 1 bis 4 | B.3 |
+| tray-menu.png | Menü des Symbols im Infobereich | B.3 |
+| tray-canceled.png | Fenster nach dem Abbrechen | B.3 |
 | compare.png | Vergleich Original und Ergebnis | C.1 |
 | chart-menu.png | Menü der Diagramme | C.3 |
 | tab-movement.png … tab-image.png | Reiter Bewegung, Rand, Perspektive, Bild | D.1–D.4 |

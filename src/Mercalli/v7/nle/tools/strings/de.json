@@ -19,6 +19,13 @@
   "chart_menu": ["Aus", "-", "Schwenk", "Rollen", "Zoom", "CMOS-Sensor", "X/Y-Achsen", "Dynamische Skalierung", "-", "Zoom-Timeline-Ansicht", "Extra hohe Ansicht"],
   "overlay": ["Videoanalyse erforderlich", "Kameraoptik geändert", "Klicken Sie auf die Schaltfläche „Analysieren“, um fortzufahren."],
   "border_samples": ["Original", "Ohne Rand", "Beste Stabilisierung", "… mit Kantenfarben"],
+  "fisheye": ["Mit Fischauge", "Ohne Fischauge", "Gerade Kanten erscheinen gebogen", "Gerade Kanten bleiben gerade"],
+  "tray": {
+    "running": "Mercalli analysiert das Video", "progress": "Clip 2: 71 % (463/650)", "canceled": "Mercalli-Analyse abgebrochen", "export_ends": "Der Export wird beendet.",
+    "question": "Wann soll Mercalli automatisch analysieren?", "auto": "Automatisch analysieren", "only_export": "Nur beim Export",
+    "always": "Mercalli analysiert, sobald ein Clip es braucht, auch in der Vorschau.",
+    "hide": "Ausblenden", "cancel": "Abbrechen", "close": "Schließen", "show": "Statusfenster anzeigen"
+  },
   "compare": ["Original", "Stabilisiert"],
   "presets": "Vorlagen",
   "rt": {
