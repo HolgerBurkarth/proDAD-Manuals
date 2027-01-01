@@ -575,7 +575,7 @@ Neu in Mercalli 7: Fehlt einem Clip die Analyse, holt Mercalli Pro sie in einige
 
 > :bulb: Windows versteckt neue Symbole oft. Klicken Sie dann auf den kleinen Pfeil **Ausgeblendete Symbole anzeigen**.
 
-**So verhält sich Ihr Schnittprogramm**
+**So verhält sich Ihr Schnittprogramm in der [Voreinstellung](#auto-analysis-switches)**
 
 | Schnittprogramm | Analysiert von selbst? | Wann? | **Nur beim Export** wählbar? |
 |---|---|---|---|
@@ -623,7 +623,7 @@ Klicken Sie mit der rechten Maustaste auf das **M** oder nutzen Sie die Schalter
 | ein | ein | Analysiert nur beim Export über den Adobe Media Encoder. Die Vorschau zeigt stattdessen einen Hinweis. |
 | aus | gesperrt | Analysiert nur, wenn Sie auf **Analysieren** klicken. Das **M** ist blass. |
 
-> :exclamation: Die Wahl gilt für alle Schnittprogramme auf Ihrem Computer. Mit **Nur beim Export** analysiert Mercalli Pro in After Effects und MAGIX nicht von selbst, weil es dort den Export nicht von der Vorschau unterscheiden kann.
+> :exclamation: Die Wahl gilt für alle Schnittprogramme auf Ihrem Computer. Mit **Nur beim Export** analysiert Mercalli Pro in After Effects und MAGIX nicht von selbst, weil es dort den Export nicht von der Vorschau unterscheiden kann. Klicken Sie dort auf **Analysieren**; das **M** ist dann blass. In OFX-Programmen ist es immer blass.
 
 
 <div style="page-break-after: always;"></div>
