@@ -250,19 +250,37 @@ Das Ergebnis ist praktisch gleich. Die Videoanalyse läuft immer auf dem Prozess
 
 Nach dem Kauf erhalten Sie einen Aktivierungscode (Seriennummer), bei elektronischer Lieferung per E-Mail. So schalten Sie Mercalli frei:
 
-> 1. Wenden Sie ein Mercalli-Plugin auf einen Clip an. Beim ersten Start fragt es nach dem Aktivierungscode.
+> 1. Wenden Sie ein Plugin, für das Ihr Code gilt, auf einen Clip an.
 
-> 2. Später öffnen Sie die Eingabe über die grüne Menüschaltfläche neben dem Schriftzug des Plugins, Punkt **Freischalten**.
+> 2. Klicken Sie auf **Freischalten**. Die Schaltfläche steht in den Effekteinstellungen. Im Fenster des Plugins finden Sie den Punkt im Menü der grünen Schaltfläche neben dem Schriftzug.
 
-> 3. Geben Sie den Aktivierungscode ein und klicken Sie auf **Aktivieren**.
+> 3. Geben Sie den Aktivierungscode ein und klicken Sie auf **Aktivieren**. Die Prüfung dauert einige Sekunden.
 
 > :exclamation: Für die Aktivierung braucht der Computer eine Internetverbindung. Schlägt sie fehl, prüfen Sie den Code und die Sicherheitseinstellungen (z. B. Firewall). Leicht zu verwechseln sind „1“ und „I“, „8“ und „B“ sowie „0“ und „O“.
 
-<!-- TODO: Ablauf und Beschriftungen des Aktivierungsdialogs von 7.0 prüfen. -->
+### <a name="activation-scope"></a> Wofür gilt mein Code?
+
+Ein Code schaltet alle Plugins frei oder eine Gruppe. Sie geben ihn nur einmal ein, in einem beliebigen Plugin der Gruppe.
+
+| Code für | Schaltet frei |
+|---|---|
+| **Alle Plugins** | Alle Plugins der Sammlung |
+| **Stabilizer** | Mercalli Pro, Mercalli RT, CMOS Fixr Pro |
+| **Enhancer** | Picture Enhanzr, Denoisr |
+| **Geometry** | Defishr, Spherixr (nur in EDIUS) |
+
+Außerdem gilt ein Code entweder für **ein Schnittprogramm** oder für **alle Schnittprogramme** auf Ihrem Computer. Auch dann genügt eine Eingabe.
+
+> :bulb: Zeigt ein anderes Plugin nach der Aktivierung noch das Logo, starten Sie das Schnittprogramm neu. Codes für Mercalli 6 schalten Mercalli 7 nicht frei.
+
+<!-- TODO: Holger: Aktivierung ohne Neustart ist gebaut, in Premiere noch nicht getestet; danach Hinweis zum Neustart prüfen. Defishr und Spherixr sind in dieser Anleitung sonst nicht beschrieben. -->
+
+
+<div style="page-break-after: always;"></div>
 
 ### <a name="account"></a> Kundenkonto auf prodad.com
 
-Legen Sie auf [www.prodad.com](https://www.prodad.com) ein Kundenkonto an, mit derselben E-Mail-Adresse wie beim Kauf. Unter **Mein Konto** › **Meine Käufe** finden Sie Ihre Produkte mit den Aktivierungscodes. Mit **Aktivierung zurücksetzen** wird ein Code wieder frei, etwa für einen neuen Computer.
+Legen Sie auf [www.prodad.com](https://www.prodad.com) ein Kundenkonto an, mit derselben E-Mail-Adresse wie beim Kauf. Unter **Mein Konto** › **Meine Käufe** finden Sie Ihre Produkte mit den Aktivierungscodes. Mit **Aktivierung zurücksetzen** wird ein Code wieder frei, etwa für einen neuen Computer. Das hilft auch bei der Meldung, dass der Code bereits auf einem anderen Computer aktiviert wurde.
 
 - Konto anlegen und bestätigen: [https://www.prodad.com/FAQ-115368.html](https://www.prodad.com/FAQ-115368.html)
 - Aktivierung selbst zurücksetzen: [https://www.prodad.com/FAQ-115367.html](https://www.prodad.com/FAQ-115367.html)
@@ -1120,6 +1138,7 @@ In allen Fällen hilft ein Klick auf **Analysieren**.
 |---|---|
 | Das Logo lässt sich nicht abschalten | Das Plugin ist noch nicht aktiviert, siehe [*p.8*](#activation) |
 | Die Aktivierung schlägt fehl | Internetverbindung, Firewall und Schreibweise des Codes prüfen |
+| Der Code gilt für andere Plugins | In einem [passenden Plugin](#activation-scope) eingeben |
 | Das Bild ist zu stark gezoomt | Auf **−** klicken oder die [**Dynamische Skalierung**](#D.2) erhöhen |
 | Am Rand erscheinen schwarze Flächen | Randmodus **Ohne Rand** wählen, siehe [*D.2*](#D.2) |
 | Der Rand flimmert oder wirkt verschmiert | **Mit Kantenfarben auffüllen** ausschalten oder **Ohne Rand** wählen |
