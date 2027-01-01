@@ -340,7 +340,7 @@ Alle stehen im Ordner **proDAD** und heißen überall gleich.
 
 ![](./m/compact.png "Mercalli Pro in der kleinen Ansicht")
 
-Für die meisten Clips reicht die kleine Ansicht mit Kamera und Stabilisierung. Der Schalter **Vergrößern** blendet Ansicht und Feinabstimmung ein.
+Für die meisten Clips reicht die kleine Ansicht mit Kamera und Stabilisierung. Der Schalter **Vergrößern** blendet Ansicht und Feinabstimmung ein. In MAGIX ist das Fenster immer groß.
 
 **Schaltflächen unten**
 
@@ -353,7 +353,7 @@ Für die meisten Clips reicht die kleine Ansicht mit Kamera und Stabilisierung. 
 
 **Änderungen verwerfen** gibt es in allen Plugins, **Zurücksetzen** nur in Mercalli Pro, Mercalli RT und Picture Enhanzr.
 
-> :bulb: In EDIUS steht **Schließen** statt **OK** und **Abbrechen**, denn dort gelten Änderungen sofort. Manche Schnittprogramme zeigen dieselben Einstellungen direkt in ihren Effekteinstellungen. Die Bezeichnungen sind dort sehr ähnlich, siehe [*F*](#F).
+> :bulb: In EDIUS steht **Schließen** statt **OK** und **Abbrechen**, denn dort gelten Änderungen sofort. Premiere Pro, After Effects und OFX-Programme wie DaVinci Resolve öffnen kein eigenes Fenster: Dort stehen dieselben Einstellungen direkt in den Effekteinstellungen, siehe [*F*](#F).
 
 
 <div style="page-break-after: always;"></div>
@@ -579,12 +579,14 @@ Neu in Mercalli 7: Fehlt einem Clip die Analyse, holt Mercalli Pro sie in einige
 
 | Schnittprogramm | Analysiert von selbst? | Wann? | **Nur beim Export** wählbar? |
 |---|---|---|---|
-| Premiere Pro | ja | Sobald ein Bild in voller Auflösung berechnet wird, spätestens beim Export | ja, gilt für den Export über den Media Encoder |
-| Adobe Media Encoder | ja | Beim Export | ja |
+| Premiere Pro (ab 2027) | ja | Sobald ein Bild in voller Auflösung berechnet wird, spätestens beim Export | ja, gilt für den Export über den Media Encoder |
+| Adobe Media Encoder (ab 2027) | ja | Beim Export | ja |
 | After Effects | ja | Sobald ein Bild in voller Auflösung berechnet wird, spätestens beim Rendern | nein |
-| MAGIX | ja | Beim Export | nein |
+| MAGIX | ja | Beim Export, nicht schon beim Einfügen des Effekts | nein |
 | OFX (DaVinci Resolve, VEGAS Pro, Filmora) | nein | Klicken Sie vor dem Export auf **Analysieren** | nein |
 | EDIUS, Corel VideoStudio | nein, ohne Symbol | Klicken Sie vor dem Export auf **Analysieren** | nein |
+
+> :exclamation: In Premiere Pro und im Media Encoder klicken Sie bei Clips mit Halbbildern, Zeitlupe, Zeitraffer oder Rückwärtslauf selbst auf **Analysieren**.
 
 Mercalli Pro merkt sich jede Analyse auf Ihrem Computer. Braucht derselbe Clip sie noch einmal, etwa nach dem erneuten Anwenden des Effekts, ist sie in wenigen Sekunden wieder da.
 
@@ -603,7 +605,9 @@ Mercalli Pro merkt sich jede Analyse auf Ihrem Computer. Braucht derselbe Clip s
 
 > 4. Ein Klick auf das **M** holt das Fenster zurück.
 
-Nach der letzten Analyse nennt das Fenster die Anzahl der analysierten Clips und schließt sich von selbst.
+Nach der letzten Analyse nennt das Fenster die Anzahl der analysierten Clips und schließt sich nach etwa 20 Sekunden von selbst.
+
+> :bulb: Läuft ein Programm im Vollbild oder eine Präsentation, erscheint nur das **M**. Ein Klick darauf öffnet das Fenster.
 
 <div style="page-break-after: always;"></div>
 
@@ -838,6 +842,8 @@ CMOS Fixr Pro entfernt Wabbeln, Wellen und Vibrationen, die beim zeilenweisen Au
 
 <div style="page-break-after: always;"></div>
 
+> :bulb: In MAGIX ist **Superschnell** voreingestellt, genauer arbeitet **Präzise**. In Premiere Pro und After Effects gibt es keine Vorlagen, dort wählen Sie direkt die **Methode**.
+
 **Rand vermeiden** füllt Lücken, die durch die Korrektur entstehen:
 
 - **Inpaint (Beste):** Bildteile aus Nachbarbildern, beste Qualität, mehr Rechenzeit
@@ -910,6 +916,8 @@ Picture Enhanzr verbessert Kontrast und Helligkeit automatisch, passend zum jewe
 | **Sättigung** | Verstärkt oder verringert die Farben |
 | **Kacheln** | Teilt das Bild für die Berechnung auf, z. B. in 6 x 6 Felder. So werden helle und dunkle Bereiche getrennt verbessert. Zu viele Felder können das Bild übersteuern. |
 | **Sichere Farben** | Begrenzt die Farbwerte auf den Fernsehbereich 16 bis 235. Wirkt nur bei YUV-Videos. |
+
+> :bulb: In Premiere Pro und After Effects wählen Sie unter **Vorlagen** zwischen **Normal** (voreingestellt) und **Intensiv**. Die übrigen Regler gibt es dort nicht.
 
 
 <div style="page-break-after: always;"></div>
@@ -1019,7 +1027,8 @@ Produktinfos: [proDAD für MAGIX](https://www.prodad.com/Plug-ins-fuer-MAGIX-115
 |---|---|
 | Ort | **Effekte** › **Videofilter** › **proDAD** |
 | Einfügen | Clip markieren, dann den Effekt anklicken |
-| Einstellen | Die wichtigsten Regler stehen in den Effekteinstellungen, **Bearbeiten** öffnet das Fenster des Plugins |
+| Einstellen | Alle Plugins haben ihre Regler in den Effekteinstellungen. Bei **Mercalli Pro** und **Mercalli RT** öffnet **Bearbeiten** zusätzlich das Fenster des Plugins. |
+| Aktivieren | **Freischalten** in den Effekteinstellungen |
 
 
 ## <a name="F.4"></a> *F.4* Grass Valley EDIUS
