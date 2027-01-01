@@ -351,7 +351,7 @@ Für die meisten Clips reicht die kleine Ansicht mit Kamera und Stabilisierung. 
 | **OK** | Einstellungen übernehmen und schließen |
 | **Abbrechen** | Schließen, ohne die Änderungen zu übernehmen |
 
-**Änderungen verwerfen** gibt es in allen Plugins, **Zurücksetzen** nur in Mercalli Pro, Mercalli RT und Picture Enhanzr.
+**Zurücksetzen** gibt es nur in Mercalli Pro, Mercalli RT und Picture Enhanzr. Die kleine Ansicht zeigt **Zurücksetzen** und **Änderungen verwerfen** nicht. Bei Mercalli RT fehlen in MAGIX beide; in Corel VideoStudio haben Mercalli RT und Picture Enhanzr kein **Änderungen verwerfen**.
 
 > :bulb: In EDIUS steht **Schließen** statt **OK** und **Abbrechen**, denn dort gelten Änderungen sofort. Premiere Pro, After Effects und OFX-Programme wie DaVinci Resolve öffnen kein eigenes Fenster: Dort stehen dieselben Einstellungen direkt in den Effekteinstellungen, siehe [*F*](#F).
 
@@ -605,7 +605,7 @@ Mercalli Pro merkt sich jede Analyse auf Ihrem Computer. Braucht derselbe Clip s
 
 > 4. Ein Klick auf das **M** holt das Fenster zurück.
 
-Nach der letzten Analyse nennt das Fenster die Anzahl der analysierten Clips und schließt sich nach etwa 20 Sekunden von selbst.
+Nach der letzten Analyse nennt das Fenster die Anzahl der analysierten Clips und schließt sich nach etwa 20 Sekunden von selbst. Analysieren mehrere Schnittprogramme gleichzeitig, hat jedes ein eigenes Fenster.
 
 > :bulb: Läuft ein Programm im Vollbild oder eine Präsentation, erscheint nur das **M**. Ein Klick darauf öffnet das Fenster.
 
