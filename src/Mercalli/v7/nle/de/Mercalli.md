@@ -203,7 +203,7 @@ proDAD GmbH * Gauertstr. 2 * 78194 Immendingen * Deutschland * HRB 1077
 
 | Schnittprogramm | Mercalli Pro berechnet das Bild auf ... |
 |---|---|
-| Premiere Pro, Media Encoder | der **Grafikkarte** ab Version 2027 (27.0) mit NVIDIA-Karte, wenn als Renderer CUDA eingestellt ist. Der Prozessor rechnet Halbbilder, Zeitlupe, Zeitraffer, Rückwärtslauf, Sequenzen mit nicht quadratischen Pixeln, Clips ohne fertige Analyse und Clips, die kleiner als die Sequenz sind (z. B. 720p in HD). |
+| Premiere Pro, Media Encoder | der **Grafikkarte** ab Version 2027 (27.0) mit NVIDIA-Karte, wenn als Renderer CUDA eingestellt ist. Der Prozessor rechnet Halbbilder, Sequenzen mit nicht quadratischen Pixeln, Clips ohne fertige Analyse und Clips, die kleiner als die Sequenz sind (z. B. 720p in HD). |
 | MAGIX | der **Grafikkarte** (DirectX 11, alle Hersteller) bei Projekten mit ganzer Bildrate, zum Beispiel 25, 30, 50 oder 60 Bildern pro Sekunde. Bei 23,976, 29,97 und 59,94 rechnet der Prozessor. |
 | OFX: DaVinci Resolve | der **Grafikkarte** (NVIDIA, über CUDA oder OpenCL). Mit anderen Grafikkarten rechnet der Prozessor. |
 | Alle anderen | dem Prozessor: After Effects, VEGAS Pro, Wondershare Filmora, EDIUS, Corel VideoStudio |
@@ -604,7 +604,7 @@ Neu in Mercalli 7: Fehlt einem Clip die Analyse, holt Mercalli Pro sie in einige
 | OFX (DaVinci Resolve, VEGAS Pro, Filmora) | nein | Klicken Sie vor dem Export auf **Analysieren** | nein |
 | EDIUS, Corel VideoStudio | nein, ohne Symbol | Klicken Sie vor dem Export auf **Analysieren** | nein |
 
-> :exclamation: In Premiere Pro und im Media Encoder klicken Sie bei Clips mit Halbbildern, Zeitlupe, Zeitraffer oder Rückwärtslauf selbst auf **Analysieren**.
+> :exclamation: In Premiere Pro und im Media Encoder klicken Sie bei Clips mit Halbbildern selbst auf **Analysieren**. Für Zeitlupe, Zeitraffer und Rückwärtslauf ist dort ein [Umweg](#premiere-speed) nötig.
 
 Mercalli Pro merkt sich jede Analyse auf Ihrem Computer. Braucht derselbe Clip sie noch einmal, etwa nach dem erneuten Anwenden des Effekts, ist sie in wenigen Sekunden wieder da.
 
@@ -1001,9 +1001,29 @@ Rechnet Mercalli Pro in Premiere Pro auf der [Grafikkarte](#gpu), arbeitet es im
 
 <!-- TODO: Holger: Farbtiefe bestätigen (Stand Anmeldung der Formate in ObjectAe*.cpp, Dezember 2026). -->
 
+<div style="page-break-after: always;"></div>
+
+### <a name="premiere-analysis"></a> Analysieren und exportieren in Premiere Pro
+
 > :exclamation: Stellen Sie in Premiere Pro vor der Analyse im Programmmonitor die Auflösung für Wiedergabe und Pause auf **Voll**. Sonst analysiert Mercalli Pro verkleinerte Bilder und wird ungenauer.
 
 > :bulb: Alle Clips auf einmal analysieren: Legen Sie Mercalli Pro auf die Clips, klicken Sie in die Zeitleiste und drücken Sie <kbd>Enter</kbd>.
+
+> :bulb: Haben Sie einen Clip nach der Analyse gekürzt oder seinen Inhalt verschoben, klicken Sie vor dem Export noch einmal auf **Analysieren**. Sonst kann in den ersten Bildern des Videos der Hinweis **Videoanalyse erforderlich** stehen.
+
+### <a name="premiere-speed"></a> Rückwärtslauf, Zeitlupe und Zeitraffer in Premiere Pro
+
+Clips, die rückwärts oder mit geändertem Tempo laufen, kann Mercalli Pro in Premiere Pro nicht direkt stabilisieren. Im Videobild steht dann ein [Hinweis](#messages). So geht es trotzdem:
+
+> 1. Stellen Sie den Clip auf normales Tempo und vorwärts.
+
+> 2. Stabilisieren Sie ihn mit Mercalli Pro.
+
+> 3. Verschachteln Sie den Clip: Rechtsklick › **Verschachteln**.
+
+> 4. Ändern Sie Tempo oder Richtung an der Verschachtelung.
+
+<!-- TODO: Holger: Hinweistext „Rückwärts laufende Clips werden nicht unterstützt.“ bestätigen (Bau vom 2027-01-01, nicht installiert). Umweg für Rückwärtslauf gemessen, für Zeitlupe und Zeitraffer nicht. -->
 
 
 <div style="page-break-after: always;"></div>
@@ -1123,7 +1143,8 @@ In allen Fällen hilft ein Klick auf **Analysieren**.
 
 | Hinweis | Lösung |
 |---|---|
-| **Gemischte Bildraten werden nicht unterstützt** | Projekt und Clip auf dieselbe Bildrate stellen |
+| **Gemischte Bildraten werden nicht unterstützt** | Projekt und Clip auf dieselbe Bildrate stellen. Bei geändertem Tempo in Premiere Pro hilft ein [Umweg](#premiere-speed). |
+| **Rückwärts laufende Clips werden nicht unterstützt** (Premiere Pro) | Den Clip [verschachteln und dann umkehren](#premiere-speed) |
 | **Stereoskopische Videos werden nicht unterstützt** | Ein normales 2D-Video verwenden |
 | **GPU nicht verfügbar** (CMOS Fixr Pro) | Treiber der Grafikkarte aktualisieren oder als Methode **Schnellreparatur** wählen |
 | **Unterschiedliche Bildraten** (CMOS Fixr Pro) | Auf **Schätzen** klicken, damit die Sensor-Geschwindigkeit wieder passt |
