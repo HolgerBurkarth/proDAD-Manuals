@@ -267,13 +267,13 @@ Ein Code schaltet alle Plugins frei oder eine Gruppe. Sie geben ihn nur einmal e
 | **Alle Plugins** | Alle Plugins der Sammlung |
 | **Stabilizer** | Mercalli Pro, Mercalli RT, CMOS Fixr Pro |
 | **Enhancer** | Picture Enhanzr, Denoisr |
-| **Geometry** | Defishr, Spherixr (nur in EDIUS) |
+| **Geometry** | Defishr, Spherixr (nur in EDIUS), siehe [eigene Anleitung](https://github.com/HolgerBurkarth/proDAD-Manuals/blob/main/Spherixr%20v6/de/proDAD_Projections.pdf) |
 
 Außerdem gilt ein Code entweder für **ein Schnittprogramm** oder für **alle Schnittprogramme** auf Ihrem Computer. Auch dann genügt eine Eingabe.
 
 > :bulb: Zeigt ein anderes Plugin nach der Aktivierung noch das Logo, starten Sie das Schnittprogramm neu. Codes für Mercalli 6 schalten Mercalli 7 nicht frei.
 
-<!-- TODO: Holger: Aktivierung ohne Neustart ist gebaut, in Premiere noch nicht getestet; danach Hinweis zum Neustart prüfen. Defishr und Spherixr sind in dieser Anleitung sonst nicht beschrieben. -->
+<!-- TODO: Holger: Aktivierung ohne Neustart ist gebaut, in Premiere noch nicht getestet; danach Hinweis zum Neustart prüfen. Defishr und Spherixr: nur Verweis auf die eigene Anleitung (Holger, 2027-01-01). -->
 
 
 <div style="page-break-after: always;"></div>
