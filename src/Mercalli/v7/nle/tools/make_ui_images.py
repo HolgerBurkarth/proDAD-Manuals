@@ -255,7 +255,7 @@ def enhanzr_dialog(s):
                 rect(x + 78, y + 27, 160 * pos, 4, GOLD, 2), f'<circle cx="{x+78+160*pos}" cy="{y+29}" r="7" fill="#fff"/>']
     return (window(580, 386, "proDAD Picture Enhanzr 7.0", "PIC ENHANZR")
             + [label(334, 52, s["presets"]), card(332, 60, 226, 40), button(342, 67, 100, p["intensive"]), button(450, 67, 100, p["normal"])]
-            + group(24, 140, p["dynamics"], .5, "100 %") + group(302, 140, p["brightness"], .5, "100 %")
+            + group(24, 140, p["dynamics"], .5, "50 %") + group(302, 140, p["brightness"], .5, "50 %")
             + [label(26, 212, p["tiles"]), card(24, 220, 256, 42), combo(38, 229, 228, "6 x 6", active=True)]
             + group(302, 212, p["saturation"], .5, "0 %")
             + [combo(38, 280, 228, s["view_result"]), toggle(40, 314, True, s["logo"], True), toggle(316, 284, False, p["safe"]),

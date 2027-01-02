@@ -971,15 +971,21 @@ Picture Enhanzr verbessert Kontrast und Helligkeit automatisch, passend zum jewe
 
 | Einstellung | Wirkung |
 |---|---|
-| Vorlage **Normal** | Ausgewogene Helligkeit und ausgewogener Kontrast |
-| Vorlage **Intensiv** | Kräftigere Dynamik |
+| **Vorlagen** | **Normal:** ausgewogene Helligkeit und ausgewogener Kontrast<br>**Intensiv:** kräftigere Dynamik |
 | **Dynamik** | Verstärkt den Kontrast |
 | **Helligkeit** | Macht das Video heller oder dunkler |
 | **Sättigung** | Verstärkt oder verringert die Farben |
 | **Kacheln** | Teilt das Bild für die Berechnung auf, z. B. in 6 x 6 Felder. So werden helle und dunkle Bereiche getrennt verbessert. Zu viele Felder können das Bild übersteuern. |
 | **Sichere Farben** | Begrenzt die Farbwerte auf den Fernsehbereich 16 bis 235. Wirkt nur bei YUV-Videos. |
 
-> :bulb: In Premiere Pro und After Effects wählen Sie unter **Vorlagen** zwischen **Normal** (voreingestellt) und **Intensiv**. Die übrigen Regler gibt es dort nicht.
+**In Premiere Pro und After Effects** finden Sie **Vorlagen**, **Dynamik**, **Helligkeit** und **Sättigung** in den Effekteinstellungen. **Kacheln** und **Sichere Farben** gibt es dort nicht.
+
+- **Normal** und **Intensiv** stellen **Dynamik** und **Helligkeit** ein, Ihre **Sättigung** bleibt erhalten. Bei eigenen Werten zeigt **Vorlagen** einen Strich (**-**).
+- Mit Keyframes an den Reglern ändern Sie die Werte im Verlauf des Clips. Setzen Sie Keyframes an den Reglern, nicht an **Vorlagen**.
+
+> :bulb: Für **Dynamik** und **Helligkeit** sind in Premiere Pro, After Effects und OFX-Programmen 25 % der normale Wert. MAGIX, EDIUS und Corel VideoStudio zeigen denselben Wert als 50 %.
+
+<!-- TODO: Regler in Premiere Pro und After Effects (Stand 2027-01-02, AC-009) erst im Konsolentest geprüft, in beiden Programmen noch nicht. -->
 
 
 <div style="page-break-after: always;"></div>
