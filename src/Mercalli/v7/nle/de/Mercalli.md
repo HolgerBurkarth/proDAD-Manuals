@@ -473,9 +473,19 @@ Bei Vibrationen, etwa an einem Motorrad oder einer Drohne, wabbelt das Bild in s
 
 > 4. Klicken Sie in Mercalli Pro auf **Analysieren**.
 
-> :exclamation: In Adobe Premiere Pro wenden Sie zuerst **CMOS Fixr Pro** auf den Clip an, verschachteln den Clip dann in eine Sequenz und legen **Mercalli Pro** auf diese Sequenz.
+### <a name="combine-premiere"></a> In Premiere Pro: den Clip verschachteln
 
-<!-- TODO: Prüfen, ob die Verschachtelung in Premiere mit 7.0 noch nötig ist (Angabe aus der v6-Anleitung). -->
+Premiere Pro gibt Mercalli Pro für die Analyse das Originalbild ohne die Korrektur von CMOS Fixr Pro. Legen Sie dort deshalb nicht beide Plugins auf denselben Clip:
+
+> 1. Wenden Sie **CMOS Fixr Pro** auf den Clip an und wählen Sie die Methode **Wobble/Vibrationen (Präzise/GPU)**.
+
+> 2. Verschachteln Sie den Clip: Rechtsklick › **Verschachteln**.
+
+> 3. Wenden Sie **Mercalli Pro** auf die Verschachtelung an und klicken Sie auf **Analysieren**.
+
+> :bulb: In Premiere Pro und After Effects steht bei CMOS Fixr Pro der Text „CMOS Fixr Pro und Mercalli Pro auf demselben Clip: Bitte beachten Sie die Hinweise in der Hilfe“. Gemeint ist dieser Abschnitt. In After Effects genügt die richtige Reihenfolge.
+
+<!-- TODO: Holger: Hinweistexte (2027-01-02) bestätigen, Bau nicht installiert. Verschachteln in Premiere: laut Adobe SDK (Parameter Checkout vs. Param Zero) weiter nötig, mit 7.0 nicht gemessen; After Effects ebenso. -->
 
 
 <div style="page-break-after: always;"></div>
@@ -1023,7 +1033,7 @@ Clips, die rückwärts oder mit geändertem Tempo laufen, kann Mercalli Pro in P
 
 > 4. Ändern Sie Tempo oder Richtung an der Verschachtelung.
 
-<!-- TODO: Holger: Hinweistext „Rückwärts laufende Clips werden nicht unterstützt.“ bestätigen (Bau vom 2027-01-01, nicht installiert). Umweg für Rückwärtslauf gemessen, für Zeitlupe und Zeitraffer nicht. -->
+<!-- TODO: Holger: Hinweistext „Mercalli Pro kann rückwärts laufende Clips nicht stabilisieren.“ bestätigen (Bau vom 2027-01-02, nicht installiert). Umweg für Rückwärtslauf gemessen, für Zeitlupe und Zeitraffer nicht. -->
 
 
 <div style="page-break-after: always;"></div>
@@ -1144,7 +1154,7 @@ In allen Fällen hilft ein Klick auf **Analysieren**.
 | Hinweis | Lösung |
 |---|---|
 | **Gemischte Bildraten werden nicht unterstützt** | Projekt und Clip auf dieselbe Bildrate stellen. Bei geändertem Tempo in Premiere Pro hilft ein [Umweg](#premiere-speed). |
-| **Rückwärts laufende Clips werden nicht unterstützt** (Premiere Pro) | Den Clip [verschachteln und dann umkehren](#premiere-speed) |
+| **Mercalli Pro kann rückwärts laufende Clips nicht stabilisieren** (Premiere Pro) | Den Clip [verschachteln und dann umkehren](#premiere-speed) |
 | **Stereoskopische Videos werden nicht unterstützt** | Ein normales 2D-Video verwenden |
 | **GPU nicht verfügbar** (CMOS Fixr Pro) | Treiber der Grafikkarte aktualisieren oder als Methode **Schnellreparatur** wählen |
 | **Unterschiedliche Bildraten** (CMOS Fixr Pro) | Auf **Schätzen** klicken, damit die Sensor-Geschwindigkeit wieder passt |
