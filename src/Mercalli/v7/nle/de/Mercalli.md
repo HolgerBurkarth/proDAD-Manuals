@@ -473,19 +473,21 @@ Bei Vibrationen, etwa an einem Motorrad oder einer Drohne, wabbelt das Bild in s
 
 > 4. Klicken Sie in Mercalli Pro auf **Analysieren**.
 
-### <a name="combine-premiere"></a> In Premiere Pro: den Clip verschachteln
+### <a name="combine-adobe"></a> In Premiere Pro und After Effects: den Clip verschachteln
 
-Premiere Pro gibt Mercalli Pro für die Analyse das Originalbild ohne die Korrektur von CMOS Fixr Pro. Legen Sie dort deshalb nicht beide Plugins auf denselben Clip:
+Legen Sie in diesen Programmen nicht beide Plugins direkt auf denselben Clip, sondern gehen Sie so vor:
 
 > 1. Wenden Sie **CMOS Fixr Pro** auf den Clip an und wählen Sie die Methode **Wobble/Vibrationen (Präzise/GPU)**.
 
-> 2. Verschachteln Sie den Clip: Rechtsklick › **Verschachteln**.
+> 2. Premiere Pro: Verschachteln Sie den Clip mit Rechtsklick › **Verschachteln**.<br>After Effects: Erstellen Sie aus der Ebene eine **Unterkomposition** und verschieben Sie dabei alle Attribute in die neue Komposition.
 
-> 3. Wenden Sie **Mercalli Pro** auf die Verschachtelung an und klicken Sie auf **Analysieren**.
+> 3. Wenden Sie **Mercalli Pro** auf die Verschachtelung oder Unterkomposition an und klicken Sie auf **Analysieren**.
 
-> :bulb: In Premiere Pro und After Effects steht bei CMOS Fixr Pro der Text „CMOS Fixr Pro und Mercalli Pro auf demselben Clip: Bitte beachten Sie die Hinweise in der Hilfe“. Gemeint ist dieser Abschnitt. In After Effects genügt die richtige Reihenfolge.
+> :exclamation: Liegen in After Effects beide Plugins auf derselben Ebene, wird das Bild nicht stabilisiert oder sogar unruhiger.
 
-<!-- TODO: Holger: Hinweistexte (2027-01-02) bestätigen, Bau nicht installiert. Verschachteln in Premiere: laut Adobe SDK (Parameter Checkout vs. Param Zero) weiter nötig, mit 7.0 nicht gemessen; After Effects ebenso. -->
+> :bulb: Bei CMOS Fixr Pro steht in beiden Programmen der Text „CMOS Fixr Pro und Mercalli Pro auf demselben Clip: Bitte beachten Sie die Hinweise in der Hilfe“. Gemeint ist dieser Abschnitt.
+
+<!-- TODO: Holger: Hinweistexte (2027-01-02) bestätigen. STAB-078 (HB7, 2027-01-02, ein Clip): Premiere verschachtelt und direkt in Ordnung; After Effects nur mit Unterkomposition. Anpassen, falls der Fehler in After Effects im Plugin behoben wird. -->
 
 
 <div style="page-break-after: always;"></div>
