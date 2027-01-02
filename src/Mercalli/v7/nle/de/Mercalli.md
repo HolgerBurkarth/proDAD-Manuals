@@ -473,21 +473,27 @@ Bei Vibrationen, etwa an einem Motorrad oder einer Drohne, wabbelt das Bild in s
 
 > 4. Klicken Sie in Mercalli Pro auf **Analysieren**.
 
-### <a name="combine-adobe"></a> In Premiere Pro und After Effects: den Clip verschachteln
+### <a name="combine-adobe"></a> Besonderheiten in Premiere Pro und After Effects
 
-Legen Sie in diesen Programmen nicht beide Plugins direkt auf denselben Clip, sondern gehen Sie so vor:
+In beiden Programmen hat CMOS Fixr Pro keine Vorlagen. Wählen Sie dort die Methode **Wobble/Vibrationen (Präzise/GPU)**.
 
-> 1. Wenden Sie **CMOS Fixr Pro** auf den Clip an und wählen Sie die Methode **Wobble/Vibrationen (Präzise/GPU)**.
+**Premiere Pro: den Clip verschachteln**
 
-> 2. Premiere Pro: Verschachteln Sie den Clip mit Rechtsklick › **Verschachteln**.<br>After Effects: Erstellen Sie aus der Ebene eine **Unterkomposition** und verschieben Sie dabei alle Attribute in die neue Komposition.
+> 1. Wenden Sie **CMOS Fixr Pro** auf den Clip an.
 
-> 3. Wenden Sie **Mercalli Pro** auf die Verschachtelung oder Unterkomposition an und klicken Sie auf **Analysieren**.
+> 2. Verschachteln Sie den Clip: Rechtsklick › **Verschachteln**.
 
-> :exclamation: Liegen in After Effects beide Plugins auf derselben Ebene, wird das Bild nicht stabilisiert oder sogar unruhiger.
+> 3. Wenden Sie **Mercalli Pro** auf die Verschachtelung an und klicken Sie auf **Analysieren**.
+
+**After Effects: beide Plugins auf dieselbe Ebene**
+
+> 1. Wenden Sie erst **CMOS Fixr Pro**, dann **Mercalli Pro** auf die Ebene an.
+
+> 2. Überlassen Sie die Analyse am besten der [automatischen Analyse](#auto-analysis). Sie berücksichtigt die Korrektur von CMOS Fixr Pro. Die Schaltfläche **Analysieren** geht auch, untersucht aber den Originalclip, und das Ergebnis kann etwas unruhiger sein.
 
 > :bulb: Bei CMOS Fixr Pro steht in beiden Programmen der Text „CMOS Fixr Pro und Mercalli Pro auf demselben Clip: Bitte beachten Sie die Hinweise in der Hilfe“. Gemeint ist dieser Abschnitt.
 
-<!-- TODO: Holger: Hinweistexte (2027-01-02) bestätigen. STAB-078 (HB7, 2027-01-02, ein Clip): Premiere verschachtelt und direkt in Ordnung; After Effects nur mit Unterkomposition. Anpassen, falls der Fehler in After Effects im Plugin behoben wird. -->
+<!-- TODO: Holger: Hinweistexte (2027-01-02) bestätigen. STAB-078 (HB7, Bau 2027-01-02 08:50, ein Clip): Premiere verschachtelt und direkt in Ordnung; After Effects auf derselben Ebene in beiden Reihenfolgen in Ordnung, automatische Analyse etwas ruhiger als der Knopf. -->
 
 
 <div style="page-break-after: always;"></div>
@@ -1029,6 +1035,14 @@ Produktinfos: [proDAD für Adobe](https://www.prodad.com/Plug-ins-fuer-Adobe-115
 | Einstellen | Clip anklicken › **Effekteinstellungen** | Ebene anklicken › **Effekteinstellungen** |
 
 Farbtiefe und Farbformate stehen für alle Schnittprogramme unter [*F.6*](#color-depth).
+
+### <a name="after-effects-memory"></a> Arbeitsspeicher in After Effects
+
+After Effects hebt berechnete Bilder im Arbeitsspeicher auf. Bei der Analyse langer Clips kann das viel Speicher belegen.
+
+> :bulb: So begrenzen Sie den Verbrauch: Reservieren Sie unter **Bearbeiten** › **Voreinstellungen** › **Arbeitsspeicher und CPU** mehr RAM für andere Anwendungen. Das Rendern wurde dadurch im Test nicht langsamer.
+
+<!-- TODO: Gemessen auf HB7 (STAB-100, 2027-01-02, 60 s, 1080p): 35 statt 49 GB. Name der Voreinstellung laut deutscher Adobe-Hilfe, nicht im Programm angesehen. -->
 
 <div style="page-break-after: always;"></div>
 
