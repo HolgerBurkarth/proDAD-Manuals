@@ -19,6 +19,7 @@
   "chart_menu": ["Aus", "-", "Schwenk", "Rollen", "Zoom", "CMOS-Sensor", "X/Y-Achsen", "Dynamische Skalierung", "-", "Zoom-Timeline-Ansicht", "Extra hohe Ansicht"],
   "overlay": ["Videoanalyse erforderlich", "Kameraoptik geändert", "Klicken Sie auf die Schaltfläche „Analysieren“, um fortzufahren."],
   "border_samples": ["Original", "Ohne Rand", "Beste Stabilisierung", "… mit Kantenfarben"],
+  "rolling_shutter": ["Einfach: schief", "Stark: weite Wellen, Stauchungen", "Intensiv: feine Wellen", "Mercalli Pro", "CMOS Fixr Pro", "Mercalli SAL"],
   "fisheye": ["Mit Fischauge", "Ohne Fischauge", "Gerade Kanten erscheinen gebogen", "Gerade Kanten bleiben gerade"],
   "tray": {
     "running": "Mercalli analysiert das Video", "progress": "Clip 2: 71 % (463/650)", "canceled": "Mercalli-Analyse abgebrochen", "export_ends": "Der Export wird beendet.",

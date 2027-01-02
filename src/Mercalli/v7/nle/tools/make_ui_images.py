@@ -7,6 +7,7 @@ Output:  ../<lang>/m/*.png
 """
 import base64
 import json
+import math
 import subprocess
 import sys
 from pathlib import Path
@@ -404,6 +405,59 @@ def fisheye(s):
     return o, (0, 0, 800, 316)
 
 
+def rolling_shutter(s):
+    """The three kinds of rolling-shutter faults; the dashed outline shows the undistorted house."""
+    w, h = 290, 200
+    faults = [lambda y: (34 * (y / h - .5), 0),
+              lambda y: (17 * math.sin(y / h * 2 * math.pi * 1.1), 11 * math.sin(y / h * 2 * math.pi * 1.1 + 1.2)),
+              lambda y: (4.5 * math.sin(y / h * 2 * math.pi * 9), 2.5 * math.sin(y / h * 2 * math.pi * 7))]
+
+    def shape(points, x0, fault, fill="none", stroke="none", sw=2):
+        out = []
+        for (ax, ay), (bx, by) in zip(points, points[1:]):
+            for i in range(61):
+                px, py = ax + (bx - ax) * i / 60, ay + (by - ay) * i / 60
+                dx, dy = fault(py)
+                out.append(f"{x0 + px + dx:.1f},{32 + py + dy:.1f}")
+        return f'<polyline points="{" ".join(out)}" fill="{fill}" stroke="{stroke}" stroke-width="{sw}"/>'
+
+    def box(x1, y1, x2, y2):
+        return [(x1, y1), (x2, y1), (x2, y2), (x1, y2), (x1, y1)]
+
+    o = [rect(0, 0, 900, 262, "#fff", 0)]
+    for n, fault in enumerate(faults):
+        x0 = 5 + n * 300
+        o += [f'<clipPath id="rs{n}"><rect x="{x0}" y="32" width="{w}" height="{h}"/></clipPath><g clip-path="url(#rs{n})">',
+              rect(x0, 32, w, h, "#a9c8e6", 0), rect(x0, 192, w, h, "#6f9a63", 0), shape(box(75, 22, 215, 172), x0, fault, "#d8c7a4", "#8a7650")]
+        o += [shape([(75, y), (215, y)], x0, fault, stroke="#bba679", sw=1.2) for y in range(40, 172, 18)]
+        o += [shape(box(a, b, a + 26, b + 34), x0, fault, "#54718f", "#fff", 2) for a in (88, 132, 176) for b in (36, 88)]
+        o += [shape([(a, 22), (a, 172)], x0, fault, stroke=RED, sw=3.5) for a in (75, 215)]
+        o += [f'<rect x="{x0 + 75}" y="54" width="140" height="150" fill="none" stroke="#fff" stroke-width="1.6" stroke-dasharray="6 4"/>', "</g>",
+              rect(x0, 32, w, h, "none", 0, "#444", 1), text(x0 + w / 2, 21, s["rolling_shutter"][n], 15, "#222", 700, "middle", w),
+              text(x0 + w / 2, 252, s["rolling_shutter"][n + 3], 13, "#444", 400, "middle", w)]
+    return o, (0, 0, 900, 262)
+
+
+def chart(s):
+    """Example of the pan chart in the preview (colours and layout as in the plug-in)."""
+    w, top, height = 900, 250, 150
+    mid = top + height / 2
+
+    def shake(t, a, b):  # strong shaking in the second quarter, calm afterwards
+        return (.16 + .84 * math.exp(-((t - .36) / .11) ** 2)) * (math.sin(t * a) + .55 * math.sin(t * b + 1)) / 1.55
+
+    curves = []
+    for a, b, size, fill, line in [(61, 143, 62, "#006e28", "#00d264"), (83, 171, 40, "#14328c", "#0078f0")]:
+        points = " ".join(f"{x},{mid - size * shake(x / w, a, b):.1f}" for x in range(0, w + 1, 2))
+        curves.append((f'<polygon points="0,{mid} {points} {w},{mid}" fill="{fill}"/>', f'<polyline points="{points}" fill="none" stroke="{line}" stroke-width="1.8"/>'))
+    o = [scene(0, 0, w, 400, "ch"), rect(0, top, w, height, "#141414", 0)]
+    o += [rect(0, y, w, 1, "#282828", 0) for y in range(int(mid) - 60, int(mid) + 61, 15)]
+    o += [rect(0, mid - 1, w, 2, "#5a5a5a", 0)] + [c[0] for c in curves] + [c[1] for c in curves]
+    o += [rect(0, top, w, 3, "#f7a519", 0), rect(620, top + 3, 2, height - 3, "#f00000", 0)]
+    o += [step(324, top - 22, 1), step(480, top - 22, 2), step(621, top - 22, 3)]
+    return o, (0, 0, w, 400)
+
+
 def tray_window(s, x, y, state):
     """Status window of the automatic analysis (360 px wide, as in the plug-in)."""
     t = s["tray"]
@@ -513,6 +567,8 @@ def main():
     images["compare"] = compare(s)
     images["host-filter"] = host(s)
     images["fisheye"] = fisheye(s)
+    images["rolling-shutter"] = rolling_shutter(s)
+    images["chart"] = chart(s)
     images["tray-progress"] = tray_progress(s)
     images["tray-menu"] = tray_menu(s)
     images["tray-canceled"] = tray_window(s, 4, 4, "canceled"), (0, 0, 368, 276)

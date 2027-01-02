@@ -13,6 +13,8 @@ Alle Bilder außer `prodad.png` erzeugt `tools/make_ui_images.py` mit den Texten
 | overlay.png | Hinweis im Videobild | W.3 |
 | ui-a.png, ui-b.png, ui-c.png | Ausschnitte Kamera, Stabilisierung, Ansicht | A, B, C |
 | analysis-required.png | Stabilisierung, Analyse erforderlich | B.1 |
+| rolling-shutter.png | Die drei Arten von Rolling-Shutter-Fehlern | A.3 |
+| chart.png | Beispiel für ein Diagramm in der Vorschau | C.3 |
 | fisheye.png | Haus mit und ohne Fischaugen-Verzerrung | W.3, A.2 |
 | tray-progress.png | Fenster der automatischen Analyse mit Schritten 1 bis 4 | B.3 |
 | tray-menu.png | Menü des Symbols im Infobereich | B.3 |

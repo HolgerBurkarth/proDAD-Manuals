@@ -318,9 +318,9 @@ Ohne Aktivierung laufen die Plugins als Demoversion. Sie können alles ausprobie
 |---|---|---|
 | **Mercalli RT** | Stabilisiert sofort beim Abspielen, ohne Analyse. Es kennt nur die Bilder rund um die aktuelle Stelle. | Wenn es schnell gehen soll und die Aufnahme nur leicht wackelt |
 | **Mercalli Pro** | Analysiert erst den ganzen Clip und kennt damit die gesamte Bewegung. Das macht es viel zuverlässiger und genauer. | Immer, wenn das Ergebnis von Mercalli RT nicht ausreicht |
-| **Mercalli SAL** | Eigenständiges Programm nur für die Stabilisierung, mit weiteren Funktionen, z. B. eigenen Kameraprofilen und einer intensiven CMOS-Korrektur | Wenn auch Mercalli Pro nicht ausreicht |
+| [**Mercalli SAL**](https://www.prodad.com/Mercalli-SAL-97864.html) | Eigenständiges Programm nur für die Stabilisierung, mit weiteren Funktionen, z. B. eigenen Kameraprofilen und einer intensiven CMOS-Korrektur | Wenn auch Mercalli Pro nicht ausreicht |
 
-Mercalli SAL ist ein eigenes Produkt und nicht in den Plugins enthalten: [Mercalli SAL auf prodad.com](https://www.prodad.com/Video-Stabilisierung-fuer-Profis/Mercalli-SAL-97864,l-de.html)
+Mercalli SAL ist ein eigenes Produkt und nicht in den Plugins enthalten: [Mercalli SAL auf prodad.com](https://www.prodad.com/Mercalli-SAL-97864.html)
 
 
 <div style="page-break-after: always;"></div>
@@ -444,7 +444,7 @@ Action-Cams und starke Weitwinkel verzerren das Bild: Gerade Linien erscheinen g
 
 ### <a name="defishr"></a> Kamera nicht in der Liste? Defishr SAL hilft
 
-**Defishr SAL** ist ein eigenes Programm von proDAD, das Fischaugen-Verzerrungen aus Videos und Fotos entfernt. Damit erreichen Sie auch mit Kameras, die Mercalli Pro nicht kennt, ein sauberes Ergebnis:
+[**Defishr SAL**](https://www.prodad.com/DEFISHR-SAL-29801.html) ist ein eigenes Programm von proDAD, das Fischaugen-Verzerrungen aus Videos und Fotos entfernt. Damit erreichen Sie auch mit Kameras, die Mercalli Pro nicht kennt, ein sauberes Ergebnis:
 
 > 1. **Objektiv vermessen:** Filmen Sie mit Ihrer Kamera einige Sekunden das Schachbrettmuster auf dem Monitor. Defishr SAL analysiert die Aufnahme und speichert ein Profil, das genau zu Ihrem Objektiv passt.
 
@@ -454,8 +454,8 @@ Action-Cams und starke Weitwinkel verzerren das Bild: Gerade Linien erscheinen g
 
 **Noch mehr mit Mercalli SAL:** Mercalli SAL übernimmt die Profile aus Defishr SAL direkt. Es entzerrt und stabilisiert dann in einem Schritt, und auf Wunsch bleibt der Fischaugen-Look erhalten. Die Plugins können eigene Profile nicht laden.
 
-- Beschreibung und Beispiele: [Defishr SAL auf prodad.com](https://www.prodad.com/Handy-und-Action-Kamera/DEFISHR-SAL-29801,l-de.html)
-- Zusammenspiel mit Mercalli SAL, mit Videoanleitung: [Mercalli SAL, Abschnitt Anleitungen](https://www.prodad.com/Video-Stabilisierung-fuer-Profis/Mercalli-SAL-97864,l-de.html#anleitungen)
+- Beschreibung und Beispiele: [Defishr SAL auf prodad.com](https://www.prodad.com/DEFISHR-SAL-29801.html)
+- Zusammenspiel mit Mercalli SAL, mit Videoanleitung: [Mercalli SAL, Abschnitt Anleitungen](https://www.prodad.com/Mercalli-SAL-97864.html#anleitungen)
 - YouTube: [Kameraprofile mit Defishr erstellen](https://www.youtube.com/watch?v=x_OHg9Ua3jU) (Tutorial zu Mercalli V6)
 
 
@@ -526,7 +526,7 @@ Voreingestellt ist **Ohne Fischauge**. Das passt für die meisten Kameras.
 
 ![](./m/fisheye.png "Links mit, rechts ohne Fischaugen-Verzerrung")
 
-Wie Sie vorgehen und was hilft, wenn Ihre Kamera fehlt, steht in [*W.3*](#workshop-optics).
+Wie Sie vorgehen und was hilft, wenn Ihre Kamera fehlt, steht in [*W.3*](#workshop-optics). Eigene Kameraprofile erstellen Sie mit [Defishr SAL](https://www.prodad.com/DEFISHR-SAL-29801.html).
 
 Nach einem Wechsel analysieren Sie den Clip neu. Stellen Sie die vorige Optik wieder ein, gilt die alte Analyse sofort wieder.
 
@@ -535,11 +535,23 @@ Nach einem Wechsel analysieren Sie den Clip neu. Stellen Sie die vorige Optik wi
 
 ## <a name="A.3"></a> *A.3* Rolling-Shutter-Kompensation
 
-Fast alle heutigen Kameras haben einen CMOS-Sensor. Er liest das Bild Zeile für Zeile aus. Bewegt sich die Kamera dabei, wird das Bild schief oder gestaucht (Rolling-Shutter-Effekt). Im verwackelten Video fällt das kaum auf, nach der Stabilisierung aber schon.
+Fast alle heutigen Kameras haben einen CMOS-Sensor. Er liest das Bild Zeile für Zeile aus. Bewegt sich die Kamera dabei, verzerrt sich das Bild (Rolling-Shutter-Effekt). Im verwackelten Video fällt das kaum auf, nach der Stabilisierung aber schon.
 
-Die Option gleicht diesen Fehler aus und ist voreingestellt. Schalten Sie sie nur ab, wenn Ihre Kamera keinen CMOS-Sensor hat.
+![](./m/rolling-shutter.png "Drei Arten von Rolling-Shutter-Fehlern, gestrichelt das unverzerrte Haus")
 
-> :bulb: Gegen starkes Wabbeln und Vibrationen hilft das Plugin [**CMOS Fixr Pro**](#E.1).
+**Welcher Fall liegt bei Ihnen vor?** Spielen Sie den Clip langsam ab und achten Sie auf senkrechte Kanten wie Hauswände oder Masten:
+
+| Das sehen Sie | Typische Ursache | Das hilft |
+|---|---|---|
+| **Einfach:** Das Bild wird schräg, Kanten bleiben gerade. | Schwenks, Gehen | **Rolling-Shutter-Kompensation** in Mercalli Pro. Sie ist voreingestellt. |
+| **Stark:** Das Bild schlägt weite Wellen oder wird gestaucht und gedehnt. | Stöße, Fahrten, Motorrad | Das Plugin [**CMOS Fixr Pro**](#E.1), danach Mercalli Pro, siehe [*W.4*](#workshop-combine) |
+| **Intensiv:** Feine, dichte Wellen laufen waagerecht und senkrecht durch das Bild. | Schnelle Vibrationen, z. B. durch Motor oder Propeller | Die **Intensive Reparatur** im eigenen Programm [Mercalli SAL](https://www.prodad.com/Mercalli-SAL-97864.html) |
+
+> :bulb: Nicht sicher? Beginnen Sie mit dem einfachen Fall. Wabbelt das Bild nach der Stabilisierung noch, gehen Sie eine Stufe weiter.
+
+Schalten Sie die Kompensation nur ab, wenn Ihre Kamera keinen CMOS-Sensor hat.
+
+<!-- TODO: Holger: Fall „Intensiv“ – Ihr Satz endete bei „feinere Wellen in hrz. und“; gelesen als waagerecht und senkrecht. Ursachen in der Tabelle sind Beispiele. -->
 
 
 ## <a name="A.4"></a> *A.4* Kamera-Dynamik erhalten
@@ -727,10 +739,22 @@ Ein Diagramm in der Vorschau zeigt die Bewegung über die Länge des Clips. So e
 | **X/Y-Achsen** | Kippen um die X-Achse (cyan) und die Y-Achse (violett) | **X-Achse** und **Y-Achse - Ausgleichen** ([*D.3*](#D.3)) |
 | **Dynamische Skalierung** | den nötigen Zoom (orange), den verwendeten Zoom (petrol) und wie schnell er wechselt (gelb) | **Dynamische Skalierung** ([*D.2*](#D.2)) |
 
+<div style="page-break-after: always;"></div>
+
+**Beispiel: Diagramm „Schwenk“**
+
+![](./m/chart.png "Diagramm Schwenk in der Vorschau, Beispiel")
+
+> 1. Große Ausschläge: Hier wackelt das Video stark, Mercalli Pro greift kräftig ein.
+
+> 2. Kleine Ausschläge: Hier ist das Video ruhig, es gibt wenig zu tun.
+
+> 3. Die rote Linie zeigt die aktuelle Stelle im Clip.
+
+Grün ist die waagerechte, Blau die senkrechte Verschiebung.
+
 **Zoom-Timeline-Ansicht** vergrößert den Ausschnitt um die aktuelle Stelle. **Extra hohe Ansicht** zeigt das Diagramm höher an.
 
-
-<div style="page-break-after: always;"></div>
 
 ## <a name="C.4"></a> *C.4* Remap-Modus
 
@@ -872,6 +896,8 @@ CMOS Fixr Pro entfernt Wabbeln, Wellen und Vibrationen, die beim zeilenweisen Au
 
 <div style="page-break-after: always;"></div>
 
+> :bulb: **Sphärische Videos (360°):** CMOS Fixr Pro arbeitet auch damit. Wählen Sie dann unbedingt die genaue Korrektur: die Vorlage **Präzise** oder die Methode **Wobble/Vibrationen (Präzise/GPU)**.
+
 > :bulb: In MAGIX ist **Superschnell** voreingestellt, genauer arbeitet **Präzise**. In Premiere Pro und After Effects gibt es keine Vorlagen, dort wählen Sie direkt die **Methode**.
 
 **Rand vermeiden** füllt Lücken, die durch die Korrektur entstehen:
@@ -985,6 +1011,7 @@ Der Ablauf ist überall gleich: Effekt aus dem Ordner **proDAD** auf den Clip zi
 + [*F.3* MAGIX Video Pro X und Video deluxe](#F.3)
 + [*F.4* Grass Valley EDIUS](#F.4)
 + [*F.5* Corel VideoStudio](#F.5)
++ [*F.6* Farbtiefe und Farbformate](#color-depth)
 
 > :bulb: Welche Plugins und Versionen Ihr Schnittprogramm unterstützt, steht auf der Übersicht [Plugins je Schnittprogramm](https://www.prodad.com/Plug-ins-je-Schnittprogramm-115168.html).
 
@@ -1001,17 +1028,7 @@ Produktinfos: [proDAD für Adobe](https://www.prodad.com/Plug-ins-fuer-Adobe-115
 | Einfügen | Auf den Clip ziehen | Auf die Ebene ziehen |
 | Einstellen | Clip anklicken › **Effekteinstellungen** | Ebene anklicken › **Effekteinstellungen** |
 
-### <a name="color-depth"></a> Verfügbare Plugins und Farbtiefe
-
-| Plugin | After Effects | Premiere Pro |
-|---|---|---|
-| **Mercalli Pro** | 8, 16 und 32 Bit (Float) | 8 und 16 Bit, Float auf der Grafikkarte |
-| **Picture Enhanzr**, **Denoisr** | 8, 16 und 32 Bit (Float) | 8 und 16 Bit |
-| **CMOS Fixr Pro** | 8, 16 und 32 Bit (Float) | 8 Bit |
-
-Rechnet Mercalli Pro in Premiere Pro auf der [Grafikkarte](#gpu), arbeitet es immer mit Float. Sonst verarbeiten die Plugins dort YUV-Material wie ProRes 422 mit 8 Bit.
-
-<!-- TODO: Holger: Farbtiefe bestätigen (Stand Anmeldung der Formate in ObjectAe*.cpp, Dezember 2026). -->
+Farbtiefe und Farbformate stehen für alle Schnittprogramme unter [*F.6*](#color-depth).
 
 <div style="page-break-after: always;"></div>
 
@@ -1109,6 +1126,34 @@ Verfügbar sind **Mercalli Pro**, **Mercalli RT** und **Picture Enhanzr**.
 
 <div style="page-break-after: always;"></div>
 
+## <a name="color-depth"></a> *F.6* Farbtiefe und Farbformate
+
+Die Tabelle zeigt, mit welcher Farbtiefe die Plugins arbeiten. Mehr Bit bedeuten feinere Abstufungen, etwa in Himmel und Verläufen.
+
+| Schnittprogramm | Mercalli Pro | CMOS Fixr Pro | Mercalli RT | Picture Enhanzr | Denoisr |
+|---|---|---|---|---|---|
+| **After Effects** | 8, 16, 32 Bit | 8, 16, 32 Bit | – | 8, 16, 32 Bit | 8, 16, 32 Bit |
+| **Premiere Pro** | 8, 16 Bit; 32 Bit auf der [Grafikkarte](#gpu) | 8 Bit | – | 8, 16 Bit | 8, 16 Bit |
+| **OFX** (DaVinci Resolve, VEGAS Pro, Filmora) | 8, 32 Bit | 8 Bit | 8, 32 Bit | 8, 32 Bit | 8, 16, 32 Bit |
+| **MAGIX** | 8 Bit; 16 Bit auf der [Grafikkarte](#gpu) | 8 Bit | 8 Bit | 8 Bit | 8 Bit |
+| **EDIUS** | 8, 10 Bit | 8, 10 Bit | 8, 10 Bit | 8, 10 Bit | 8, 10 Bit |
+| **Corel VideoStudio** | 8 Bit | – | 8 Bit | 8 Bit | – |
+
+32 Bit steht für Gleitkomma (Float). Unterstützt ein Plugin die Farbtiefe des Projekts nicht, wandelt das Schnittprogramm das Bild für das Plugin um.
+
+**Farbformate**
+
+| Schnittprogramm | Format |
+|---|---|
+| **After Effects**, **OFX**, **MAGIX**, **Corel VideoStudio** | RGB |
+| **Premiere Pro** | RGB. YUV-Material wie ProRes 422 verarbeiten die Plugins ohne Grafikkarte mit 8 Bit. |
+| **EDIUS** | YUV |
+
+<!-- TODO: Holger: Farbtiefen bestätigen. Stand: angemeldete Formate im v7-Quelltext (Januar 2027), nicht in jedem Schnittprogramm gemessen. Offen: 10 Bit in EDIUS (Testfälle ED-002/ED-004 für Mercalli noch nicht gelaufen), MAGIX ohne Grafikkarte, Denoisr 16 Bit in OFX. -->
+
+
+<div style="page-break-after: always;"></div>
+
 # <a name="G"></a> *G* Hilfe, Info, Updates
 
 Die grüne Schaltfläche neben dem Schriftzug öffnet ein Menü mit Hilfe, Tutorials, Mitteilungen und Informationen:
@@ -1178,7 +1223,7 @@ In allen Fällen hilft ein Klick auf **Analysieren**.
 | Das Bild wabbelt nach der Stabilisierung | **Rolling-Shutter-Kompensation** einschalten; hilft das nicht, zuerst [CMOS Fixr Pro](#workshop-combine) anwenden |
 | Das Bild biegt sich oder „schwimmt“ am Rand | Die Aufnahme hat ein Fischauge: [Kameraoptik einstellen](#workshop-optics) und neu analysieren |
 | Mercalli RT beruhigt das Bild nicht genug | [Mercalli Pro](#pro-rt-sal) verwenden |
-| Mercalli Pro beruhigt eine schwierige Szene nicht genug | Methode **AI** oder **AI+3D** wählen und neu analysieren. Reicht das nicht, hilft [Mercalli SAL](#pro-rt-sal). |
+| Mercalli Pro beruhigt eine schwierige Szene nicht genug | Methode **AI** oder **AI+3D** wählen und neu analysieren. Reicht das nicht, hilft [Mercalli SAL](https://www.prodad.com/Mercalli-SAL-97864.html). |
 | Der Export endet mit Fehlercode 512 | Die automatische Analyse wurde [abgebrochen](#auto-analysis-cancel). Clip analysieren und neu exportieren. |
 | Premiere Pro zeigt einen H.264-Clip mit nicht quadratischen Pixeln (z. B. 1440 x 1080) nicht an | Nach der Analyse den Abspielkopf bewegen. Diese Clips brauchen die [Grafikkarte](#gpu): Rückwärts, mit geändertem Tempo oder ohne NVIDIA-Karte bleiben sie ohne Bild. Wandeln Sie den Clip dann vorher in quadratische Pixel um. |
 
